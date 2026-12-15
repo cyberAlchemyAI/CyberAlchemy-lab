@@ -1,60 +1,53 @@
 # Craft
 
-Craft helps people turn a business decision into a checked application. The team writes the facts and rules, selects a supported way to build, and reads the result of focused checks. Craft is a CyberAlchemy Product still in development.
+[Lab documentation](../../../docs/lab/README.md) · [Craft product thesis](product/PRODUCT-THESIS.md) · [All Craft guides](docs/README.md)
 
-The [step-by-step Craft guide](COMPLETE-GUIDE.html) makes this concrete. It follows one Customer Success renewal review from its input and meta types through AlchLang, profiles, a generated application, and a local result. A [Markdown version](COMPLETE-GUIDE.md) is available too.
+**Craft turns business decisions into software that a team can inspect and test.** You write the behavior in AlchLang, choose how to build it and check the result against examples.
 
-## Start here
+## Start with the 13 backend meta-types
 
-Read the [guide](COMPLETE-GUIDE.html) first. It introduces each term when the example needs it. Then use the [documentation index](docs/README.md) to find the syntax reference, profile authoring, other applications, and contributor commands.
+A **meta-type** tells Craft what a part of an application does and how it can connect to other parts. A **Rule** checks a condition. A **Calculation** produces a value. A **Policy** chooses an outcome. An **Operation** can save a change. Those distinctions let Craft catch mistakes like putting a fee calculation where a workflow needs an action.
 
-The [capability catalog](product/capabilities/README.md) currently has **proposal-only** standing. Core and AlchLang have local build and focused check paths, while [broader verification](work/outcomes/current-verification/broader-qualification.json) still has failures and pending cases in the wider test derivation suite. The full Craft construction and feedback promise is not yet qualified.
+**[Explore all 13 meta-types in one order](docs/guide/meta-types.md)** · [Read the AlchLang module grammar](docs/reference/alchlang-grammar.md) · [Choose an implementation profile](docs/guide/alchlang-profiles.md)
 
-## Current workspace layout
+## See how the parts work together
 
-This Product has one canonical home. Its Project coordination and Work stay here. The current profile is [WORKSPACE.json](WORKSPACE.json); model selection is [authority/workspace-model-binding.json](authority/workspace-model-binding.json).
+Consider a renewal review. A customer uses eight of ten licensed seats. An escalation is open. Should the team recommend renewal? Can the person looking at the account save that recommendation?
 
- | Area | Responsibility |
- | --- | --- |
- | [product/](product/) | Product identity, capabilities and features |
- | [project/](project/) | Project coordination records |
- | [work/](work/) | Goals, plans, tasks, research and outcomes |
- | [authority/](authority/) | Local contracts, bindings and retained authority records |
- | [ontology/](ontology/) | Product-owned meanings and models |
- | [architecture/](architecture/) | Design, patterns and constraints |
- | [implementation/](implementation/) | Product-owned executable source |
- | [docs/](docs/) | Explanations and reference documentation |
+Those are two separate decisions. The [renewal policy](implementation/cli/examples/technical-profile-source/customer-success-example/business.alch) sends the account to support first. The review also needs a current account, a matching recommendation, evidence, an explicit choice and permission to save it.
 
-Shared operations and execution are selected from the Lab; no runtime is installed or copied into this workspace. Old executable and directory names at the workspace root are compatibility links, not additional source homes. The root guides below are regular files so they can be opened from Windows through the WSL share.
+## Choose a starting point
 
-Current executable code is under implementation/. Superseded implementation and formalization trees have been removed. Current research and discovery belong under work/. The pinned Project identity package remains a required shared-runtime input; no older Craft compiler or runtime is retained.
+| What you want to understand | Start here |
+| --- | --- |
+| How a business decision becomes an application | [Follow a renewal from input to saved review](COMPLETE-GUIDE.md). No setup needed to read it. |
+| What AlchLang looks like | [Run a small Rule](docs/guide/alchlang.md#start-with-one-rule), then change it and test all four input combinations. |
+| How applications share data safely | [Trace a cited answer from a document to a support reply](docs/guide/connected-applications.md). |
+| How to choose a technical implementation | [Compare profiles and learn when to create one](docs/guide/alchlang-profiles.md). |
+| How to build or check the source | [Check your setup](docs/guide/current-usage.md) and [inspect the implementation](implementation/README.md). |
 
+## What goes where?
 
-Craft is a Lab subset whose Product, Project, Work, Authority and Ontology follow the Lab model. Current functional source and work definitions are imported; only selected current verification reports are retained.
+| Concern | Example | Where to look |
+| --- | --- | --- |
+| Meaning | An escalation takes priority over seat usage. | [AlchLang business source](implementation/cli/examples/technical-profile-source/customer-success-example/business.alch) |
+| Implementation | The application needs a protected HTTP route and a transaction. | [Application selection](implementation/cli/examples/technical-profile-source/customer-success-example/example-project.json) |
+| Running instance | A host supplies the actual identity and store. | [Local test setup](implementation/verification/portfolio-business-applications.test.mjs) |
+| Evidence | A stale review should be rejected. | [Expected cases](implementation/cli/examples/technical-profile-source/customer-success-example/fixtures/business-cases.json) and the results of running them. |
 
-- [Product](product/README.md)
-- [Project](project/README.md)
-- [Work](work/README.md)
-- [Authority](authority/README.md)
-- [Ontology](ontology/README.md)
-- [Architecture](architecture/README.md)
-- [Implementation](implementation/README.md)
-- [Documentation](docs/README.md)
+The [Lab](../../../product/lab/THESIS.md) keeps the reasons, evidence and decisions behind the work. Craft applies that idea to software construction. You may see **DomainSpec** in package and command names. The [Craft thesis](product/PRODUCT-THESIS.md#product-identity) explains the naming history.
 
-The [documentation index](docs/README.md) is the reader path. The [Markdown guide](COMPLETE-GUIDE.md) follows the same application story. Older imported source records remain available for provenance; their original status labels do not establish current Craft support.
+## What has been demonstrated?
 
-This workspace is Craft's single source location. Use `workspaces/products/craft` for source, implementation and documentation paths.
+Craft is in development. The [capability catalog](product/capabilities/README.md) describes proposals. The [broader verification report](work/outcomes/current-verification/broader-qualification.json) records results including failures and pending cases. A passing example covers the inputs and environment it exercised. Live integrations, production readiness and deployment require separate evidence and decisions.
 
-To build or check the relocated source, use the [implementation guide](implementation/README.md). [Current work](work/CURRENT.json) tracks the product's active tasks.
+## Workspace map
 
-## Existing Lab entry points
+Use the [workspace profile](WORKSPACE.json) and [model binding](authority/workspace-model-binding.json) to find the owner of a change.
 
-The relocated implementation is selected explicitly through `node workspaces/products/craft/implementation/run.mjs` from the Lab root. The [runtime binding](implementation/configuration/RUNTIME.json), [runtime validator](implementation/configuration/validate-runtime.mjs), [implementation](implementation/cli) and [formalization](implementation/formalization) remain accessible. No global consumer switch or production activation has run.
+- [Product](product/README.md), [Project](project/README.md) and [Work](work/README.md) cover product direction, coordination and [current tasks](work/CURRENT.json).
+- [Authority](authority/README.md), [Ontology](ontology/README.md) and [Architecture](architecture/README.md) describe contracts, meanings and design constraints.
+- [Implementation](implementation/README.md) contains the [compiler](implementation/cli/README.md), [AlchLang tools](implementation/alchlang/README.md), [runtime selection](implementation/configuration/RUNTIME.json) and [local commands](implementation/run.mjs).
+- [Documentation](docs/README.md) connects the examples to the language reference. The [HTML edition](COMPLETE-GUIDE.html) can be opened locally in a browser.
 
-## Open questions
-
-Production providers and broader runtime qualification remain separate from the local journey. [Ontology source reconciliation](ontology/sources/reconciliation.json) checks the current reviewed functional source selections. Body War is a [reference application](work/experiments/body-war-reference/README.md).
-
-## Workspace location
-
-Canonical Product home: workspaces/products/craft/. Product coordination and Work stay here. Shared operations remain at the Lab root implementation/. Native definition/admission standing is unchanged.
+Shared Lab operations live at the repository root. See [source reconciliation](ontology/sources/reconciliation.json) for the reviewed source selections and [Body War](work/experiments/body-war-reference/README.md) for a separate reference application.

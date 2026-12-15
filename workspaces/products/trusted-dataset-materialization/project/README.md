@@ -1,3 +1,5 @@
-# Trusted Dataset Materialization — project
+# Trusted Dataset Materialization · Project context
 
-This is the project area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+The [product proposal](../product/README.md) sets out the expected outcome. For a project assessing it, identify the input snapshot, validation criteria and publication destination before interpreting a run. [Follow an interruption scenario](../docs/README.md) for an example.
+
+[Trusted Dataset Materialization home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

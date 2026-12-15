@@ -1,3 +1,5 @@
-# CyberAlchemy Lab website — project
+# Lab website · Project context
 
-This is the project area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+Use the [product record](../product/README.md) for the intended audience. To trace a particular change to the website, start with the [content proposals](../work/proposals/) and compare them with the [site source](../implementation/site/).
+
+[Lab website home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

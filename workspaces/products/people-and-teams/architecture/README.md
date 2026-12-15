@@ -1,3 +1,5 @@
-# People and Teams — architecture
+# People and Teams · Architecture
 
-This is the architecture area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+The key distinction is between a model of responsibilities and a system that enforces access. The [imported model](../ontology/README.md) describes concepts and relationships. The [handoff example](../docs/README.md) shows what additional evidence an approval needs.
+
+[People and Teams home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

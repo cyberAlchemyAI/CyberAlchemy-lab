@@ -1,3 +1,5 @@
-# CyberAlchemy Lab website — authority
+# Lab website · Authority and scope
 
-This is the authority area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+The [workspace binding](workspace-model-binding.json) describes how this product fits the Lab. The [workspace thesis](../product/README.md) sets out its purpose. To check a claim made on the site, follow its cited records and decisions using the [Lab reference guide](../../../../docs/lab/reference/README.md).
+
+[Lab website home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

@@ -8,14 +8,14 @@ Lab runtime · proposed documentation
 
 ## Choose a starting point
 
-- [Verify a workspace](../quickstart.md) in this checkout using Python 3.
-- [Run the disposable Docker fixture](tutorials/local-docker-product.md) to try a local example.
-- [Look up an API operation](reference/api/README.md) to see its declared inputs and effects.
-- [Review the earlier API40 run](tutorials/current-local-composite.md) for historical results. Its temporary installation is no longer available.
+- **[Check a workspace and try a local change](quickstart.md)** with Python. Learn how to read a refusal, a replay result and a cleanup receipt.
+- [Find the implementation](../../../implementation/lab-runtime/README.md) for a workspace request, a local example or a shared workflow.
+- [Look up an API operation](reference/api/README.md) for its declared inputs and effects.
+- [Try the Docker example](tutorials/local-docker-product.md) or [review the earlier API40 run](tutorials/current-local-composite.md). The API40 installation was temporary.
 
 ## October 2026 evidence guide
 
-The following pages describe specific versions, installations and observations. Check each example’s prerequisites. For newer code, start from the [shared runtime](../../../implementation/lab-runtime/).
+The material below describes particular builds and installations. D74 and D75 refer to historical baselines. For a current selection, follow the [Project State lookup](../../../authority/project-state-transitions/current.json).
 
 Choose the implementation and the next task before relying on a runtime result.
 

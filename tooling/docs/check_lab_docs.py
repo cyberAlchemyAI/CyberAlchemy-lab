@@ -13,7 +13,28 @@ ROOT = Path(__file__).resolve().parents[2]
 DOCS = Path('docs/lab')
 ENTRY_POINTS = (
     'README.md', 'docs/README.md', 'product/README.md', 'product/lab/README.md',
-    'product/lab/THESIS.md', 'workspaces/products/README.md',
+    'workspaces/products/engineer-assessment/docs/CONTRIBUTING.md',
+    'docs/ROADMAP.md', 'docs/ROADMAP-2026-10-07.md', 'implementation/lab-runtime/README.md',
+    'product/lab/THESIS.md', 'workspaces/README.md', 'workspaces/products/README.md',
+)
+# Include the reader paths linked from the Lab without walking imported source,
+# generated records, local installations or frozen evidence in each workspace.
+ENTRY_POINTS += tuple(
+    f'workspaces/products/{product}/{file}'
+    for product in ('define', 'ontology', 'people-and-teams', 'trusted-dataset-materialization', 'lab-website')
+    for file in (
+        'README.md', 'product/README.md', 'implementation/README.md', 'docs/README.md',
+        'architecture/README.md', 'authority/README.md', 'ontology/README.md',
+        'project/README.md', 'work/README.md',
+    )
+)
+ENTRY_POINTS += tuple(
+    f'workspaces/products/craft/{file}' for file in (
+        'README.md', 'COMPLETE-GUIDE.md', 'docs/README.md', 'docs/construction-feedback-loop.md',
+        'docs/guide/alchlang.md', 'docs/guide/alchlang-profiles.md', 'docs/guide/current-usage.md',
+        'docs/guide/meta-types.md', 'docs/reference/alchlang-grammar.md',
+        'docs/guide/connected-applications.md', 'docs/reference/alchlang-syntax.md',
+    )
 )
 # Match the triple and quadruple backtick fences emitted by the website importer.
 FENCE = re.compile(r'^(`{3,}|~{3,})[^`\n]*\n.*?^\1[ \t]*$', re.M | re.S)
@@ -73,11 +94,30 @@ def check_pages(pages, available, errors):
     return links
 
 
+def check_module_grammar(errors):
+    """Keep the expandable grammar panels in sync with Craft's EBNF."""
+    craft = ROOT / 'workspaces/products/craft'
+    source = craft / 'implementation/cli/docs/COMMERCE-GRAMMAR-V1.ebnf'
+    guide = craft / 'docs/reference/alchlang-grammar.md'
+    if not source.is_file() or not guide.is_file():
+        errors.append('Missing the AlchLang module grammar or its Core EBNF source')
+        return
+    grammar = source.read_text(encoding='utf-8')
+    panels = re.findall(r'^```ebnf\n(.*?)^```$', guide.read_text(encoding='utf-8'), re.M | re.S)
+    # The guide explains the EBNF comments in prose and groups rules by topic.
+    uncommented = re.sub(r'^\(\*.*?\*\)$', '', grammar, flags=re.M | re.S)
+    expected = [line for line in uncommented.splitlines() if line.strip()]
+    shown = [line for block in panels for line in block.splitlines() if line.strip()]
+    if not expected or shown != expected:
+        errors.append(f'Update the EBNF panels in {guide.relative_to(ROOT)} to match {source.name}')
+
+
 def main():
     tracked = git_paths()
     # Include newly authored reader pages before staging. Ignore unrelated local
     # files such as temporary runtime logs that won't exist in a GitHub checkout.
-    new_docs = git_paths('--others', '--exclude-standard', '--', str(DOCS), *ENTRY_POINTS)
+    new_docs = git_paths('--others', '--exclude-standard', '--', str(DOCS), *ENTRY_POINTS,
+                         'workspaces/products/*/WORKSPACE.json')
     available = tracked | new_docs
     pages = {Path(p) for p in ENTRY_POINTS}
     pages.update(p for p in available if p.is_relative_to(DOCS) and p.suffix == '.md')
@@ -98,6 +138,7 @@ def main():
             errors.append(f'Unavailable in Git: {page}')
     for path in tuple(available):
         available.update(path.parents)
+    check_module_grammar(errors)
     links = check_pages(pages, available, errors)
     print(f'Checked {len(pages)} pages, {links} local references, '
           f'{len(manifest["pages"])} imported pages and {len(manifest["assets"])} captured assets.')

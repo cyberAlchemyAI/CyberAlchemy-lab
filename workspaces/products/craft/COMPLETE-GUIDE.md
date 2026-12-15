@@ -1,12 +1,34 @@
 # Craft, from one decision to an application
 
-This guide follows one question all the way through: **should a customer account be recommended for renewal, and can a reviewer save that decision?** We will start with the business example, meet the meta types as they become useful, see their AlchLang declarations, then run the generated application in a local test. The [source files](implementation/cli/examples/technical-profile-source/customer-success-example/README.md) are part of this workspace.
+[Craft home](README.md) · [AlchLang starter](docs/guide/alchlang.md) · [Connected applications](docs/guide/connected-applications.md)
+
+**Should we recommend renewal, and can a reviewer save that recommendation?** Follow one customer account from its first observation to a saved decision. Read the [source](implementation/cli/examples/technical-profile-source/customer-success-example/business.alch) alongside the explanation. Only the final exercise needs a configured environment.
+
+- [Meet the 13 backend meta-types](docs/guide/meta-types.md) or [see the nine used here](#3-meta-types-give-each-part-a-job)
+- [Understand the decision](#1-start-with-the-result-we-want)
+- [Read the AlchLang declarations](#5-write-those-parts-in-alchlang)
+- [See what profiles add](#6-supply-the-rest-of-the-application)
+- [Check the result](#7-run-the-example-and-read-the-result)
 
 ## 1. Start with the result we want
 
 The Customer Success example has an account with **8 active seats out of 10 licensed seats**. Two recorded activities contribute **5 and 10 points**. The authored score is therefore `80 + 5 + 10 = 95`. With no open escalation, the authored policy suggests **Renew**. A reviewer may approve that recommendation for account version **3**; an attempted review of version **2** must be rejected as stale.
 
 The review request also carries a short discussion and references to its source material. The local [review cases](implementation/cli/examples/technical-profile-source/customer-success-example/fixtures/business-cases.json) provide that context; the connected cited-answer path has additional provenance checks. These are teaching rules, not a prediction or an industry standard. The point is that every result has a named input and a rule we can inspect. The [account fixture](implementation/cli/examples/technical-profile-source/customer-success-example/fixtures/account.json) contains the account values.
+
+### Predict what changes
+
+**The score does not choose the action.** The policy looks at open escalations and seat usage directly. Keep the ten licensed seats and the same 15 activity points, then change one input at a time.
+
+| Active seats | Open escalations | Score | Suggested action | Why |
+| --- | --- | --- | --- | --- |
+| 8 | 0 | 95 | `Renew` | At least half the seats are active. |
+| 8 | 1 | 95 | `SupportReview` | An escalation takes priority even with the same score. |
+| 5 | 0 | 65 | `Renew` | Exactly half passes the policy's threshold. |
+| 4 | 0 | 55 | `AdoptionReview` | Fewer than half are active. |
+| 4 | 1 | 55 | `SupportReview` | Both conditions apply and the first one wins. |
+
+The first row is the supplied account. The remaining rows are predictions from [`HealthScore` and `SuggestedAction`](implementation/cli/examples/technical-profile-source/customer-success-example/business.alch). If the business changes its renewal threshold, change the policy. Changing the score calculation alone would leave these recommendations unchanged.
 
 ## 2. What Craft does
 
@@ -18,13 +40,13 @@ Craft helps a team keep **business meaning**, **application construction**, and 
 
 Craft does not choose the renewal policy for the team. The generated application also needs a real host and resources before production use. In this guide, Auth and SQLite resources are local test fixtures.
 
-## 3. Meta types give each part a job
+## 3. Meta-types give each part a job
 
-A **meta type** says what role a declaration has in an application. For example, an account snapshot is a value, a saved account has an identity, a Rule answers yes or no, and an Operation performs an action. This vocabulary lets Craft check connections instead of treating every declaration as an arbitrary class or function.
+A **[meta-type](docs/guide/meta-types.md)** says what role a declaration has in an application. For example, an account snapshot is a value, a saved account has an identity, a Rule answers yes or no, and an Operation performs an action. This vocabulary lets Craft check connections instead of treating every declaration as an arbitrary class or function.
 
-The Customer Success application uses these nine of the 13 active backend meta types:
+The Customer Success application uses nine of the 13 active backend meta-types.
 
-| Meta type | Plain meaning | Customer Success part |
+| Meta-type | Plain meaning | Customer Success part |
 | --- | --- | --- |
 | **Value Object** | A value described by its fields. | `AccountSnapshot`, `Activity`, `ReviewRequest`, `RenewalReview` |
 | **Enum** | One choice from a named set. | `Renew`, `AdoptionReview`, `SupportReview` |
@@ -36,9 +58,9 @@ The Customer Success application uses these nine of the 13 active backend meta t
 | **Query** | A declared read of stored information. | `ReadAccount` |
 | **Operation** | A declared action and result. | `EvaluateRenewal`, `ReviewRenewal` |
 
-The other four backend meta types are useful in other applications: an **Interface** describes an exposed boundary, an **Event** names something that happened, a **State Machine** describes legal state changes, and a **Workflow** coordinates ordered work. They are part of the model, but this Customer Success business file does not need to declare them. Availability in generated code still depends on the selected profile. The [plain-language glossary](docs/reference/concepts.md) covers all 13; UI meta types have separate candidate standing.
+The other four backend meta-types appear in the [Commerce example](docs/guide/meta-types.md#read-one-connection). An **Interface** describes an exposed boundary, an **Event** names something that happened, a **State Machine** describes legal state changes, and a **Workflow** coordinates ordered work. Customer Success uses only the nine roles above. Availability in generated code depends on the selected profile. The [plain-language glossary](docs/reference/concepts.md) covers all 13 backend types.
 
-An AlchLang **Entry** is the named callable boundary for an Operation or Query. It carries an access requirement. An Entry is not a fourteenth backend meta type. A **profile** is also separate from the meta types: it selects *how supported declarations are built and run*.
+An AlchLang **Entry** is the named callable boundary for an Operation or Query. It carries an access requirement. A **profile** selects how supported declarations are built and run. Both sit outside the 13 backend meta-types.
 
 ## 4. Connect the parts into an application
 
@@ -54,7 +76,7 @@ The connection is the important part: a score alone does not save a review, and 
 
 ## 5. Write those parts in AlchLang
 
-AlchLang is the `.alch` language used to author this supported business model. Its first line names a module and version. The following excerpts are from the [actual Customer Success source](implementation/cli/examples/technical-profile-source/customer-success-example/business.alch); each section shows one connection, while the full file contains every required field and handler.
+AlchLang is the `.alch` language used to author this supported business model. Its first line names a module and version. The excerpts below group related declarations from the [complete Customer Success source](implementation/cli/examples/technical-profile-source/customer-success-example/business.alch). Use the complete file when running the example. It includes the declarations between these excerpts.
 
 ### Give the account a shape and a stored identity
 
@@ -204,18 +226,70 @@ The [example project file](implementation/cli/examples/technical-profile-source/
 
 ## 7. Run the example and read the result
 
-From the Lab root in the configured Linux environment, [build the local Craft source](implementation/README.md) once. Then run the focused portfolio test:
+### Check the outcome without running a service
 
-```sh
-node workspaces/products/craft/implementation/run.mjs build
+Compare [the stored account](implementation/cli/examples/technical-profile-source/customer-success-example/fixtures/account.json) with [the five review cases](implementation/cli/examples/technical-profile-source/customer-success-example/fixtures/business-cases.json). Each case supplies an input and the expected outcome.
+
+| Case | Expected outcome |
+| --- | --- |
+| Current account, matching action, evidence and approval | A review with score `95` and action `Renew`. |
+| An older version of the account | `account-version-stale` |
+| A recommendation that disagrees with the policy | `recommendation-action-mismatch` |
+| The reviewer declines | `review-declined` |
+| The evidence lacks a required citation | `citation-context-invalid` |
+
+A well-formed citation alone cannot tell you who produced the answer or whether it can still be shared. [Follow the permissioned RAG example](docs/guide/connected-applications.md) to see how to check those questions.
+
+### Inspect the source and selected profiles
+
+This intermediate step needs the built [checkout tools](docs/guide/current-usage.md#before-you-run-an-example) and Python 3. It reads the business source, SQLite profile and HTTP routes without starting the portfolio test or writing a review. Run it in Bash from the Lab root.
+
+```bash
+impl="$PWD/workspaces/products/craft/implementation"
+app="$impl/cli/examples/technical-profile-source/customer-success-example"
+report=$(mktemp)
+ALCHLANG_DOMAINSPEC_PACKAGE_ROOT="$impl/cli" \
+  node "$impl/alchlang/dist/generic-composition-cli.js" inspect \
+  --source "$app/business.alch" \
+  --profile "$app/contracts/selected-profile.json" \
+  --http-profile "$app/contracts/http-profile.json" > "$report"
+python3 - "$report" <<'PY'
+import json, sys
+from pathlib import Path
+
+report = json.loads(Path(sys.argv[1]).read_text())
+print(report["profile"]["id"], report["http_contract"]["profile"]["id"])
+for item in report["reachable_operations"]:
+    print(item["operation"])
+print(report["qualification"])
+PY
+```
+
+You should see the two selected profiles and the three Operations that the compiler can reach.
+
+```text
+customer-success-sqlite CustomerSuccessHttp
+CustomerSuccess.EvaluateRenewal
+CustomerSuccess.RecordAccount
+CustomerSuccess.ReviewRenewal
+http-source-capture-only;runtime-pending
+```
+
+The last line tells you how far the check went. The compiler read the source and the HTTP contract. To find out whether the review is actually saved, continue to the test below.
+
+### Run the focused application test
+
+Start with the [setup checks](docs/guide/current-usage.md#before-you-run-an-example). This test requires the portfolio dependencies, including the AI transport package, as well as a built Core and AlchLang. If you have those prerequisites, run this from the Lab root.
+
+```bash
 CRAFT_PORTFOLIO_LIBRARY_ROOT="$PWD/workspaces/products/craft/implementation/cli/examples/technical-profile-source" \
   node --test --test-name-pattern=generated.customer-success.domain \
   workspaces/products/craft/implementation/verification/portfolio-business-applications.test.mjs
 ```
 
-This test checks and generates the Customer Success application, opens its protected local runtime, records the account, submits the review, reads the saved result, and checks rejection cases. The current focused run passed: **1 test, 0 failures**. Its [business cases](implementation/cli/examples/technical-profile-source/customer-success-example/fixtures/business-cases.json) expect score `95` and action `Renew`; a request for account version `2` is rejected with `account-version-stale` and is not saved. It also checks permission denial and command replay.
+Read the [test source](implementation/verification/portfolio-business-applications.test.mjs) alongside the runner output. Look for the Customer Success test to run and pass. It generates a protected local service, records an account, submits a review, reads the saved value and checks rejection, permission denial and replay. A missing dependency during import means the test has not reached those checks.
 
-This is local behavior evidence using fixture Auth and SQLite. It does not establish a live CRM read, production identity setup, model quality, hosting, or permission to deploy. The connected cited-answer path has separate checks and source-release requirements described in the [application example](implementation/cli/examples/technical-profile-source/customer-success-example/README.md).
+A passing run gives local evidence using fixture identities and SQLite. It does not establish a live CRM read, production identity setup, model quality, hosting, or permission to deploy. The connected cited-answer path has separate checks and source-release requirements described in the [application example](implementation/cli/examples/technical-profile-source/customer-success-example/README.md).
 
 ## Continue from here
 

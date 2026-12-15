@@ -1,3 +1,5 @@
-# Define — architecture
+# Define · Architecture
 
-This is the architecture area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+Follow the [launcher](../define-alch) to the [AlchLang CLI](../implementation/cli/alchlang/README.md). [Preparation](../implementation/cli/alchlang/preparation/README.md) gathers the meaning and source material. [Lab integration](../docs/INTEGRATION.md) keeps the owner decision separate from that preparation.
+
+[Define home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

@@ -1,3 +1,5 @@
-# Ontology — work
+# Ontology · Work and evidence
 
-This is the work area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+The [first lifecycle plan](plans/0001-event-sourced-ontology-first-vertical/PLAN.md) explains an early implementation goal. Compare it with the [recorded checks](../implementation/ontology-lifecycle/ARCHITECTURE.md#implementation-and-recorded-checks) before drawing conclusions about what ran. Browse [research](research/) and [proposals](proposals/) for alternatives.
+
+[Ontology home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

@@ -32,7 +32,7 @@ For a different question, such as which project state is selected today, begin a
 
 ## Optional checks in a checkout
 
-Run these commands from the repository root with Python 3.
+The workspace checks use Python 3 and `jsonschema`. Run them from the repository root with the dependencies installed, or follow the [isolated setup](runtime/quickstart.md#set-up-python). You can skip straight to the file comparison below with just the Python standard library.
 
 ```bash
 python3 implementation/lab-runtime/lab.py workspace verify
@@ -61,6 +61,7 @@ A match means the bytes agree with this specific decision. If the check fails, c
 
 ## Keep going
 
+- [Follow the connection from a capability back to this thesis](../../workspaces/products/ontology/docs/README.md) and check the recorded relationship.
 - [Read another record](how-to/read-a-record.md) to practice checking scope.
 - [Follow the export incident](tutorials/incident-walkthrough.md) to see how evidence affects a proposed change.
 - [Find a product workspace](../../workspaces/products/README.md) to explore its implementation.

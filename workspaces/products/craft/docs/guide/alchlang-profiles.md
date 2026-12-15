@@ -1,12 +1,24 @@
 # AlchLang profiles: selection and creation
 
-A **profile** selects a supported technical way to realize checked AlchLang meaning. The `.alch` source says what an account, decision, or operation means. A profile selects admitted capabilities, bounds, code layout, HTTP routes, storage, Auth binding, or another supported mechanism. It cannot supply missing business facts, change an authored permission, invent a native implementation, or turn a local check into a deployed service.
+Start with a [meta-type](meta-types.md) to decide what a declaration means. A **profile** tells Craft how to implement supported declarations. The `.alch` source says what an account, decision, or operation means. A profile selects admitted capabilities, bounds, code layout, HTTP routes, storage, Auth binding, or another supported mechanism. It cannot supply missing business facts, change an authored permission, invent a native implementation, or turn a local check into a deployed service.
 
 The [step-by-step Craft guide](../../COMPLETE-GUIDE.md) shows where profiles fit around a whole Customer Success application. Start profile editing with the [small ReviewDesk Rule](alchlang.md#start-with-one-rule): its source, profile and bounds are short enough to inspect together. The [syntax reference](../reference/alchlang-syntax.md) explains its declarations.
+
+## Which file should change?
+
+| Requested change | Edit or inspect | Check afterwards |
+| --- | --- | --- |
+| Reject flagged requests | The Rule in [business.alch](../../implementation/alchlang/examples/generic-rule/business.alch) | Run all four [Boolean cases](alchlang.md#change-one-condition). |
+| Reduce the accepted input size | The selected profile and matching computation bounds | Keep the Rule fixed and test the new limit. |
+| Change a renewal URL | The [HTTP profile](../../implementation/cli/examples/technical-profile-source/customer-success-example/contracts/http-profile.json) | Check the route still invokes the intended Entry. |
+| Change who may request an answer | The [Entry](../../implementation/cli/examples/technical-profile-source/permissioned-rag-application-example/entries.alch) and the host's authorization setup | Test both allowed and denied identities. |
+| Let support use a released answer | The [system dependencies](../../implementation/cli/examples/technical-profile-source/connected-operations-example/system.alch) and producer's read contract | Check [what happens when a source is revoked](connected-applications.md#what-if-access-changes-after-approval). |
 
 ## First profile: keep the same ReviewDesk Rule
 
 The [starter project](../../implementation/alchlang/examples/generic-rule/README.md) contains three inputs: `business.alch` declares `Request` and `IsVerified`; [profile.json](../../implementation/alchlang/examples/generic-rule/profile.json) selects the Node target, capabilities and limits; [contracts/bounds.json](../../implementation/alchlang/examples/generic-rule/contracts/bounds.json) declares matching authored computation limits. The starter exercise generates and runs the Rule.
+
+If you changed the Rule in the previous lesson, repeat the [copy and inspection step](alchlang.md#inspect-a-working-copy) first. Use the original expression for this experiment.
 
 After copying the starter into a project with the matching packages installed, or into the `$RUN` directory in the [checkout exercise](alchlang.md#start-with-one-rule), make a **new local profile variant** that accepts at most 2,048 input bytes instead of 4,096. Keep the business Rule unchanged. A profile cannot silently override the authored bounds, so change the limit in both files. Change into the directory containing `business.alch` (`cd "$RUN"` for the checkout exercise), then run:
 
@@ -30,9 +42,10 @@ npx --no-install alchlang-generic generate --source business.alch --profile prof
 node exercise.mjs generated-2048
 ```
 
-With the **checkout**, use its built source CLI, then exercise the result:
+With the **checkout**, inspect the updated selection before generating and exercising the result.
 
 ```sh
+node "$CLI" inspect --source business.alch --profile profile.json > inspection-2048.json
 ALCHLANG_DOMAINSPEC_PACKAGE_ROOT="$REPO/workspaces/products/craft/implementation/cli" \
   node "$REPO/workspaces/products/craft/implementation/alchlang/dist/generic-composition-cli.js" \
   generate --source business.alch --profile profile.json --rule ReviewDesk.IsVerified \
@@ -41,6 +54,24 @@ node exercise.mjs generated-2048
 ```
 
 Use a new output directory. The generated Rule still returns true or false from `verified`; the profile change affects the maximum accepted input size and gives the selection a distinct ID. In a focused checkout test with the current source CLI, this variant generated successfully and the exercise passed its true, false and wrong-type cases. The example is a bounded **variant of an admitted recipe**, not a new generator or a different business rule. A project that needs storage, Auth or HTTP must use the corresponding admitted profile family.
+
+### Test the boundary
+
+From the same directory as `generated-2048`, try two copies of the same JSON request. Trailing spaces change the byte count without changing the values of the fields.
+
+```bash
+node --input-type=module <<'JS'
+import { evaluate } from './generated-2048/rule.mjs'
+const input = JSON.stringify({ request: { verified: true, flagged: false } })
+for (const size of [2048, 2049]) {
+  const bytes = new TextEncoder().encode(input.padEnd(size, ' '))
+  const result = await evaluate(bytes)
+  console.log(bytes.length, result.ok)
+}
+JS
+```
+
+Expected output is `2048 true` followed by `2049 false`. Here `result.ok` tells you whether evaluation succeeded. The second request exceeded the input budget. The Rule never got to decide whether that request was verified.
 
 ## Which profile do you need?
 

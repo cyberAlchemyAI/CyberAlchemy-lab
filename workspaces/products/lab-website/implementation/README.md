@@ -1,3 +1,5 @@
-# CyberAlchemy Lab website — implementation
+# Website implementation
 
-This is the implementation area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+Start with [the site build guide](site/README.md) for Python requirements, commands and output locations. The [build script](site/build.py) produces the static site in `site/dist/`. The [design notes](site/DESIGN.md) explain the intended presentation.
+
+For a change affecting both GitHub and the website, [locate the source](../docs/README.md) before rebuilding. A [Markdown import](../../../../docs/lab/MAINTENANCE.md) and [deployment](site/DEPLOYMENT.md) each require a separate step.

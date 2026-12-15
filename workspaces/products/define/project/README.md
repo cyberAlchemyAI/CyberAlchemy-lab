@@ -1,3 +1,5 @@
-# Define — project
+# Define · Project context
 
-This is the project area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+The [integration notes](../docs/INTEGRATION.md) explain how to choose a project and work context when preparing a request. The [missing row example](../../../../docs/lab/how-to/use-define.md) is a teaching fixture and supplies no project assignment.
+
+[Define home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

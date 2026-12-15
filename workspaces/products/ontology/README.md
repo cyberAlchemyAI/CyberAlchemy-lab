@@ -1,23 +1,19 @@
-# Ontology workspace
+# Ontology
 
-## Current workspace layout
+[All products](../README.md) · [Lab documentation](../../../docs/lab/README.md)
 
-This Product has one canonical home. Its Project coordination and Work stay here. The current profile is [WORKSPACE.json](WORKSPACE.json); model selection is [authority/workspace-model-binding.json](authority/workspace-model-binding.json).
+How do we know why a capability exists, and what happens to that explanation when its source changes? Ontology organizes concepts and the connections between them so a reader can follow each claim back to a source version.
 
- | Area | Responsibility |
- | --- | --- |
- | [product/](product/) | Product identity, capabilities and features |
- | [project/](project/) | Project coordination records |
- | [work/](work/) | Goals, plans, tasks, research and outcomes |
- | [authority/](authority/) | Local contracts, bindings and retained authority records |
- | [ontology/](ontology/) | Product-owned meanings and models |
- | [architecture/](architecture/) | Design, patterns and constraints |
- | [implementation/](implementation/) | Product-owned executable source |
- | [docs/](docs/) | Explanations and reference documentation |
+## Start here
 
-Shared operations and execution are selected from the Lab; no runtime is installed or copied into this workspace. Use this workspace path directly.
+[Trace a capability to the Lab thesis](docs/README.md) with two records and one connection. You can read the files on GitHub or verify the connection with Python 3.
 
+[Package design](implementation/ontology-package/PRODUCT.md) describes the information carried in a map. [Ontology Lifecycle](implementation/ontology-lifecycle/README.md) covers changes, history and reconstruction. The [project reference](project/lifecycle-project.ref.json) identifies the upstream project.
 
-This Product has one home containing Product records, Project coordination, Work, authority selections, ontology, architecture, implementation and docs. WORKSPACE.json records the physical location and shared Lab references. Original candidate/source standing and historical evidence are preserved.
+## Workspace map
 
-Implementation packages are [ontology-package](implementation/ontology-package/) and [ontology-lifecycle](implementation/ontology-lifecycle/). The Project identity stays in its upstream carrier, selected by [reference](project/lifecycle-project.ref.json). Both packages use existing shared Rust tools; their historical validation receipts remain historical.
+- [Product](product/README.md) describes the purpose and boundaries. [Implementation](implementation/README.md) explains what is available to run or inspect.
+- [Project](project/) and [Work](work/) hold coordination and task records.
+- [Authority](authority/), [Ontology](ontology/) and [Architecture](architecture/) hold local references, model material and design notes.
+
+The [workspace profile](WORKSPACE.json) and [model binding](authority/workspace-model-binding.json) describe how this product uses shared Lab operations.

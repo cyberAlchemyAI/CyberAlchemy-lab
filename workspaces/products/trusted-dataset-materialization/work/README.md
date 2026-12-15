@@ -1,3 +1,5 @@
-# Trusted Dataset Materialization — work
+# Trusted Dataset Materialization · Work and evidence
 
-This is the work area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+The [migration record](../../../../evidence/migrations/cyberalchemy-v2-to-lab/executions/0032-trusted-dataset-product-import/README.md) explains what was imported. Evidence for a future dataset run would need to show what was read, validated and published. See [the example review](../docs/README.md).
+
+[Trusted Dataset Materialization home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

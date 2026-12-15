@@ -1,3 +1,5 @@
-# Ontology — product
+# Ontology product
 
-This is the product area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+The [package design](../implementation/ontology-package/PRODUCT.md) describes how to preserve the identity, meaning and source of each item in a knowledge map. A reader can inspect selected concepts and their connections without treating the map itself as the owner of those meanings.
+
+Start with [one real relationship](../docs/README.md). For version history, see the [lifecycle guide](../implementation/ontology-lifecycle/README.md). For the exact design record and scope, open [product.json](../implementation/ontology-package/product.json).

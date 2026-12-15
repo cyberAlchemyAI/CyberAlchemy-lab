@@ -7,7 +7,10 @@
 | If you need… | Open | How to read it |
 | --- | --- | --- |
 | The product direction | [Lab thesis](../product/lab/THESIS.md) | Who it serves, how it might help and how to challenge it. |
+| How the products fit together | [Architecture overview](lab/architecture.md) | Compare a handoff with the dependencies you can verify in the code. |
 | A practical example | [Trace a real decision](lab/quickstart.md) | Follow the original record through review. |
+| What to test next | [Research agenda](lab/research/README.md) · [Reader worksheet](lab/research/worksheet.md) | Compare proposed studies with existing evidence. |
+| How to run a local check | [Runtime walkthrough](lab/runtime/quickstart.md) · [Handbook](lab/runtime/README.md) | Check workspace selection, then test refusal and replay in a disposable store. |
 | A term or a record format | [Reference library](lab/reference/README.md) | A dated selection of definitions and contracts. |
 | A decision | [Decisions](decisions/) | Check the version and scope the owner actually approved. |
 | What applies now | [Project State lookup](../authority/project-state-transitions/current.json) | Follow the selected path and check its digest. |

@@ -1,54 +1,94 @@
 # Use Define to prepare a meaning for review
 
-[Practical guides](README.md) · [Documentation home](../README.md)
+[Practical guides](README.md) · [Define workspace](../../../workspaces/products/define/README.md) · [Documentation home](../README.md)
 
-Define helps a Work describe a term, its boundaries, and the evidence behind it. It produces a candidate package. The Lab's owner review decides whether that meaning becomes authoritative.
+**What counts as a complete export?** Two people can count the same file and disagree if they expected different accounts, filters or source versions. Define helps a team state what should count and which evidence supports that meaning.
 
-## 1. Open the current CLI
+## 1. Find the missing row
 
-From the repository root:
+The [example request](../../../workspaces/products/define/implementation/cli/alchlang/tests/fixtures/package/request.json) describes a synthetic investigation. Open [the supplied values](../../../workspaces/products/define/implementation/cli/alchlang/tests/fixtures/package/inputs/incident-values.json) and compare the two lists. The account is `acme`, the snapshot is `snapshot-42` and the filters select active records in region `BR`.
+
+From the Lab repository root, you can reproduce the comparison using just Python 3.
+
+```bash
+python3 - <<'PY'
+from pathlib import Path
+import json
+
+case = Path("workspaces/products/define/implementation/cli/alchlang/tests/fixtures/package")
+inputs = json.loads((case / "inputs/incident-values.json").read_text())
+report = json.loads((case / "report.json").read_text())
+missing = set(inputs["expected_ids"]) - set(inputs["observed_ids"])
+print("Missing IDs", sorted(missing))
+print("Assessments executed by Define", report["assessment_execution_count"])
+PY
+```
+
+The comparison prints two lines.
+
+```text
+Missing IDs ['row-5']
+Assessments executed by Define 0
+```
+
+The two lines answer different questions. Python compared the identifiers just now. The [stored preparation report](../../../workspaces/products/define/implementation/cli/alchlang/tests/fixtures/package/report.json) says Define checked the supplied bindings and ran zero domain assessments. The example tests missing identifiers only. Duplicate or unexpected rows would need additional checks.
+
+## 2. State the boundary
+
+A reviewer can now ask three concrete questions.
+
+| Question | Answer in this example |
+| --- | --- |
+| What did we expect? | Every selected identifier from the specified account, snapshot and filters. |
+| What did we observe? | The supplied output lacks `row-5`. The cause remains unknown. |
+| What can we do next? | Investigate with the supplied evidence. Repair and closure need separate authorization. |
+
+Read the [investigation boundary](../../../workspaces/products/define/implementation/cli/alchlang/tests/fixtures/package/inputs/investigation-boundary.json) and [prepare a definition for review](prepare-definition.md). For a discussion of who may approve a repair, see [People and Teams](../../../workspaces/products/people-and-teams/docs/README.md).
+
+## 3. Try the CLI in a configured checkout
+
+The [launcher](../../../workspaces/products/define/define-alch) and [runtime](../../../workspaces/products/define/implementation/cli/alchlang/runtime/build.mjs) select Node 26.12.1 from a sibling `cyberAlchemy-v2` checkout. [CLI startup](../../../workspaces/products/define/implementation/cli/alchlang/runtime/cli.mjs) checks the selected executable even for `--help`. If the sibling runtime is missing, use the file exercise above. Setting `DEFINE_NODE` alone does not supply the pinned runtime.
+
+In a prepared Linux environment, run these commands from the Lab root. The CLI creates a new example under a temporary directory.
 
 ```bash
 CLI=./workspaces/products/define/define
-"$CLI" doctor
 "$CLI" --help
+"$CLI" doctor
+RUN=$(mktemp -d)
+"$CLI" example --output "$RUN/example"
 ```
 
-`doctor` checks the selected implementation and its local context. The [Define workspace](../../../workspaces/products/define/README.md) explains the current implementation and its limits.
+This command creates a **User Journey** example, separate from the export fixture above. For real work, choose the actual project and work context before `import-request`. Follow [semantic preparation](../../../workspaces/products/define/implementation/cli/alchlang/preparation/README.md) for questions, source evidence and revision.
 
-## 2. See the shape of a request
+## 4. Inspect the package and hand it off
+
+| Step | What it establishes |
+| --- | --- |
+| `request` and `prepare` | Capture the request and produce a candidate package. |
+| `inspect --package DIRECTORY` | Examine the exact package before recording a confirmation. |
+| `confirm` | Record an observation bound to that package and request. |
+| Owner review | Decide whether to accept the supplied meaning for a particular scope. |
+
+The [implementation guide](../../../workspaces/products/define/implementation/cli/alchlang/README.md) documents the full command family.
+
+## 5. Preview placement in the owning workspace
+
+If you have a verified portable package, create `placement.json` with its absolute path and the intended workspace. This example uses Craft.
+
+```json
+{
+  "package": "/absolute/path/to/verified/define-package",
+  "workspace": "product/craft"
+}
+```
+
+Preview the destination from the repository root.
 
 ```bash
-"$CLI" example --output /tmp/define-example
+node implementation/lab-workflows/definition-catalog/cli.mjs --file placement.json --dry-run
 ```
 
-This creates a request and source evidence for a User Journey Definition. It does not choose a Project or Work for you. To use the request in an actual session, select your Project and Work context, then use `import-request` with those explicit inputs. Run `"$CLI" --help` for the required arguments.
+Review the selected owner and version. Running the same command without `--dry-run` writes the candidate files. The [placement workflow](../../../implementation/lab-workflows/definition-catalog/README.md) checks the owner mapping and conflicts. The workspace path follows `authority/definitions/<readable-name>/<version>/` and contains `definition.json`, `DEFINITION.md`, `field-lineage.json` and `evidence.json`.
 
-## 3. Prepare and inspect a candidate
-
-After a session has enough source evidence, `request` writes its current request and `prepare` creates a candidate package. Use `inspect --package DIRECTORY` to examine that exact package. `confirm` records an observation bound to the inspected package and request; it does not grant owner approval.
-
-The [AlchLang implementation guide](../../../workspaces/products/define/implementation/cli/alchlang/README.md) describes the current command and verification surface. The [semantic preparation guide](../../../workspaces/products/define/implementation/cli/alchlang/preparation/README.md) explains questions, discovery, field contributions, revision and handoff.
-
-## 4. Hand the meaning to Lab review
-
-A candidate package is one input to a Lab Definition. Follow [Prepare a definition for review](prepare-definition.md) to align its formal meaning, plain explanation, domain context, boundaries, source evidence and owner.
-
-
-## 5. Place the Definition in its owning workspace
-
-Define materializes a portable package. Shared Lab placement gives that output its workspace home. Create a placement request:
-
-    {
-      "package": "/absolute/path/to/verified/define-package",
-      "workspace": "product/craft"
-    }
-
-Run the shared candidate-placement workflow first with --dry-run, then without it to write the files:
-
-    node implementation/lab-workflows/definition-catalog/cli.mjs --file placement.json --dry-run
-    node implementation/lab-workflows/definition-catalog/cli.mjs --file placement.json
-
-The checked path is authority/definitions/<readable-definition-name>/<version>/ inside that workspace, for example workspaces/products/craft/authority/definitions/craft-method/1.0.0-candidate.2/. It contains definition.json, generated DEFINITION.md, field-lineage.json and evidence.json. Shared definitions use the same layout at the Lab root. Stable IDs stay inside records; names lead the folder and human index.
-
-Known definitions use the selected maintenance-home mapping. The workflow materializes through Define again, checks the actual selected workspace and original meaning, and refuses altered owners, unsafe paths or conflicting existing versions. It does not admit the candidate, publish a canonical registry successor or activate a runtime. See [shared placement](../../../implementation/lab-workflows/definition-catalog/README.md).
+Placement leaves acceptance, registry publication and runtime activation to their separate decisions.

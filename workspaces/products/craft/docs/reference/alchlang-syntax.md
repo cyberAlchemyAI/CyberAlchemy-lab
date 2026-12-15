@@ -1,6 +1,25 @@
 # AlchLang syntax and meaning
 
+[Meta-types](../guide/meta-types.md) · [Full module grammar](alchlang-grammar.md) · [Check a file](alchlang-grammar.md#check-a-file)
+
 The [step-by-step Craft guide](../../COMPLETE-GUIDE.md) shows how AlchLang declarations connect inside Customer Success. Use this page to look up the syntax after seeing that application. The same `module`, `value-object`, and `rule` shapes also appear in the complete [ReviewDesk Rule](../guide/alchlang.md#start-with-one-rule) and the larger [ReviewDesk API](../../implementation/alchlang/examples/generic-http/business.alch). This reference covers that **generic application path**. The compiler and selected profile decide exact acceptance, limits, and diagnostics. The [Core generic guide](../../implementation/cli/docs/GENERIC-APPLICATIONS.md) describes cumulative features. The older `application-v1` `domain`/`owner` file format has a [separate reference](../../implementation/alchlang/docs/LANGUAGE.md). Do not combine their headers or profile formats.
+
+## Which declaration fits?
+
+Start with the [13 backend meta-types](../guide/meta-types.md). Each one describes a different job. The [declaration index](alchlang-grammar.md#find-a-declaration) connects those concepts to their keyword and exact grammar. For example, two Operations can both return a review while only one writes it to storage.
+
+| Question | Declaration | Example |
+| --- | --- | --- |
+| What facts travel together? | `value-object` | `AccountSnapshot` groups seat counts and observations. |
+| What value can we compute from them? | `calculation` | `HealthScore` computes a number. |
+| Does one condition hold? | `rule` | `AccountNumbersValid` checks the counts. |
+| Which case takes priority? | `policy` | `SuggestedAction` checks escalation before adoption. |
+| How do we fill the result fields? | `mapping` | `ToRenewalReview` constructs a review value. |
+| Which stored record do we need? | `query` | `ReadAccount` selects an account. |
+| What happens when we try to act? | `operation` | `EvaluateRenewal` enforces a decision. `ReviewRenewal` also saves the result. |
+| Who may call it? | `entry` | `ReviewRenewalEntry` declares access requirements. |
+
+Read the [complete source](../../implementation/cli/examples/technical-profile-source/customer-success-example/business.alch) alongside the [renewal walkthrough](../../COMPLETE-GUIDE.md). For a first edit, [change one Rule](../guide/alchlang.md#change-one-condition).
 
 ## File shape
 

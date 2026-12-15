@@ -10,7 +10,9 @@ Check the `pages` list in the [import manifest](IMPORT-MANIFEST.json) before edi
 - **Reader navigation** such as the [documentation home](README.md), [walkthrough](quickstart.md), [product thesis](../../product/lab/THESIS.md) and section indexes outside the manifest is maintained as Markdown.
 - **Captured assets** retain their exact bytes. Their internal relative links use the original source layout. Keep the [source index](assets/README.md) up to date so readers can find navigable versions.
 
-Run `python3 tooling/docs/check_lab_docs.py` from the repository root after changing documentation. This checks local links, headings, anchors, images and manifest hashes. It skips external URLs and the contents of frozen evidence files.
+Run `python3 tooling/docs/check_lab_docs.py` from the repository root after changing documentation. This checks local links, headings, anchors, images and manifest hashes. It covers the Lab edition, the main product guides and the workspace entry points listed in the checker. It skips external URLs and the contents of frozen evidence files.
+
+The checker compares the expandable panels in the [AlchLang module grammar](../../workspaces/products/craft/docs/reference/alchlang-grammar.md) with the [Core EBNF](../../workspaces/products/craft/implementation/cli/docs/COMMERCE-GRAMMAR-V1.ebnf). Keep productions in source order. The comparison skips blank lines and standalone EBNF comments.
 
 The `github-v2` formatting pass updated the checked-in Markdown and its output hashes using the existing edition. The source hashes and capture dates still describe the original website import. A fresh import requires a reviewed website build.
 
@@ -45,6 +47,10 @@ Each diagram also carries its labels in the Markdown text. The company-brain ove
 The reference selection is dated in [the catalog](reference/catalog-snapshot.json). Current source links may evolve after import. Check the import manifest and repository authority selection before relying on a captured version as the current governing one.
 
 Operational descriptions keep the selected runtime's source profile and evidence scope. Research ambitions, plans, candidate implementations and admitted implementations retain distinct standing.
+
+## GitHub exercises
+
+Maintain the [reader worksheet](research/worksheet.md) alongside the website study questions. The importer sends readers of the JavaScript form to that worksheet. It also links the historical runtime overview to the [local walkthrough](runtime/quickstart.md). Keep these two guides outside the import manifest. When changing those links, update `github_markdown` in the importer and check the corresponding generated pages and manifest hashes.
 
 ## Runtime handbook
 

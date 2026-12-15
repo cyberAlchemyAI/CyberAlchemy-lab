@@ -6,9 +6,10 @@ Start with the [Lab product thesis](../../../product/lab/THESIS.md) for the prob
 
 | If you are wondering… | Read |
 | --- | --- |
+| Which products actually depend on each other? | [Architecture overview](../architecture.md) and [source walkthrough](../tutorials/trace-product-connections.md) |
 | Who can approve a change? | [Authority](authority.md) and [lifecycle](lifecycle.md) |
 | What did the team actually observe? | [Evidence](provenance.md) |
-| How can a new agent continue the work? | [Sessions and memory](agents-and-memory.md) |
+| How can a new agent continue the work? | [Sessions and memory](agents-and-memory.md) and [Agent Reasoning Engine](agent-reasoning-engine.md) |
 | Which parts have been demonstrated? | [Operational scope](operational-scope.md) |
 
 The chapters follow one fictional customer export. [Read the incident](../tutorials/incident-walkthrough.md) if you would like to see the case first.

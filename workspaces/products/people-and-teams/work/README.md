@@ -1,3 +1,5 @@
-# People and Teams — work
+# People and Teams · Work and evidence
 
-This is the work area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+For evidence about the model import, read the [migration verification](../../../../evidence/migrations/cyberalchemy-v2-to-lab/executions/0072-people-teams-context-import/verification.json). For a template showing how to communicate the limits of an assignment, see [the sample handoff](../docs/README.md#write-a-handoff-the-next-person-can-use).
+
+[People and Teams home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

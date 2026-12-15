@@ -1,3 +1,5 @@
-# Ontology — architecture
+# Ontology · Architecture
 
-This is the architecture area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+Start with [the lifecycle architecture](../implementation/ontology-lifecycle/ARCHITECTURE.md) for the event history behind the map. Then read [relationship integration](../implementation/ontology-lifecycle/RELATIONSHIP-INTEGRATION.md) to see which checks belong to the wider Lab.
+
+[Ontology home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

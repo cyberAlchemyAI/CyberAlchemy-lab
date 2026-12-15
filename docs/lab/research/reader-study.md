@@ -1,19 +1,15 @@
-[Documentation home](../README.md)
+[Documentation home](../README.md) · [Research agenda](README.md)
 
 <a id="reader-study"></a>
 
 # Try the Lab documentation
 
-Use [Start here](../start-here.md) and the rest of the site to answer the tasks. We are evaluating the documentation. You may skip a task or stop. Your answers stay on this page until you download them; there is no upload or background storage. Refreshing loses unsaved answers.
-
 <a id="reader-form"></a>
-
-Anonymous participant codeRole or perspective (optional)Prior Lab familiarityBrowser, device and any assistive technology I agree to share these answers for this documentation review.
-
 <a id="tasks"></a>
 
-Anything difficult, useful or missing?
+**[Open the 12-question reader worksheet](worksheet.md)**. Choose the export investigation, the tour of the Lab or both. You may skip any task.
 
 <a id="comments"></a>
-
 <a id="download-status"></a>
+
+The interactive form runs on the website. On GitHub, keep answers in your own notes and share them only by agreement. Facilitators can use the [study record](study-record.md) to summarize findings.

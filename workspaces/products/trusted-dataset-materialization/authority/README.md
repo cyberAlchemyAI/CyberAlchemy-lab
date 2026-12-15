@@ -1,3 +1,5 @@
-# Trusted Dataset Materialization — authority
+# Trusted Dataset Materialization · Authority and scope
 
-This is the authority area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+The [workspace binding](workspace-model-binding.json) describes the workspace model. For the scope of the dataset proposal, open the [import result](../../../../evidence/migrations/cyberalchemy-v2-to-lab/executions/0032-trusted-dataset-product-import/result.json) and check `operational_use_authorized`. It is false for that import.
+
+[Trusted Dataset Materialization home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

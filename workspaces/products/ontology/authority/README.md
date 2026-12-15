@@ -1,3 +1,5 @@
-# Ontology — authority
+# Ontology · Authority and scope
 
-This is the authority area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+Start with the [definition index](definitions/DEFINITIONS-INDEX.md) for the vocabulary owned here. For a particular connection, check the records and the decision covering that instance. The [capability example](../docs/README.md) shows the process.
+
+[Ontology home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

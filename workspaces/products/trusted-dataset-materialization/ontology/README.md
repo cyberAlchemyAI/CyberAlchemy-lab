@@ -1,3 +1,5 @@
-# Trusted Dataset Materialization — ontology
+# Trusted Dataset Materialization · Concepts and relationships
 
-This is the ontology area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+An input snapshot, a published dataset version and a checkpoint answer different questions. They identify what was read, what became available and how far the reader can resume. Follow [the recovery example](../docs/README.md) and inspect the [source reference](../product/product-source.ref.json).
+
+[Trusted Dataset Materialization home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

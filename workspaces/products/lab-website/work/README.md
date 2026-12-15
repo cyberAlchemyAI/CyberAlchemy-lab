@@ -1,3 +1,5 @@
-# CyberAlchemy Lab website — work
+# Lab website · Work and evidence
 
-This is the work area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+The [Lab and Craft content proposal](proposals/0010-lab-craft-content/PROPOSAL.md) and its [content map](proposals/0010-lab-craft-content/CONTENT-MAP.md) show how the material was planned. For an edit today, [find the maintained source](../docs/README.md) before changing any copy.
+
+[Lab website home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

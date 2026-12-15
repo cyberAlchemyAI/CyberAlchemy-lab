@@ -1,3 +1,5 @@
-# Define — authority
+# Define · Authority and scope
 
-This is the authority area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+The [local definition index](definitions/DEFINITIONS-INDEX.md) lists the meanings held here. [The recorded selection](../docs/CURRENT-AUTHORITY.json) identifies specific versions and decisions at its recorded revision. Check the owning decision before relying on an earlier design reference.
+
+[Define home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

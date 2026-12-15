@@ -1,3 +1,5 @@
-# CyberAlchemy Lab website — architecture
+# Lab website · Architecture
 
-This is the architecture area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+The [design notes](../implementation/site/DESIGN.md) describe presentation. The [build guide](../implementation/site/README.md) covers inputs and generated outputs. For the separate conversion to Markdown, see [GitHub documentation maintenance](../../../../docs/lab/MAINTENANCE.md).
+
+[Lab website home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

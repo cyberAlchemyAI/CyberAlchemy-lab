@@ -1,3 +1,5 @@
-# Ontology — ontology
+# Ontology · Concepts and relationships
 
-This is the ontology area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+This folder concerns the model of the Ontology product itself. The [product ontology](../implementation/ontology-package/product-ontology/) sits with its package. If you want to understand an ordinary knowledge map first, [follow the connection between two Lab records](../docs/README.md).
+
+[Ontology home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

@@ -159,10 +159,9 @@ scope. Exact selected consumer bindings, if any, still need separate inspection.
 
 ## Source Basis
 
-This develops the [Craft thesis](../product/PRODUCT-THESIS.md) under the
-[Product Thesis document contract](/home/vlad_/projects/cyberAlchemy-v2/product/PRODUCT-THESIS-DOCUMENT-TYPE.md) and the
-parent [CyberAlchemy thesis](/home/vlad_/projects/cyberAlchemy-v2/product/PRODUCT-THESIS.md) and
-[work-loop explanation](/home/vlad_/projects/cyberAlchemy-v2/product/CYBERNETIC-WORK-LOOP.md). ARE's
-[reasoning-and-learning explanation](/home/vlad_/projects/cyberAlchemy-v2/agent-reasoning-engine/REASONING-AND-LEARNING.md)
-informs the distinction between feedback, retained evidence, and tested engine
-changes; it does not prove that Craft's integrated construction loop exists.
+This develops the [Craft thesis](../product/PRODUCT-THESIS.md). The original
+CyberAlchemy product thesis, its document contract and the work-loop explanation
+provide historical context. The upstream ARE reasoning and learning notes
+inform the distinction between feedback, retained evidence and tested changes.
+For the Lab's own account, read [Operational learning](../../../../docs/lab/guide/operational-learning.md).
+The integrated Craft construction loop still needs separate evidence.

@@ -1,23 +1,19 @@
-# Trusted Dataset Materialization workspace
+# Trusted Dataset Materialization
 
-## Current workspace layout
+[All products](../README.md) · [Lab documentation](../../../docs/lab/README.md)
 
-This Product has one canonical home. Its Project coordination and Work stay here. The current profile is [WORKSPACE.json](WORKSPACE.json); model selection is [authority/workspace-model-binding.json](authority/workspace-model-binding.json).
+A reporting job stops halfway through an export. Which rows were validated, what was published, and where should a retry begin? This product proposal describes how to turn a fixed set of inputs into a dataset version with a traceable history.
 
- | Area | Responsibility |
- | --- | --- |
- | [product/](product/) | Product identity, capabilities and features |
- | [project/](project/) | Project coordination records |
- | [work/](work/) | Goals, plans, tasks, research and outcomes |
- | [authority/](authority/) | Local contracts, bindings and retained authority records |
- | [ontology/](ontology/) | Product-owned meanings and models |
- | [architecture/](architecture/) | Design, patterns and constraints |
- | [implementation/](implementation/) | Product-owned executable source |
- | [docs/](docs/) | Explanations and reference documentation |
+## Start here
 
-Shared operations and execution are selected from the Lab; no runtime is installed or copied into this workspace. Use this workspace path directly.
+[Review a failed export and a safe retry](docs/README.md). Compare the proposed checks with the evidence in the repository.
 
+The [product reference](product/product-source.ref.json) identifies an imported candidate. This workspace contains its design and migration evidence. The proposal does not demonstrate a running publication service.
 
-This Product has one home containing Product records, Project coordination, Work, authority selections, ontology, architecture, implementation and docs. WORKSPACE.json records the physical location and shared Lab references. Original candidate/source standing and historical evidence are preserved.
+## Workspace map
 
-The existing Product candidate is selected by [reference](product/product-source.ref.json). Imported Product/context evidence remains in the historical migration ledger; no duplicate executable implementation or runtime is created.
+- [Product](product/README.md) describes the purpose and boundaries. [Implementation](implementation/README.md) explains what is available to run or inspect.
+- [Project](project/) and [Work](work/) hold coordination and task records.
+- [Authority](authority/), [Ontology](ontology/) and [Architecture](architecture/) hold local references, model material and design notes.
+
+The [workspace profile](WORKSPACE.json) and [model binding](authority/workspace-model-binding.json) describe how this product uses shared Lab operations.

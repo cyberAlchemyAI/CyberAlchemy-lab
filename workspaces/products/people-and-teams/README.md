@@ -1,23 +1,19 @@
-# People and Teams workspace
+# People and Teams
 
-## Current workspace layout
+[All products](../README.md) · [Lab documentation](../../../docs/lab/README.md)
 
-This Product has one canonical home. Its Project coordination and Work stay here. The current profile is [WORKSPACE.json](WORKSPACE.json); model selection is [authority/workspace-model-binding.json](authority/workspace-model-binding.json).
+A person can belong to a team, be responsible for investigating an incident and still need someone else to approve a repair. This workspace explains how those facts differ.
 
- | Area | Responsibility |
- | --- | --- |
- | [product/](product/) | Product identity, capabilities and features |
- | [project/](project/) | Project coordination records |
- | [work/](work/) | Goals, plans, tasks, research and outcomes |
- | [authority/](authority/) | Local contracts, bindings and retained authority records |
- | [ontology/](ontology/) | Product-owned meanings and models |
- | [architecture/](architecture/) | Design, patterns and constraints |
- | [implementation/](implementation/) | Product-owned executable source |
- | [docs/](docs/) | Explanations and reference documentation |
+## Start here
 
-Shared operations and execution are selected from the Lab; no runtime is installed or copied into this workspace. Use this workspace path directly.
+[Decide who can approve a repair](docs/README.md) in a fictional export investigation.
 
+The [model reference](ontology/model-source.ref.json) points to the retained domain model. It includes concepts and relationships. Real personnel records, team membership and permissions are outside the import.
 
-This Product has one home containing Product records, Project coordination, Work, authority selections, ontology, architecture, implementation and docs. WORKSPACE.json records the physical location and shared Lab references. Original candidate/source standing and historical evidence are preserved.
+## Workspace map
 
-The exact imported domain model is selected by [reference](ontology/model-source.ref.json). Context and runtime import archives remain retained migration evidence, rather than unpacked into another runtime. Person and Team are entities within this scope.
+- [Product](product/README.md) describes the purpose and boundaries. [Implementation](implementation/README.md) explains what is available to run or inspect.
+- [Project](project/) and [Work](work/) hold coordination and task records.
+- [Authority](authority/), [Ontology](ontology/) and [Architecture](architecture/) hold local references, model material and design notes.
+
+The [workspace profile](WORKSPACE.json) and [model binding](authority/workspace-model-binding.json) describe how this product uses shared Lab operations.

@@ -4,6 +4,8 @@
 
 Start with the **[Lab product thesis](THESIS.md)**. It explains who the Lab serves, what a better handoff would look like and what evidence would change the product direction.
 
+The [product roadmap](../../docs/ROADMAP.md) follows the work from a disposable example to a proposed owner pilot. The [research agenda](../../docs/lab/research/README.md) describes how to measure whether a better handoff justifies the extra work.
+
 ## From intent to acceptance
 
 | Question | Read | What it tells you |

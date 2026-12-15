@@ -136,6 +136,24 @@ def catalog_navigation(text):
 
 def github_markdown(text, output):
     """Adapt website navigation and layout without editing fenced source examples."""
+    if output == 'research/reader-study.md':
+        # The website renders the questions with JavaScript. GitHub needs a static route.
+        return """[Documentation home](../README.md) · [Research agenda](README.md)
+
+<a id="reader-study"></a>
+
+# Try the Lab documentation
+
+<a id="reader-form"></a>
+<a id="tasks"></a>
+
+**[Open the 12-question reader worksheet](worksheet.md)**. Choose the export investigation, the tour of the Lab or both. You may skip any task.
+
+<a id="comments"></a>
+<a id="download-status"></a>
+
+The interactive form runs on the website. On GitHub, keep answers in your own notes and share them only by agreement. Facilitators can use the [study record](study-record.md) to summarize findings.
+"""
     sections = re.split(r'(^````[^\n]*\n.*?^````[ \t]*$|^```[^`\n]*\n.*?^```[ \t]*$)', text, flags=re.M | re.S)
     first = sections[0]
     if output.startswith('reference/records/'):
@@ -155,14 +173,14 @@ def github_markdown(text, output):
     if output == 'runtime/README.md':
         header = """## Choose a starting point
 
-- [Verify a workspace](../quickstart.md) in this checkout using Python 3.
-- [Run the disposable Docker fixture](tutorials/local-docker-product.md) to try a local example.
-- [Look up an API operation](reference/api/README.md) to see its declared inputs and effects.
-- [Review the earlier API40 run](tutorials/current-local-composite.md) for historical results. Its temporary installation is no longer available.
+- **[Check a workspace and try a local change](quickstart.md)** with Python. Learn how to read a refusal, a replay result and a cleanup receipt.
+- [Find the implementation](../../../implementation/lab-runtime/README.md) for a workspace request, a local example or a shared workflow.
+- [Look up an API operation](reference/api/README.md) for its declared inputs and effects.
+- [Try the Docker example](tutorials/local-docker-product.md) or [review the earlier API40 run](tutorials/current-local-composite.md). The API40 installation was temporary.
 
 ## October 2026 evidence guide
 
-The following pages describe specific versions, installations and observations. Check each example’s prerequisites. For newer code, start from the [shared runtime](../../../implementation/lab-runtime/).
+The material below describes particular builds and installations. D74 and D75 refer to historical baselines. For a current selection, follow the [Project State lookup](../../../authority/project-state-transitions/current.json).
 
 """
         if '## Choose a starting point' not in first:

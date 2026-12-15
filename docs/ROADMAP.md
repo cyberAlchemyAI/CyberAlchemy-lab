@@ -1,166 +1,54 @@
-# CyberAlchemy Lab roadmap
+# CyberAlchemy Lab product roadmap
 
-Status: **proposed roadmap for review**. Baseline inspected: **2026-10-07, repository D75**.
-Authority effect: **none**. This document sequences work; it does not admit a package or authorize its execution.
+[Product thesis](../product/lab/THESIS.md) · [Research agenda](lab/research/README.md) · [Try the runtime](lab/runtime/quickstart.md) · [October proposal](ROADMAP-2026-10-07.md)
 
-The [complete milestone and implementation analysis with DAG plan](plans/0009-lab-integrated-roadmap/PLAN.md)
-decomposes this roadmap into task contracts, evidence gates and dependency waves.
+**Proposed priorities as of 15 December 2026.** The next product question is whether a repository owner can stop work, return in a fresh session and make the right decision from the records alone. This roadmap proposes how to test that. It sets no release date or permissions.
 
 ## Destination
 
-CyberAlchemy Lab should let humans and ephemeral Agents turn intent into governed work, produce traceable evidence and durable lessons, update Project State through exact authority, and reconstruct fresh Context and Ontology Views for subsequent sessions.
+A customer reports missing rows in an export. One person checks the source, records the discrepancy and leaves. A second person should be able to reproduce the finding, see what is still uncertain and determine who can authorize a repair. If a repair fails, the next investigation should benefit from that evidence.
 
-The **Lab Product** provides that repeatable capability. The **migration Project** delivers a bounded transition from selected CyberAlchemy-v2 material into the Lab. Completing an import, a runtime implementation, or the migration Project does not by itself prove Product value or establish a stable release.
-
-The complete operating loop is:
-
-```text
-Intent -> resolution and scoped work -> Define / Design / Plan
-       -> authorized human or Agent work -> Implementation and observations
-       -> evidence and assessment -> reviewed admission / revision / withdrawal
-       -> Project State and independent semantic / governance histories
-       -> rebuilt Context / Ontology Views -> next ephemeral session
-
-Failures and challenges -> assessment -> operational lesson
-                       -> later lesson application -> outcome assessment
-```
-
-These arrows describe workflow order. They are not declarations of global Relation Kinds. Implementation belongs in the loop; declaring intent does not establish implementation or satisfaction.
+That is the [product thesis](../product/lab/THESIS.md) in one case. Keeping records takes time. We need to measure whether a better handoff saves enough effort to justify it.
 
 ## Where we are
 
-| Area | Current evidence | Remaining frontier |
+| Evidence you can inspect | What it establishes | What still needs work |
 | --- | --- | --- |
-| Definitions, Artifact Types, relations, integrated model | Admitted model and registries, including the D70 integrated model and D74 transaction surface. | Exercise contracts together in actual work; correct specific gaps through exact revisions. |
-| Operational foundation | Admitted roots, records, histories and Project State through D75; earlier governed Agent episode. | Repeatable operation across subsequent admissions. |
-| Local runtime v1 | D75 admitted the exact implementation; its validation covers its frozen D74 profile. | A reviewed successor that continues across authority changes. |
-| Runtime v2 | D75 source-profile candidate; recorded evidence: 38 passing tests and an isolated Work/context demo. | Candidate admission is pending. Its frozen lookup binding still requires a continuity design before we rely on repeated operation. |
-| Agent context | Implemented session memory expiry/closure, fresh context generation and source/HEAD invalidation. | Demonstrate continuity across real sessions using durable, approved Project State. |
-| Ontology and migration | Existing ontology lifecycle library, adapters and migration prototypes have scoped evidence. | Integrate them with the Lab's selected authority, mappings and queries; establish complete coverage only for declared scopes. |
-| Learning, Product and release | Contracts exist; a Product Capability is declared. | Real lesson application, realization/adoption evidence, user outcomes, operable packaging and an exact stable-release decision. |
+| [Trace the thesis decision](lab/quickstart.md) | A reader can compare a real file with the exact version covered by a decision. | Check whether new readers reach the right conclusion unaided. |
+| [Run the local Work example](lab/runtime/quickstart.md) | A temporary store can reject an altered proposal, accept the original and replay it in another process. | Recover a real owner's work after a restart on a configured host. |
+| [Shared workflow](../implementation/lab-runtime/shared-workflow.json) and [verification report](../work/plans/shared-definitions-records-r5/REPORT.md) | A specific definitions and records workflow has checks for generation, replay and recovery. | Identify which guarantees carry over to each proposed owner task. |
+| [Historical lookup experiment](lab/experiments/strattum-project-state-timeline-20261027.md) | One local experiment tested time-based selection and a denied request. | Repeat across independent cases, including changed permissions and stale evidence. |
 
-**Assessment:** the bounded foundation proof is established. The next milestone is repeatable real local operation. The whole Lab and stable `v1.0.0` remain unfinished.
+The October plan used D75 as its baseline. Later work includes [Decision 0076](decisions/0076-shared-definitions-records-activation/DECISION.md) and the [Definition migration under Decision 0077](decisions/0077-definition-v2-canonical-migration/decision.json). The shared workflow selects 0077. For a live question, start with the [Project State lookup](../authority/project-state-transitions/current.json) and check the exact decision for that operation.
+
+## What to do next
+
+1. **Now — make the handoff measurable.** Choose one repository revision and an export case. Prepare the expected answer from the source records. Record which files, permissions and tools the next person gets. Use the [reader worksheet](lab/research/worksheet.md) to find navigation problems early.
+2. **Next — repeat on an owner’s installation.** Close the first session, start a new one and recover the state. Repeat with a changed source or expired permission. Keep the failed attempts, recovery steps and elapsed time. Stop if the second session relies on private notes or takes an unauthorized action.
+3. **Then — try a second case.** Test whether a reviewed lesson helps another investigator, including a case where its assumptions no longer hold. Compare total authoring and investigation time with a plain handoff using the [study record](lab/research/study-record.md).
+
+The reader study can begin independently. The [owner pilot](../product/lab/release-candidates/v1/PRODUCT-ACCEPTANCE.md#three-owner-journeys) requires a person responsible for a real repository.
 
 ## Five milestones
 
-| Layer | Milestone | Result visible to the user | Exit condition |
-| --- | --- | --- | --- |
-| **L0** | Foundation and controlled proof | Inspect admitted state; demonstrate one exact local transaction, replay and ephemeral context. | Exact contracts, implementation and scoped proof exist. Established for the admitted v1/D74 envelope. |
-| **L1 — next** | Repeatable real local operation | Finish one real Work cycle; admit its selected results; reconstruct them in a fresh session after another admission. | Reviewed source-profile continuity, measured replay behavior, real workflow evidence, restart/recovery and explicit local/repository authority boundaries. |
-| **L2** | Integrated work and learning | Engineering and research work connect to Product/Project context; failures become assessed lessons that can be applied later. | Representative workflows exercise the relevant contracts and exact relations, including a later lesson application and assessed outcome. |
-| **L3** | Coherent ontology and controlled migration | Explain meaning, authority, provenance, implementation, evidence and gaps for the selected Lab scope. | Deterministic projections, exact source mappings, challenge/lifecycle joins and selected migration closure are evidenced. |
-| **L4** | Usable Product and stable release | An operator can install, use, recover and upgrade a bounded Lab product; a pilot shows useful outcomes. | Exact release package meets the stability prerequisites and receives the owner release decision. |
+The labels follow the [integrated plan](plans/0009-lab-integrated-roadmap/PLAN.md). Each row describes the evidence to seek before moving on. Work on later milestones can provide useful examples without closing earlier ones.
 
-Milestone closure order: **L0 -> L1 -> L2 -> L3 -> L4**. Ontology mapping and Product acceptance design can begin earlier where their inputs exist; the DAG records these dependencies. Ontology queries and selected source migration can support earlier layers. L3 establishes their broader integration and declared coverage; it is not the first time either is used.
+| Milestone | Outcome | Evidence to advance |
+| --- | --- | --- |
+| **L0 · Foundation and controlled proof** | Reviewers can identify the exact scope of a decision. | Reconcile the [foundation](decisions/0071-cyberalchemy-lab-operational-foundation-admission/DECISION.md) and [v1 runtime](decisions/0075-lab-operational-runtime-v1-admission/DECISION.md) decisions with the versions under test. |
+| **L1 · Repeatable real local operation** | An owner can stop and resume safely. | Reproduce an authorized change, refusal, retry, restart and recovery on the selected installation. Record what persists and what expires. |
+| **L2 · Integrated work and learning** | A later task can use an earlier result and detect when it no longer applies. | Trace one failure through review to a later outcome. Include a case where reuse would be wrong. |
+| **L3 · Coherent ontology and controlled migration** | A reader can trace imported concepts to their original meaning. | For each selected input, show its origin, mapping and disposition. Expose unresolved relationships and test rollback. |
+| **L4 · Usable product and stable release** | An owner can perform the three journeys below. | Evaluate the full acceptance contract, resolve gaps and obtain the release decision for the exact reviewed version. |
 
-### L0 — Foundation and controlled proof
+## What would justify v1.0.0?
 
-**After this layer, we know whether** exact authority, deterministic state and ephemeral context can support a bounded operational transaction.
+The [proposed acceptance contract](../product/lab/release-candidates/v1/PRODUCT-ACCEPTANCE.md) specifies 13 conditions and 34 operations for the local candidate. It asks a human owner to complete three journeys.
 
-- **Minimum working unit / included scope:** admitted operational roots and contracts; one reviewed implementation; isolated transaction, fresh-process replay and session closure. This proof already exists within the v1 envelope.
-- **Outcome / risk reduced:** inspectable state and attributable changes, without treating a view or a session as durable authority.
-- **Cost drivers:** contract alignment, exact source capture, transaction generation and validation.
-- **Exit evidence / decision:** D70–D75 admissions and v1 validation establish their stated scopes. The v2 receipt supplies additional candidate evidence, not v2 admission.
-- **Deferred:** a permanent operator/store, repeatable repository promotion, complete work workflows, complete ontology coverage and stable release.
+- **Check a definition.** Distinguish current, historical and unapproved examples using their exact records.
+- **Trace a project to its product.** Explain the value, work, decisions and connections. Flag missing links.
+- **Resume after a session closes.** Reconstruct the evidence and trace a change through a failure, a lesson and a later outcome.
 
-### L1 — Repeatable real local operation
+Record wrong answers, help needed, attempts and time alongside successes. Candidate review, observed operation and a stable release decision each require their own evidence. A migration or a passing example alone cannot establish product value.
 
-**After this layer, we know whether** the Lab can continue trustworthy work as authority changes, without rebuilding the executable for every admission.
-
-- **Minimum working unit:** one real Work cycle followed by a new admission, process restart and a fresh Agent session that reconstructs the approved result.
-- **Included scope:** independently versioned, reviewed source-profile selection; explicit old-store compatibility/migration behavior; measured replay and, where justified, verified acceleration; exact local transaction and repository promotion boundaries; one selected evidence/lesson record persisted through review.
-- **Outcome / risk reduced:** the user can perform the next piece of work without losing history or reading stale authority. A local store does not silently become repository authority.
-- **Cost drivers:** continuity design, replay measurements, regression evidence, operator configuration and selected source-reference repairs.
-- **Exit evidence:** exact before/after profiles and histories; proof that frozen packages remain unchanged; observed operation timings; fresh-process replay and recovery; approved real records; expired session memory and reconstructed next-session context.
-- **Promotion decision:** review the revised package and realistic example, then decide its exact implementation/profile effects together where appropriate. Provisioning and adoption require their explicit scope; deterministic admission consequences require no extra bookkeeping approval.
-- **Deferred:** full workflow coverage, broad migration, network services and Product-scale operation.
-
-### L2 — Integrated work and learning
-
-**After this layer, we know whether** the contracts form a usable work system and whether lessons can improve later work.
-
-- **Minimum working unit:** one engineering workflow and one research/experiment workflow, plus a failure -> lesson -> later application -> outcome assessment sequence.
-- **Included scope:** Intent/resolution, goals, Product and Project context, scoped Work, Define/Design/Plan, Implementation, evidence and satisfaction assessment; declared experiment connections to research and other permitted endpoints; human/Agent actors, delegation, assignment, actions and tools; classifications, Failure Modes/Occurrences, Incidents, Challenge Contracts/Events, reflections and Operational Lessons.
-- **Outcome / risk reduced:** inspect what was intended, executed, observed, accepted, learned and subsequently applied. A generic record writer is not treated as evidence that every workflow works.
-- **Cost drivers:** workflow orchestration, carrier/schema integration, relation coverage, permission boundaries and assessed examples.
-- **Exit evidence:** exact records and valid declared relations for representative cases; traceable inputs/outputs; challenge disposition; later lesson application and assessed outcome. Selected, applied, compliant, beneficial and causally effective remain separate claims.
-- **Promotion decision:** admit the exact workflow implementations and necessary contract revisions; assess realization, adoption and outcome evidence separately within the declared effects.
-- **Deferred:** exhaustive domain workflows, automatic lesson promotion and broad autonomous operation.
-
-### L3 — Coherent ontology and controlled migration
-
-**After this layer, we know whether** the selected Lab scope can be reconstructed and explained coherently across source meaning, authority, implementation and evidence.
-
-- **Minimum working unit:** one declared domain slice with exact artifact-to-Node and relation-to-Edge mappings, lifecycle/challenge joins, and a selected CyberAlchemy-v2 import with source-to-Lab traceability.
-- **Included scope:** reuse/adapt existing ontology components; Authority, Provenance and Lifecycle queries; declared local edge namespaces; independent semantic/governance histories, Cuts and Views; coverage and freshness reports; selected byte inventories, import dispositions and unresolved-gap accounting.
-- **Outcome / risk reduced:** the user can ask what a subject means, why its state counts, where it came from, what implements it and what remains unknown. Imported evidence cannot silently become authority.
-- **Cost drivers:** adapter fit, namespace/identity mapping, exact revisions, source reconciliation and coverage obligations.
-- **Exit evidence:** deterministic rebuilds and cursor/digest parity; separate global Typed Relations and ontology-local Edges; challenge joins; complete disposition of the selected migration inventory. Broader coverage remains explicitly bounded.
-- **Promotion decision:** review exact mappings, adapters, selected imports and any required extensions. Source retirement or cutover needs an explicitly declared effect.
-- **Deferred:** unselected legacy material, ontology Nodes for every inventory file, automatic source retirement and assumed transitive import closure.
-
-### L4 — Usable Product and stable release
-
-**After this layer, we know whether** the bounded Lab product is useful and operable enough to release as stable `v1.0.0`.
-
-- **Minimum working unit:** a reproducible operator installation, one chosen user interface and a real pilot spanning work, review, recovery and fresh context.
-- **Included scope:** coherent inspection/review UX; installation/configuration; upgrade/export/recovery; selected Capability Realization Bindings and adoption evidence; conformance/outcome measurements; release documentation; private/public boundary review; exact packaging and rollback evidence.
-- **Outcome / risk reduced:** users can operate the Lab and understand its guarantees; Product value is assessed rather than inferred from implementation admission.
-- **Cost drivers:** usability, packaging, operational verification, pilot support and release evidence.
-- **Exit evidence:** accepted Product/architecture and authority boundaries; completed private/public review; deterministic validation of every admitted release artifact; pilot outcomes; exact release manifest and owner release decision.
-- **Promotion decision:** stable release for the exact package. Publication/deployment effects must be stated in the chosen release scope.
-- **Deferred unless selected requirements justify them:** multi-host writes, persistent network services, external integrations and multiple frontends. They are not automatic prerequisites for the first stable release.
-
-## Immediate sequence: L1
-
-1. **Design continuity.** Separate immutable executable packages from explicitly reviewed source profiles; specify profile selection, compatibility and transition. Preserve exact historical profiles and reject silent rebases.
-2. **Measure replay.** Separate source capture, store replay, schema checks and context generation timings. Add verified caching/checkpoints only where the measurements justify them; retain full replay as the verification path.
-3. **Prepare one reviewable successor.** Reconcile the selected scope's source gaps, bind exact package/profile/evidence and show an example of continued operation after another admission. Existing out-of-scope gaps remain visible.
-4. **Review and admit the chosen effects.** One owner response can cover independent decision cores in one exact envelope. Generated State, history and bookkeeping consequences follow from that transaction.
-5. **Provision the explicitly authorized operational branch.** Select operator, configuration, key custody and store. Establish how selected local results are proposed for repository admission.
-6. **Complete real work and prove continuity.** Review selected outputs/evidence, persist an assessed lesson when supported, close the Agent session, restart and reconstruct the approved state for the next session.
-
-The existing v2 suite took about 18 minutes with six isolated workers. That is suite duration, not measured transaction latency. Its passing receipt supports its exact candidate; any revised successor needs its own appropriate evidence before admission.
-
-## Example of the destination
-
-For a real task such as correcting an unresolved version reference:
-
-1. A human selects the intent, scope and satisfaction check.
-2. A fresh Agent receives a Context View bound to the selected State, plus an Ontology View of the relevant contracts, exact relations, history and gaps.
-3. Its assignment and tool permissions bound the investigation. It produces a proposed correction and observed evidence.
-4. A failed check can yield a classified Failure Occurrence, assessment and proposed Operational Lesson; it does not establish a general lesson by itself.
-5. The human reviews the exact correction, evidence and supported lesson. The authorized transaction persists its selected effects and deterministic State/history consequences.
-6. The session closes and short memory expires. A subsequent Agent reconstructs context from durable Project State and projections.
-7. Later work records a Lesson Application and Outcome Assessment, so the Lab can distinguish stored advice from advice that helped.
-
-## Guarantees preserved through every milestone
-
-- Machine Agents remain ephemeral; durable continuity belongs to Project State. Session memory belongs only to its session and expires.
-- Effective admission comes from exact Decisions/overlays, not source-body lifecycle labels or file presence.
-- Global connections use declared Relation Kinds, typed axes, exact endpoint versions and closed qualifiers. Extensions are declared and reviewed. Ontology-local Edges retain their separate meaning.
-- Semantic and governance histories remain independent. Context/Ontology Views, indexes and snapshots are rebuildable projections, not replay authority.
-- Implementation admission, realization binding, adoption, execution permission, observed liveness, Product value and release are distinct effects/claims.
-- Review the revised package and realistic example before admission. Bundle related effects where appropriate; do not ask for a second approval for deterministic bookkeeping.
-
-## Existing plans and authority
-
-| Source | How this roadmap uses it |
-| --- | --- |
-| [Integrated model](../authority/ontology-integration/candidates/0003-definition-complete-runtime-integration/MODEL.md), [D70 admission](decisions/0070-definition-complete-lab-model-admission/DECISION.md) | Contract/model foundation for the entire loop. Candidate-era headings are interpreted through the effective admission. |
-| [D74](decisions/0074-governance-transaction-surface-admission/DECISION.md), [D75](decisions/0075-lab-operational-runtime-v1-admission/DECISION.md) | Transaction governance and exact v1 Implementation admission. Decision numbers are not runtime versions or roadmap phases. |
-| [Plan 0008 completion audit](plans/0008-lab-operational-runtime/COMPLETION-AUDIT.md) | Delivered local runtime mechanisms; L1 extends continuity and real use rather than rebuilding them. Historical baseline statements remain scoped to that audit. |
-| [v2 review](../implementation/lab-runtime/v2/REVIEW.md), [validation receipt](../implementation/lab-runtime/v2/receipts/validation.json) | Candidate D75 integration and recorded proof; no implicit v2 admission. |
-| [Plan 0007](plans/0007-governance-architecture-ontology/PLAN.md) | Governance graph obligations. Reconcile its older task frontier against Plan 0008 implementation evidence; audit remaining mappings, authority and coverage before restarting work. |
-| [Ontology migration plan 0006](migration-plans/0006-ontology-product-first-stable-candidate-v1/PLAN.md), [v4 prototype](../workspaces/products/ontology/implementation/bindings/event-runtime/v4/README.md) | Reusable ontology/migration evidence. Their scoped completion is not whole-Lab stable release. |
-| [Root stability prerequisites](../README.md#stability-claim) | Minimum stable release gate for L4. |
-
-## Scope and planning rule
-
-This is a dependency roadmap, not a calendar commitment. Estimate each next bounded milestone after selecting its exact work scope.
-
-Layer value = decision unlocked + user outcome + risk reduced.
-Layer cost = implementation time + verification time + coordination burden.
-Stop a layer when another addition contributes less value to its decision than moving to the next layer. Preserve earlier guarantees at every transition.
-
-**Recommended next layer: L1.** The first next deliverable is the continuity design and a concrete successor plan; it is not another broad vocabulary expansion or a stable-release claim.
+[Six proposed product journeys](../product/lab/design/journeys/project-lifecycle.md) · [Local release criteria](../product/lab/release-candidates/v1/PRODUCT-ACCEPTANCE.md#acceptance-conditions) · [Original milestone details](ROADMAP-2026-10-07.md#five-milestones)

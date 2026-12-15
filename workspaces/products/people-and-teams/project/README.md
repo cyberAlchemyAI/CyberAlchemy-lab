@@ -1,3 +1,5 @@
-# People and Teams — project
+# People and Teams · Project context
 
-This is the project area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+The [product record](../product/README.md) describes the model. For the project-specific question of who can approve a change, look for a named assignment and the scope of the decision in that project. [Try the repair example](../docs/README.md) before applying it to real work.
+
+[People and Teams home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

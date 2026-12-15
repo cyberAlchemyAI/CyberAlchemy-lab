@@ -1,3 +1,5 @@
-# People and Teams — authority
+# People and Teams · Authority and scope
 
-This is the authority area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+The [definition index](definitions/DEFINITIONS-INDEX.md) describes local meanings. To establish a particular person’s authority, look for the applicable decision or delegation as well as a role assignment. [Compare those records](../docs/README.md) in a fictional investigation.
+
+[People and Teams home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

@@ -1,3 +1,5 @@
-# CyberAlchemy Lab website — ontology
+# Lab website · Concepts and relationships
 
-This is the ontology area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+For the concepts presented on the site, browse the [reference library](../../../../docs/lab/reference/README.md) and its [captured catalog](../../../../docs/lab/reference/catalog-snapshot.json). For the product that builds and tracks knowledge maps, see [Ontology](../../ontology/README.md).
+
+[Lab website home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)

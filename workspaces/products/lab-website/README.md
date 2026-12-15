@@ -1,23 +1,19 @@
-# CyberAlchemy Lab website workspace
+# Lab website
 
-## Current workspace layout
+[All products](../README.md) · [Lab documentation](../../../docs/lab/README.md)
 
-This Product has one canonical home. Its Project coordination and Work stay here. The current profile is [WORKSPACE.json](WORKSPACE.json); model selection is [authority/workspace-model-binding.json](authority/workspace-model-binding.json).
+The website presents the Lab guides, essays, diagrams and reference library as a static site. The GitHub edition is maintained separately so readers can also follow the material directly in a repository viewer.
 
- | Area | Responsibility |
- | --- | --- |
- | [product/](product/) | Product identity, capabilities and features |
- | [project/](project/) | Project coordination records |
- | [work/](work/) | Goals, plans, tasks, research and outcomes |
- | [authority/](authority/) | Local contracts, bindings and retained authority records |
- | [ontology/](ontology/) | Product-owned meanings and models |
- | [architecture/](architecture/) | Design, patterns and constraints |
- | [implementation/](implementation/) | Product-owned executable source |
- | [docs/](docs/) | Explanations and reference documentation |
+## Start here
 
-Shared operations and execution are selected from the Lab; no runtime is installed or copied into this workspace. Use this workspace path directly.
+[Find the right file to edit](docs/README.md) before changing an article, diagram or link.
 
+[Build the site](implementation/site/README.md) for a local preview. The [design guide](implementation/site/DESIGN.md) covers presentation, and [deployment instructions](implementation/site/DEPLOYMENT.md) cover publishing. The Python environment is shared at the Lab root.
 
-This Product has one home containing Product records, Project coordination, Work, authority selections, ontology, architecture, implementation and docs. WORKSPACE.json records the physical location and shared Lab references. Original candidate/source standing and historical evidence are preserved.
+## Workspace map
 
-Current application source is in [implementation/site](implementation/site/). Its existing Python environment is shared at the Lab root .local/shared-environments/lab-website/venv and linked from the site; it was moved, not copied.
+- [Product](product/README.md) describes the purpose and boundaries. [Implementation](implementation/README.md) explains what is available to run or inspect.
+- [Project](project/) and [Work](work/) hold coordination and task records.
+- [Authority](authority/), [Ontology](ontology/) and [Architecture](architecture/) hold local references, model material and design notes.
+
+The [workspace profile](WORKSPACE.json) and [model binding](authority/workspace-model-binding.json) describe how this product uses shared Lab operations.

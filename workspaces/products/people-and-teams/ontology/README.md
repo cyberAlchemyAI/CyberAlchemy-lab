@@ -1,3 +1,5 @@
-# People and Teams — ontology
+# People and Teams · Concepts and relationships
 
-This is the ontology area of this Product workspace. Existing subject identities and source standing are retained. Shared operations are selected from the Lab; no independent runtime or native authority is created by this directory. See ../WORKSPACE.json and the workspace overview.
+The [model reference](model-source.ref.json) selects the [retained model](../../../../evidence/migrations/cyberalchemy-v2-to-lab/executions/0072-people-teams-context-import/ontology.json). Read `boundaries` first. The model describes Person and Team as concepts and contains no employee roster.
+
+[People and Teams home](../README.md) · [Reader guide](../docs/README.md) · [Workspace profile](../WORKSPACE.json)
