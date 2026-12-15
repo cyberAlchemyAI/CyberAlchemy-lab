@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Agent
-
 <a id="def-cal-definition-agent"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Agent

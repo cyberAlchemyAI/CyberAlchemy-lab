@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Artifact
-
 <a id="def-cal-definition-artifact"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Artifact

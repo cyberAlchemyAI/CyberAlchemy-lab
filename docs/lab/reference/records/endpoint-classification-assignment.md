@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Classification assignment
-
 <a id="endpoint-classification-assignment"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Classification assignment

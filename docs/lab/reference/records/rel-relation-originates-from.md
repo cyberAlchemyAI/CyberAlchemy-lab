@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# originates-from
-
 <a id="rel-relation-originates-from"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / originates-from

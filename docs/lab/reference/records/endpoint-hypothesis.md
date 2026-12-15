@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Hypothesis
-
 <a id="endpoint-hypothesis"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Hypothesis

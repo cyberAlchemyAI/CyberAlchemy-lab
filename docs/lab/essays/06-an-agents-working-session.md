@@ -6,7 +6,7 @@ Part II · The Lab model Essay 06 · 4 minute read
 
 <a id="essay-6-title"></a>
 
-## An agent’s working session
+# An agent’s working session
 
 A new agent starts the export investigation on Monday. Last week’s review is unavailable as private recollection. The agent needs selected software, current evidence, the project goal and tool permission. The Lab prepares an explicit session for one temporary machine instance and saves useful knowledge outside it.
 

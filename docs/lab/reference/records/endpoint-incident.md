@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Incident
-
 <a id="endpoint-incident"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Incident

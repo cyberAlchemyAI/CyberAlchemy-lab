@@ -6,7 +6,7 @@ Part I · Governance Essay 01 · 4 minute read
 
 <a id="essay-1-title"></a>
 
-## Authority begins with meaning
+# Authority begins with meaning
 
 An AI sales agent prepares a renewal quote. The number looks plausible. Before anyone sends it, though, we need to understand what counts as a renewal, which pricing rule applies and who has permission to commit the company to the price. An approval button records a choice. The definitions and rules explain what that choice means.
 

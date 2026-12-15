@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Drift assessment · v1
-
 <a id="type-cal-artifact-type-drift-assessment-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Drift assessment · v1

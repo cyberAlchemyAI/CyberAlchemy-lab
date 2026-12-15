@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Definition
-
 <a id="def-cal-definition-definition"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Definition

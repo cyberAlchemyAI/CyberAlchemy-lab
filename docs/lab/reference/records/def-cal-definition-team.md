@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Team
-
 <a id="def-cal-definition-team"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Team

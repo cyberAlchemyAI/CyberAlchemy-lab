@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# contributes-to
-
 <a id="rel-relation-contributes-to"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / contributes-to

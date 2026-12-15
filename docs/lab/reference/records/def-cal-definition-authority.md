@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Authority
-
 <a id="def-cal-definition-authority"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Authority

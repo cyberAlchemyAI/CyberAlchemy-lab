@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Decision
-
 <a id="def-cal-definition-decision"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Decision

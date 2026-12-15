@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Challenge contract
-
 <a id="endpoint-challenge-contract"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Challenge contract

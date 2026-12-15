@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Context request
-
 <a id="endpoint-context-request"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Context request

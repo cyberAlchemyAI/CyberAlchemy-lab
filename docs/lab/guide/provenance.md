@@ -4,13 +4,11 @@
 
 <a id="evidence"></a>
 
-02
-
 <a id="evidence-title"></a>
 
 ## Show what the evidence actually supports
 
- [Explore this in the system map ↑](system-map.md#system-map) 
+[Explore this in the system map ↑](system-map.md#system-map)
 
 The agent saves the missing identifiers and the comparison that found them. A reviewer should be able to recover the exact inputs, the operation and the responsible recorder. Provenance supplies that account. Here is its meaning in the Lab’s Definition format.
 
@@ -122,36 +120,24 @@ Provenance in the incident
 
 Follow the comparison for INC-0241 back through its saved inputs, method and recorded observation. The authority records permit the investigation. The source trail explains the assessment it supports.
 
-1. #### Identify the two inputs
-
-    Source records · exact versions and file digests 
+1. **Identify the two inputs** —  Source records · exact versions and file digests
 
    **Required set · S1**
 
    **10,000 identifiers** Northstar · `status = active`
 
-   
-
    **Saved output · E12**
 
    **9,800 exported rows** Run 12 · service revision 7
-2. #### Compare the actual row identifiers
-
-    Comparison method · version 2 
+2. **Compare the actual row identifiers** —  Comparison method · version 2
 
    Method 2 identifies the required identifiers absent from E12. The counts are useful context, but they would not tell us which rows are missing. The comparison has to retain the identifiers.
 
-   
-
    200 required identifiers are absent.
-3. #### Save what was observed and how
-
-    Operational Observation · version 1 
+3. **Save what was observed and how** —  Operational Observation · version 1
 
    Session 12 records the missing identifiers, exact sources, method execution and limitations. Export run 12 and investigation session 12 happen to share a number. They are still separate records.
-4. #### Use the evidence for a bounded assessment
-
-    Evidence Set supports Failure Assessment 
+4. **Use the evidence for a bounded assessment** —  Evidence Set supports Failure Assessment
 
    An Evidence Set keeps the sources and comparison together for this claim, including counterevidence and gaps. It supports an assessment of E12 under definition 1.0.0, for this account, filters and snapshot.
 
@@ -205,7 +191,12 @@ For E12, the omission is confirmed. Cause and recovery are still unestablished.
 
 ![From saved inputs and output to a bounded incident assessment](../assets/diagram-32fe200c6211.svg)
 
-**Diagram labels:** Northstar incident · inspect the basis of the omission claim. · Sources · S1 + output E12 Northstar · active · Comparison · Required identifiers minus output identifiers · Evidence Set · 200 required identifiers missing · Assessment · Omission confirmed Cause unresolved · Showing missing rows does not yet establish why they are missing.
+<details>
+<summary>Read the diagram labels</summary>
+
+Northstar incident · inspect the basis of the omission claim. · Sources · S1 + output E12 Northstar · active · Comparison · Required identifiers minus output identifiers · Evidence Set · 200 required identifiers missing · Assessment · Omission confirmed Cause unresolved · Showing missing rows does not yet establish why they are missing.
+
+</details>
 
 ### Read this diagram as text
 
@@ -246,3 +237,7 @@ A trail identifies who recorded or transformed information. To find out whether 
 [Source](../reference/records/def-cal-definition-source.md#def-cal-definition-source) · [Provenance](../reference/records/def-cal-definition-provenance.md#def-cal-definition-provenance) · [Measurement Method](../reference/records/def-cal-definition-measurement-method.md#def-cal-definition-measurement-method) · [Measurement Result](../reference/records/def-cal-definition-measurement-result.md#def-cal-definition-measurement-result) · [Evidence](../reference/records/def-cal-definition-evidence.md#def-cal-definition-evidence) · [Evidence Set](../reference/records/def-cal-definition-evidence-set.md#def-cal-definition-evidence-set) · [Finding](../reference/records/def-cal-definition-finding.md#def-cal-definition-finding) · [Operational Observation](../reference/records/def-cal-definition-operational-observation.md#def-cal-definition-operational-observation) · [Observation](../reference/records/def-cal-definition-observation.md#def-cal-definition-observation) · [Research Run](../reference/records/def-cal-definition-research-run.md#def-cal-definition-research-run) · [Failure Occurrence](../reference/records/def-cal-definition-failure-occurrence.md#def-cal-definition-failure-occurrence) · [Failure Assessment](../reference/records/def-cal-definition-failure-assessment.md#def-cal-definition-failure-assessment) · [Incident](../reference/records/def-cal-definition-incident.md#def-cal-definition-incident)
 
 - [CyberAlchemy Lab operational foundation](../../../authority/operational-foundations/candidates/0001-cyberalchemy-lab-foundation/FOUNDATION.md)
+
+---
+
+[← Authority and meaning](authority.md) · [Guide contents](README.md) · [Lifecycle and admission →](lifecycle.md)

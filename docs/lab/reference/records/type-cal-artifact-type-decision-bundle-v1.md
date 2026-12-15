@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Decision bundle · v1
-
 <a id="type-cal-artifact-type-decision-bundle-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Decision bundle · v1

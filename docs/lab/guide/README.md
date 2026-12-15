@@ -2,7 +2,16 @@
 
 [Documentation home](../README.md)
 
-Begin with [the introduction](introduction.md), then read the chapters in order or choose a question.
+Start with the [Lab product thesis](../../../product/lab/THESIS.md) for the problem this model tries to solve. Then [read the introduction](introduction.md) or choose a question.
+
+| If you are wondering… | Read |
+| --- | --- |
+| Who can approve a change? | [Authority](authority.md) and [lifecycle](lifecycle.md) |
+| What did the team actually observe? | [Evidence](provenance.md) |
+| How can a new agent continue the work? | [Sessions and memory](agents-and-memory.md) |
+| Which parts have been demonstrated? | [Operational scope](operational-scope.md) |
+
+The chapters follow one fictional customer export. [Read the incident](../tutorials/incident-walkthrough.md) if you would like to see the case first.
 
 ## Governance
 

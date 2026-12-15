@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Communication preference · v1
-
 <a id="type-cal-artifact-type-communication-preference-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Communication preference · v1

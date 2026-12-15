@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Team membership
-
 <a id="endpoint-team-membership"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Team membership

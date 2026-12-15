@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Ontology Edge
-
 <a id="def-cal-definition-ontology-edge"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Ontology Edge

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Premise
-
 <a id="def-cal-definition-premise"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Premise

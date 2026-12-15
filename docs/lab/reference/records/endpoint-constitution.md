@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Constitution
-
 <a id="endpoint-constitution"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Constitution

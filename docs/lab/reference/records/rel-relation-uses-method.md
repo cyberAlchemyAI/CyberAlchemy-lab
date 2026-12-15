@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# uses-method
-
 <a id="rel-relation-uses-method"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / uses-method

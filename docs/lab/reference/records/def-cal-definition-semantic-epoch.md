@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Semantic Epoch
-
 <a id="def-cal-definition-semantic-epoch"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Semantic Epoch

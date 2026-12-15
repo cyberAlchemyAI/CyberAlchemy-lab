@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Semantic event history
-
 <a id="endpoint-semantic-event-history"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Semantic event history

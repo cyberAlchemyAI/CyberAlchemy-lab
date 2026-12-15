@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Evaluation profile · v1
-
 <a id="type-cal-artifact-type-evaluation-profile-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Evaluation profile · v1

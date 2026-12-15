@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Ontology Manifest
-
 <a id="def-cal-definition-ontology-manifest"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Ontology Manifest

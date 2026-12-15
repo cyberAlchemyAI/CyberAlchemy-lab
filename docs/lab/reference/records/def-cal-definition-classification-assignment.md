@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Classification Assignment
-
 <a id="def-cal-definition-classification-assignment"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Classification Assignment

@@ -6,7 +6,7 @@ Research and editorial analysis
 
 <a id="research-title"></a>
 
-## Sources, interpretation and remaining work
+# Sources, interpretation and remaining work
 
 The research package captures 484 source files from 8 October 2026, with content fingerprints. Essays combine selected registry entries with governance, integration, acceptance, implementation, assurance and planning records. Catalog coverage and whole-repository ontology coverage are different claims.
 

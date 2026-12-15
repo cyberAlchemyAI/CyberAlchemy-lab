@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Admission Transaction
-
 <a id="def-cal-definition-admission-transaction"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Admission Transaction

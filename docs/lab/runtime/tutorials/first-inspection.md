@@ -45,7 +45,7 @@ lab_v1_read status
 lab_v1_read inspect product-capability:cyberalchemy-lab:governed-knowledge-lifecycle --record
 ````
 
-The independently selected interpreter/dependency closure is recorded in [dependency selection](../../assets/2345d4d3a59c-dependency-selection-0002.json) . Do not replace installation0004 with the newest-looking folder. The isolated flags avoid site-package and bytecode substitutions; the two explicit import roots are the selected dependency directory and v1's own directory.
+The independently selected interpreter/dependency closure is recorded in [dependency selection](../../assets/2345d4d3a59c-dependency-selection-0002.json). Do not replace installation0004 with the newest-looking folder. The isolated flags avoid site-package and bytecode substitutions; the two explicit import roots are the selected dependency directory and v1's own directory.
 
 <a id="runtime-first-inspection-read-the-observed-output"></a>
 
@@ -63,7 +63,7 @@ The capability inspection returned its exact record and separate axes. Effective
 
 ## If a read refuses
 
-Stop on source drift, unresolved references or a dependency mismatch and preserve the selected command and public error. Do not initialize a store to hide drift. Read v1's [frozen profile](../../assets/7bf11e361cc9-profile.json) and [source capture](../../assets/7e9044d557b2-sources.py) .
+Stop on source drift, unresolved references or a dependency mismatch and preserve the selected command and public error. Do not initialize a store to hide drift. Read v1's [frozen profile](../../assets/7bf11e361cc9-profile.json) and [source capture](../../assets/7e9044d557b2-sources.py).
 
 The retained failed subject implementation:cyberalchemy-lab:operational-runtime:v1 is not a positive example. Its D75 admission is outside the selected D74 envelope. Read that admission through its original decision evidence or select a separately reviewed successor profile; do not edit the v1 profile in place.
 
@@ -75,11 +75,13 @@ No store should exist at the selected read path afterward. The [initial terminal
 
 ## Record a useful reading note
 
-Write the executable version, cut, inspected identity, effective standing, raw authoring/domain fields, source digest and allowed conclusion. Link unresolved questions rather than guessing an implementation outcome. Continue with [architecture](../explanation/architecture.md) or the existing [provenance explanation](../../guide/provenance.md#evidence) .
+Write the executable version, cut, inspected identity, effective standing, raw authoring/domain fields, source digest and allowed conclusion. Link unresolved questions rather than guessing an implementation outcome. Continue with [architecture](../explanation/architecture.md) or the existing [provenance explanation](../../guide/provenance.md#evidence).
 
 <a id="runtime-first-inspection-sources"></a>
 
 ## Selected public evidence
+
+These are frozen copies. For working links, see the [source index](../../assets/README.md).
 
 - [docs/plans/0011-lab-runtime-completion/runs/0001-execution/T07/revision-0002/dependency-selection-0002.json](../../assets/2345d4d3a59c-dependency-selection-0002.json). SHA-256 2345d4d3a59c6ff87aa8e42f5c84b6fd92a188797d64ba38298710cc64113835; 317618 bytes. Public technical snapshot; no authority transfer.
 - [docs/plans/0011-lab-runtime-completion/runs/0001-execution/T21/first-inspection-walkthrough-0001/corrected-inspect-terminal.json](../../assets/bc30f73ec415-corrected-inspect-terminal.json). SHA-256 bc30f73ec4150e25f38e52082d18d51572f7a7253c0ab194b11e58b099b6f850; 6611 bytes. Public technical snapshot; no authority transfer.

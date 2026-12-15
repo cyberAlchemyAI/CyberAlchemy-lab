@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Relation Kind
-
 <a id="def-cal-definition-relation-kind"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Relation Kind

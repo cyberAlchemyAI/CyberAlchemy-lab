@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Context Request
-
 <a id="def-cal-definition-context-request"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Context Request

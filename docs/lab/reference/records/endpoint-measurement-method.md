@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Measurement method
-
 <a id="endpoint-measurement-method"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Measurement method

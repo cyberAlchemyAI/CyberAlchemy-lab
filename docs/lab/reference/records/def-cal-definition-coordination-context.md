@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Coordination Context
-
 <a id="def-cal-definition-coordination-context"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Coordination Context

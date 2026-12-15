@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Govern UX/UI Knowledge
-
 <a id="def-cal-definition-govern-ux-ui-knowledge-capability"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Govern UX/UI Knowledge

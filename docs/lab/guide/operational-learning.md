@@ -4,13 +4,11 @@
 
 <a id="learning"></a>
 
-07
-
 <a id="learning-title"></a>
 
 ## Turn experience into a lesson you can examine
 
- [Explore this in the system map ↑](system-map.md#system-map) 
+[Explore this in the system map ↑](system-map.md#system-map)
 
 <a id="docs-learning-heading-2"></a>
 
@@ -38,29 +36,17 @@ Back in Northstar’s investigation, a later agent could record deliberate non-u
 
 1. Work
 
-   
-
    #### Investigate the reported omission
-
-   
 
    Inspect Northstar’s saved export and source snapshot.
 2. Operational Observation
 
-   
-
    #### Required rows are missing
-
-   
 
    Save the output and comparison evidence.
 3. Reflection
 
-   
-
    #### Inspect adjacent batches
-
-   
 
    Record this interpretation for investigation.
 
@@ -100,20 +86,12 @@ A later export passes this check but still delivers data with required rows miss
 
 1. Lesson Application
 
-   
-
    #### Record what was used
-
-   
 
    Name the lesson version used in this run, or record why it was deliberately not used.
 2. Lesson Outcome Assessment
 
-   
-
    #### Compare prediction with result
-
-   
 
    Did the check detect missing rows before delivery? Record the evidence and its limits.
 
@@ -156,3 +134,7 @@ That work could assess revision 8 against the same completeness criterion. Its f
 [Research Inquiry](../reference/records/def-cal-definition-research-inquiry.md#def-cal-definition-research-inquiry) · [Experiment Design](../reference/records/def-cal-definition-experiment-design.md#def-cal-definition-experiment-design) · [Experiment Run](../reference/records/def-cal-definition-experiment-run.md#def-cal-definition-experiment-run) · [Failure Mode](../reference/records/def-cal-definition-failure-mode.md#def-cal-definition-failure-mode) · [Failure Occurrence](../reference/records/def-cal-definition-failure-occurrence.md#def-cal-definition-failure-occurrence) · [Failure Assessment](../reference/records/def-cal-definition-failure-assessment.md#def-cal-definition-failure-assessment) · [Incident](../reference/records/def-cal-definition-incident.md#def-cal-definition-incident) · [Classification](../reference/records/def-cal-definition-classification.md#def-cal-definition-classification) · [Operational Learning Cycle](../reference/records/def-cal-definition-operational-learning-cycle.md#def-cal-definition-operational-learning-cycle)
 
 - [Integrated Lab model record](../../../authority/ontology-integration/candidates/0003-definition-complete-runtime-integration/integrated-model.json)
+
+---
+
+[← Agents and memory](agents-and-memory.md) · [Guide contents](README.md) · [Operational scope →](operational-scope.md)

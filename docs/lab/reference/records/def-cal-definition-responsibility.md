@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Responsibility
-
 <a id="def-cal-definition-responsibility"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Responsibility

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# CyberAlchemy Repository Identity
-
 <a id="def-cal-definition-cyberalchemy-repository-identity"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / CyberAlchemy Repository Identity

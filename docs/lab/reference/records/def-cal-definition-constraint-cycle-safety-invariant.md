@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Constraint-Cycle Safety Invariant
-
 <a id="def-cal-definition-constraint-cycle-safety-invariant"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Constraint-Cycle Safety Invariant

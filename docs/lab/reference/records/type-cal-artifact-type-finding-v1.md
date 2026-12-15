@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Finding · v1
-
 <a id="type-cal-artifact-type-finding-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Finding · v1

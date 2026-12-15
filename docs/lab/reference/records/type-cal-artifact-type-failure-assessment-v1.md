@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Failure assessment · v1
-
 <a id="type-cal-artifact-type-failure-assessment-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Failure assessment · v1

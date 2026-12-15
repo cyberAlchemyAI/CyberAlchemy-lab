@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Agent instance · v1
-
 <a id="type-cal-artifact-type-agent-instance-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Agent instance · v1

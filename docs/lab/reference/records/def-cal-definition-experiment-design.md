@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Experiment Design
-
 <a id="def-cal-definition-experiment-design"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Experiment Design

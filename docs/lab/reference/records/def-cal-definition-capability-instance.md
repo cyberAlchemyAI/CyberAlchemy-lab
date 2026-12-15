@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Capability Instance
-
 <a id="def-cal-definition-capability-instance"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Capability Instance

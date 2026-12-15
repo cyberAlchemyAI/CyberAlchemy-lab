@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Improvement Signal
-
 <a id="def-cal-definition-improvement-signal"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Improvement Signal

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Context migration manifest
-
 <a id="endpoint-context-migration-manifest"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Context migration manifest

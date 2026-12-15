@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Decision Request Set
-
 <a id="def-craft-definition-decision-request-set"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Decision Request Set

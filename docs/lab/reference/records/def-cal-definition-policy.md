@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Policy
-
 <a id="def-cal-definition-policy"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Policy

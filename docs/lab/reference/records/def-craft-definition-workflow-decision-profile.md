@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Workflow Decision Profile · Craft workflow
-
 <a id="def-craft-definition-workflow-decision-profile"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Workflow Decision Profile · Craft workflow

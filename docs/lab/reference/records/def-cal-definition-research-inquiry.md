@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Research Inquiry
-
 <a id="def-cal-definition-research-inquiry"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Research Inquiry

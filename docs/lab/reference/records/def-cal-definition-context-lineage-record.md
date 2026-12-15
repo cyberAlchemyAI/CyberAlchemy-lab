@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Context Lineage Record
-
 <a id="def-cal-definition-context-lineage-record"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Context Lineage Record

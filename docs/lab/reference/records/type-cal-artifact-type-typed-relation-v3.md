@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Typed relation · v3
-
 <a id="type-cal-artifact-type-typed-relation-v3"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Typed relation · v3

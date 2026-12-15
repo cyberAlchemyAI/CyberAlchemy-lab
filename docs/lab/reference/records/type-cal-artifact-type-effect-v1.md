@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Effect · v1
-
 <a id="type-cal-artifact-type-effect-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Effect · v1

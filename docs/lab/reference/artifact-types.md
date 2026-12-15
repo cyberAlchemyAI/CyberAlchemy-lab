@@ -12,6 +12,8 @@ An artifact records something such as an assignment or observation. Its type con
 
 121 records
 
+**Jump to** [A](#type-cal-artifact-type-admission-transaction-v1) · [B](#type-cal-artifact-type-bounded-context-v3) · [C](#type-cal-artifact-type-canonical-package-manifest-v1) · [D](#type-cal-artifact-type-decision-bundle-v1) · [E](#type-cal-artifact-type-effect-v1) · [F](#type-cal-artifact-type-failure-assessment-v1) · [G](#type-cal-artifact-type-generated-output-v2) · [H](#type-cal-artifact-type-hypothesis-v1) · [I](#type-cal-artifact-type-identity-claim-v1) · [L](#type-cal-artifact-type-lesson-application-v1) · [M](#type-cal-artifact-type-measurement-method-v1) · [O](#type-cal-artifact-type-observation-v1) · [P](#type-cal-artifact-type-person-reference-v1) · [R](#type-cal-artifact-type-relation-kind-v2) · [S](#type-cal-artifact-type-schema-v1) · [T](#type-cal-artifact-type-team-membership-v1) · [U](#type-cal-artifact-type-ubiquitous-language-v2) · [W](#type-cal-artifact-type-work-outcome-assessment-v1)
+
 <a id="type-cal-artifact-type-admission-transaction-v1"></a>
 
 ## Admission transaction · v1

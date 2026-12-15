@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Agent Profile
-
 <a id="def-cal-definition-agent-profile"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Agent Profile

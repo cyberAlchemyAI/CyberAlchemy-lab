@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Model instance binding · v1
-
 <a id="type-cal-artifact-type-model-instance-binding-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Model instance binding · v1

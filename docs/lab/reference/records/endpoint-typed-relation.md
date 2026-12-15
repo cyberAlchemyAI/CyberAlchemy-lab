@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Typed relation
-
 <a id="endpoint-typed-relation"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Typed relation

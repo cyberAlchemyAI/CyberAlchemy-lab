@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Agent Instance
-
 <a id="def-cal-definition-agent-instance"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Agent Instance

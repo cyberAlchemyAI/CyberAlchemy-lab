@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Intent Resolution
-
 <a id="def-cal-definition-intent-resolution"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Intent Resolution

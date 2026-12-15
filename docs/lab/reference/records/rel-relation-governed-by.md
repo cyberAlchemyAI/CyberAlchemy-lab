@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# governed-by
-
 <a id="rel-relation-governed-by"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / governed-by

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Coordination context · v2
-
 <a id="type-cal-artifact-type-coordination-context-v2"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Coordination context · v2

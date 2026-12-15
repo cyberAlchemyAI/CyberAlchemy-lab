@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Ontology edge · v1
-
 <a id="type-cal-artifact-type-ontology-edge-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Ontology edge · v1

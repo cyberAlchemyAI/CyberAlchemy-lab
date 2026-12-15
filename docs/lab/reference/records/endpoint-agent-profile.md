@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Agent profile
-
 <a id="endpoint-agent-profile"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Agent profile

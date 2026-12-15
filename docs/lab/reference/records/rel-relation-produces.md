@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# produces
-
 <a id="rel-relation-produces"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / produces

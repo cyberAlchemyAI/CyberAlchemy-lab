@@ -4,13 +4,11 @@
 
 <a id="change"></a>
 
-03
-
 <a id="change-title"></a>
 
 ## Make accepted changes explicit
 
- [Explore this in the system map ↑](system-map.md#system-map) 
+[Explore this in the system map ↑](system-map.md#system-map)
 
 By the next review checkpoint, the agent has saved a comparison and prepared candidate assessment material. It might also propose a code change, based on a hypothesis that needs evaluation.
 
@@ -134,86 +132,54 @@ Lifecycle in the incident
 
 At INC-0241’s latest checkpoint, four things are moving in parallel. Each track below shows its current state, what would allow the next state or replacement, and what that completed change would do.
 
-1. #### Completeness definition · version 1.0.0
-
-    Definition acceptance track  
+1. **Completeness definition · version 1.0.0** —  Definition acceptance track
 
    Current **Accepted (admitted)** Governs this export assessment scope
 
-   
-
    Possible next **Superseded** An admitted successor is selected
-
-    
 
    **What must happen**
 
    Validate and review the successor meaning. An authorized human owner must admit that exact version and issue a successor decision naming it as the replacement.
 
-   
-
    **Effect if completed**
 
    Current lookup selects the successor. Version 1.0.0, its earlier acceptance and its evidence remain identifiable.
-2. #### Proposed code · revision 8
-
-    Implementation record lifecycle  
+2. **Proposed code · revision 8** —  Implementation record lifecycle
 
    Current **Candidate record** Efficacy still needs assessment
 
-   
-
    Possible next **Active record** Only under its declared lifecycle
-
-    
 
    **What must happen**
 
    Evaluate the exact revision against its implementation contract, preserve conformance evidence and obtain the owner’s authorization for the specified record transition.
 
-   
-
    **Effect if completed**
 
    The implementation record becomes active within the approved scope. Adoption for use, deployment and running-service activation keep their own decisions and execution evidence.
-3. #### Incident response · INC-0241
-
-    Response closure track · incident record currently active  
+3. **Incident response · INC-0241** —  Response closure track · incident record currently active
 
    Current **Open response** Cause and recovery unestablished
 
-   
-
    Possible next **Closed response** Owner-authorized closure
-
-    
 
    **What must happen**
 
    The accountable owner reviews the assessment, containment and recovery posture, communications, uncertainty and follow-up obligations under the incident’s Policy, then authorizes closure if its conditions are met.
 
-   
-
    **Effect if completed**
 
    The response closure field changes. Failure Occurrences, unresolved cause, evidence and remaining obligations are preserved. The incident record’s lifecycle is governed separately.
-4. #### Task information · view 3
-
-    Context View usability track  
+4. **Task information · view 3** —  Context View usability track
 
    Current **Expired view 3** Agent work is paused
 
-   
-
    Replacement **New usable view** Resolved and checked for this task
-
-    
 
    **What must happen**
 
    Resolve a new view against the intended Context and exact source epoch. Check its sources, digests, coverage, limitations and use conditions. Confirm that the agent’s delegation is still current.
-
-   
 
    **Effect if completed**
 
@@ -266,7 +232,12 @@ The resulting **Project State** retains the project’s records, definitions, ev
 
 ![Review, acceptance and two separate histories](../assets/diagram-a832ef696cd3.svg)
 
-**Diagram labels:** Specific proposal · Records, versions and requested changes · Decision bundle · Independent decisions, one review checkpoint · Admission transaction · Accepted record changes applied together · review · authorize · Updated Project State · The saved result of the accepted changes · Change history · What changed? The preceding state and resulting state. · Approval history · Why was it accepted? Decision, authorization and applicable rules. · Both histories refer to the same specific change event.
+<details>
+<summary>Read the diagram labels</summary>
+
+Specific proposal · Records, versions and requested changes · Decision bundle · Independent decisions, one review checkpoint · Admission transaction · Accepted record changes applied together · review · authorize · Updated Project State · The saved result of the accepted changes · Change history · What changed? The preceding state and resulting state. · Approval history · Why was it accepted? Decision, authorization and applicable rules. · Both histories refer to the same specific change event.
+
+</details>
 
 ### Read this diagram as text
 
@@ -353,3 +324,7 @@ Filing the challenge creates something to resolve. Suspension or withdrawal stil
 - [Local runtime: governed consequences](../../../implementation/lab-runtime/v1/lab_runtime/governance.py)
 - [Local runtime implementation overview](../../../implementation/lab-runtime/v1/README.md)
 - [Local runtime: temporary agent sessions](../../../implementation/lab-runtime/v1/lab_runtime/session.py)
+
+---
+
+[← Provenance and evidence](provenance.md) · [Guide contents](README.md) · [Intent, product and project →](intent-product-project.md)

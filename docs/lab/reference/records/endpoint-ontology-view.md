@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Ontology view
-
 <a id="endpoint-ontology-view"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Ontology view

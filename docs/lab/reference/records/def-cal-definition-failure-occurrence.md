@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Failure Occurrence
-
 <a id="def-cal-definition-failure-occurrence"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Failure Occurrence

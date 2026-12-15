@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Relation kind · v2
-
 <a id="type-cal-artifact-type-relation-kind-v2"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Relation kind · v2

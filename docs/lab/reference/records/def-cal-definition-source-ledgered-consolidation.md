@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Source-Ledgered Consolidation
-
 <a id="def-cal-definition-source-ledgered-consolidation"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Source-Ledgered Consolidation

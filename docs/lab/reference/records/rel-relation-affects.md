@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# affects
-
 <a id="rel-relation-affects"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / affects

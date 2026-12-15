@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Operational Observation
-
 <a id="def-cal-definition-operational-observation"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Operational Observation

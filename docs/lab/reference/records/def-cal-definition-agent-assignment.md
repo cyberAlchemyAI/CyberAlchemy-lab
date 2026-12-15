@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Agent Assignment
-
 <a id="def-cal-definition-agent-assignment"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Agent Assignment

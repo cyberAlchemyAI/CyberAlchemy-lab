@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# responds-to
-
 <a id="rel-relation-responds-to"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / responds-to

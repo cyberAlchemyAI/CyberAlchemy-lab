@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Implementation
-
 <a id="endpoint-implementation"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Implementation

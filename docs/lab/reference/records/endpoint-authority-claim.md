@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Authority claim
-
 <a id="endpoint-authority-claim"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Authority claim

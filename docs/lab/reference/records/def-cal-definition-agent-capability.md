@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Agent Capability
-
 <a id="def-cal-definition-agent-capability"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Agent Capability

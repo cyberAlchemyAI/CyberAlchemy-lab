@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Canonical Representation Invariant
-
 <a id="def-cal-definition-canonical-representation-invariant"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Canonical Representation Invariant

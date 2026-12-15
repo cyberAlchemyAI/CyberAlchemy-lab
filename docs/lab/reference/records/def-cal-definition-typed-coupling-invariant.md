@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Typed Coupling Invariant
-
 <a id="def-cal-definition-typed-coupling-invariant"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Typed Coupling Invariant

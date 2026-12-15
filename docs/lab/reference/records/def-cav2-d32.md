@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Method
-
 <a id="def-cav2-d32"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Method

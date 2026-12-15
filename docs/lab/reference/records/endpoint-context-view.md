@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Context view
-
 <a id="endpoint-context-view"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Context view

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Closed Authority-Kind Invariant
-
 <a id="def-cal-definition-closed-authority-kind-invariant"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Closed Authority-Kind Invariant
@@ -53,7 +51,7 @@ This **extends** `CAV2-D41` (which assumes a kind/owner exists and says "route t
 it") to the case it assumes away — a kind with no enumerated owner/ladder yet.
 ````
 
-- Scoped to authority **kinds** (the enumeration), not individual artifacts (that is the Authority Rule, `CAV2-D41`) and not the per-artifact promotion path (`CAV2-D48` + the promotion-policy ladder). Promoting this definition did not by itself enact the kind table as closed-with-default-deny. Review-mode enactment now lives in the [AUTHORITY-MODEL catch-all row](Authority model#authority-kinds); deterministic enforcement remains pending.
+- Scoped to authority **kinds** (the enumeration), not individual artifacts (that is the Authority Rule, `CAV2-D41`) and not the per-artifact promotion path (`CAV2-D48` + the promotion-policy ladder). Promoting this definition did not by itself enact the kind table as closed-with-default-deny. Review-mode enactment now lives in the `AUTHORITY-MODEL` catch-all row; deterministic enforcement remains pending.
 
 **Acceptance status**
 

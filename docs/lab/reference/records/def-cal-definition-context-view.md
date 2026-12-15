@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Context View
-
 <a id="def-cal-definition-context-view"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Context View

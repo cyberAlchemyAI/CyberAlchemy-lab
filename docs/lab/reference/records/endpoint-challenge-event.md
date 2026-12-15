@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Challenge event
-
 <a id="endpoint-challenge-event"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Challenge event

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Decision Bundle
-
 <a id="def-cal-definition-decision-bundle"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Decision Bundle

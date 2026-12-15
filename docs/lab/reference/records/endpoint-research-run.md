@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Research run
-
 <a id="endpoint-research-run"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Research run

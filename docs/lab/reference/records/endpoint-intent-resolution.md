@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Intent resolution
-
 <a id="endpoint-intent-resolution"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Intent resolution

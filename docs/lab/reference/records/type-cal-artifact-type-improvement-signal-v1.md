@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Improvement signal · v1
-
 <a id="type-cal-artifact-type-improvement-signal-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Improvement signal · v1

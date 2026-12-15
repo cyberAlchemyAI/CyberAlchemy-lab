@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Measurement method · v1
-
 <a id="type-cal-artifact-type-measurement-method-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Measurement method · v1

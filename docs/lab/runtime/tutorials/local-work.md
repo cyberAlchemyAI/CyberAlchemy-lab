@@ -46,7 +46,7 @@ The parser route is keygen, init, example, review, authorize, apply, then verify
 
 One supported transaction can carry independent targets and Decision cores. It records local histories and consequences together. Its receipt and local Project State identify their store scope. A later repository adoption or activated service needs a separate exact governing decision.
 
-Do not use placeholders as working credentials or treat the command names as permission. Have the exact path/identity/body selected and reviewed before execution. The complete command grammar remains in [the preserved v1 operator guide](../../assets/78623efb7024-README.md) .
+Do not use placeholders as working credentials or treat the command names as permission. Have the exact path/identity/body selected and reviewed before execution. The complete command grammar remains in [the preserved v1 operator guide](../../assets/78623efb7024-README.md).
 
 <a id="review-commit"></a>
 
@@ -86,6 +86,8 @@ The tutorial is eligible for a successful walkthrough only after a fresh isolate
 <a id="runtime-local-work-sources"></a>
 
 ## Selected public evidence
+
+These are frozen copies. For working links, see the [source index](../../assets/README.md).
 
 - [docs/decisions/0075-lab-operational-runtime-v1-admission/DECISION.md](../../assets/ef48fbf62925-DECISION.md). SHA-256 ef48fbf62925cd86d2e60c6c2e40a3b4bacbeeafe5498b2f53a3573bb8b9a4c0; 3432 bytes. Public technical snapshot; no authority transfer.
 - [implementation/lab-runtime/v1/lab_runtime/cli.py](../../assets/43799f3efb2c-cli.py). SHA-256 43799f3efb2c53a4c9b39c99a681ecc7134182094aa06c14d66a378b594ba056; 11813 bytes. Public technical snapshot; no authority transfer.

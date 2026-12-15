@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Feedback record · v1
-
 <a id="type-cal-artifact-type-feedback-record-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Feedback record · v1

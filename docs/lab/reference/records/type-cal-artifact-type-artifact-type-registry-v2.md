@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Artifact type registry · v2
-
 <a id="type-cal-artifact-type-artifact-type-registry-v2"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Artifact type registry · v2

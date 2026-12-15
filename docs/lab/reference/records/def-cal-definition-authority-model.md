@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Authority Model
-
 <a id="def-cal-definition-authority-model"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Authority Model

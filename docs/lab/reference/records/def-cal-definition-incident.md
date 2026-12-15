@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Incident
-
 <a id="def-cal-definition-incident"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Incident

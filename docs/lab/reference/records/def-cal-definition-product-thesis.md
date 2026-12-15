@@ -1,12 +1,12 @@
 [Documentation home](../../README.md)
 
-# Product Thesis
-
 <a id="def-cal-definition-product-thesis"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Product Thesis
 
 # Product Thesis
+
+For the Lab’s own proposal, read the [Lab product thesis](../../../../product/lab/THESIS.md).
 
 States who the product serves, the expected value, important constraints and evidence that could change those propositions.
 

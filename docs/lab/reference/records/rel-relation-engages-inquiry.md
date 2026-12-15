@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# engages-inquiry
-
 <a id="rel-relation-engages-inquiry"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / engages-inquiry

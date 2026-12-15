@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Workflow decision profile · v1
-
 <a id="type-cal-artifact-type-workflow-decision-profile-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Workflow decision profile · v1

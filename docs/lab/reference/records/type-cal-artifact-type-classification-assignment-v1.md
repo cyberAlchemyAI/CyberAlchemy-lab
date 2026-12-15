@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Classification assignment · v1
-
 <a id="type-cal-artifact-type-classification-assignment-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Classification assignment · v1

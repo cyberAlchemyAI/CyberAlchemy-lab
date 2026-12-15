@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Failure mode
-
 <a id="endpoint-failure-mode"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Failure mode

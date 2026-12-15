@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Product thesis
-
 <a id="endpoint-product-thesis"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Product thesis

@@ -12,7 +12,8 @@ We explore intelligence, complex systems and how people and machines work togeth
 
 We use cybernetics, scientific inquiry and software to work toward understandable, governable systems. Imperfect, probabilistic AI makes the questions harder, rather than removing the need to examine them.
 
-[Explore our research](research-and-culture.md#research)[Meet CyberAlchemy Lab](why-a-company-brain.md)
+- [Explore our research](research-and-culture.md#research)
+- [Meet CyberAlchemy Lab](why-a-company-brain.md)
 
 Intelligence / Knowledge / Human–machine systems [Why CyberAlchemy](research-and-culture.md#why)
 
@@ -110,11 +111,12 @@ The Lab organizes that knowledge around definitions, evidence and declared chang
 
 People Projects Agent sessions
 
-Durable project state**Meaning. Evidence. Work. Decisions.** Authority / Provenance / Lifecycle
+Durable project state · **Meaning. Evidence. Work. Decisions.** Authority / Provenance / Lifecycle
 
 Agents work in temporary sessions. The project carries the continuing knowledge; each session receives a checked view of the context it needs.
 
-[Explore the Lab documentation](start-here.md)[Why a company brain?](why-a-company-brain.md)
+- [Explore the Lab documentation](start-here.md)
+- [Why a company brain?](why-a-company-brain.md)
 
 <a id="alignment"></a>
 
@@ -140,6 +142,8 @@ Those structures help us formulate the questions. Establishing good behavior sti
 
 ## Start with something you can examine.
 
-[Knowledge & work**CyberAlchemy Lab documentation** Definitions, governance and the integrated model.](start-here.md)[Software design**Craft** Express software behavior in explicit models.](craft/model.md)[Exploratory essays**Learning through robot behavior** Questions about experiments, physics and learning over time.](tutorials/robot-learning-series.md)
+- [Knowledge & work · **CyberAlchemy Lab documentation** Definitions, governance and the integrated model.](start-here.md)
+- [Software design · **Craft** Express software behavior in explicit models.](craft/model.md)
+- [Exploratory essays · **Learning through robot behavior** Questions about experiments, physics and learning over time.](tutorials/robot-learning-series.md)
 
 Bring a question. Follow its premises. See what survives examination.

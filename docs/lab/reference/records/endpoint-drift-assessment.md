@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Drift assessment
-
 <a id="endpoint-drift-assessment"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Drift assessment

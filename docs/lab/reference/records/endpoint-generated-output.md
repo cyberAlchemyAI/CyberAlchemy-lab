@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Generated output
-
 <a id="endpoint-generated-output"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Generated output

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Discipline
-
 <a id="def-cal-definition-discipline"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Discipline

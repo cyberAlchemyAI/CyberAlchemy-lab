@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Semantic event history · v1
-
 <a id="type-cal-artifact-type-semantic-event-history-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Semantic event history · v1

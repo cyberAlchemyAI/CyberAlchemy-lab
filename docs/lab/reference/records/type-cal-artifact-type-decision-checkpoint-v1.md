@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Decision checkpoint · v1
-
 <a id="type-cal-artifact-type-decision-checkpoint-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Decision checkpoint · v1

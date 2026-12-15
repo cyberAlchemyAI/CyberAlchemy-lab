@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Experience Evidence Formation Method
-
 <a id="def-cal-definition-experience-evidence-formation-method"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Experience Evidence Formation Method
@@ -44,7 +42,17 @@ Experience evidence lifecycle is the CyberAlchemy v2 lifecycle by which an inter
 
 The normal path is:
 
-```text interface observation or UI hypothesis -> browser/user/session evidence -> lesson -> ux-pattern candidate -> validator claim map or studio annotation intent -> fixture, browser, or cross-session exercise -> challenge and residue review -> owner promotion -> UX/UI pattern, validator rule, or interface constraint authority ```
+```text
+interface observation or UI hypothesis
+  -> browser/user/session evidence
+  -> lesson
+  -> ux-pattern candidate
+  -> validator claim map or studio annotation intent
+  -> fixture, browser, or cross-session exercise
+  -> challenge and residue review
+  -> owner promotion
+  -> UX/UI pattern, validator rule, or interface constraint authority
+```
 
 An interface pattern is not authoritative because it looked better once. It must carry evidence and survive the claim class appropriate to its evidence.
 

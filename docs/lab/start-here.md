@@ -78,31 +78,11 @@ The three questions stay with the work. Evidence supports a scoped conclusion, p
 
 Purpose, promised outcome and particular effort need separate identities. Follow those responsibilities through the incident.
 
-1. ### Intent The need
-
-   
-
-   Customers need their complete eligible data. [Intent Resolution](reference/records/def-cal-definition-intent-resolution.md#def-cal-definition-intent-resolution) selects a response and a way to assess whether it satisfies that need.
-2. ### Product The promise of value
-
-   
-
-   The platform promises eligible export through a Product Capability. Particular implementations realize the outcome.
-3. ### Project and Goal The coordinated effort
-
-   
-
-   The repair Project coordinates the effort. Its Goal states the outcome and evidence needed for achievement.
-4. ### Work The bounded job
-
-   
-
-   Investigate the reported omission, using named inputs, constraints and expected results.
-5. ### Agent Assignment The participant’s job
-
-   
-
-   Assignment binds the agent to investigation. Permission comes separately from the applicable authority or delegation.
+1. **Intent · the need** — Customers need their complete eligible data. [Intent Resolution](reference/records/def-cal-definition-intent-resolution.md#def-cal-definition-intent-resolution) selects a response and a way to assess whether it satisfies that need.
+2. **Product · the promise of value** — The platform promises eligible export through a Product Capability. Particular implementations realize the outcome.
+3. **Project and Goal · the coordinated effort** — The repair Project coordinates the effort. Its Goal states the outcome and evidence needed for achievement.
+4. **Work · the bounded job** — Investigate the reported omission, using named inputs, constraints and expected results.
+5. **Agent Assignment · the participant’s job** — Assignment binds the agent to investigation. Permission comes separately from the applicable authority or delegation.
 
 [Follow the need into the investigation →](guide/intent-product-project.md#purpose)
 
@@ -139,3 +119,7 @@ The Craft model describes design and implementation. Lab records connect that wo
 <a id="choose-your-path-title"></a>
 
 ## Choose your next reading
+
+- [Read the Lab product thesis](../../product/lab/THESIS.md) for the problem the team is trying to solve.
+- [Follow the Northstar investigation](tutorials/incident-walkthrough.md) from the first report to review.
+- [Open the complete guide](guide/README.md) to explore the model chapter by chapter.

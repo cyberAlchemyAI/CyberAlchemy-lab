@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Relation kind
-
 <a id="endpoint-relation-kind"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Relation kind

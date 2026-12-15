@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Authority Surface
-
 <a id="def-cal-definition-authority-surface"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Authority Surface

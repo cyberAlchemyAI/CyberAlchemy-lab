@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Role
-
 <a id="def-cal-definition-role"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Role

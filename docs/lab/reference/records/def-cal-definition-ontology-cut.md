@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Ontology Cut
-
 <a id="def-cal-definition-ontology-cut"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Ontology Cut

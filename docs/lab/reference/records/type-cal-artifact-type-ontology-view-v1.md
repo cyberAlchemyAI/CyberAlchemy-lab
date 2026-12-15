@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Ontology view · v1
-
 <a id="type-cal-artifact-type-ontology-view-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Ontology view · v1

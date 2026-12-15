@@ -83,6 +83,145 @@ def serialize(node):
     return f'<{node.tag}{attrs}>' + ''.join(serialize(c) for c in node.children) + f'</{node.tag}>'
 
 
+GUIDE = [
+    ('introduction', 'Introduction'),
+    ('authority', 'Authority and meaning'),
+    ('provenance', 'Provenance and evidence'),
+    ('lifecycle', 'Lifecycle and admission'),
+    ('intent-product-project', 'Intent, product and project'),
+    ('records-and-connections', 'Records and connections'),
+    ('agents-and-memory', 'Agents and memory'),
+    ('operational-learning', 'Operational learning'),
+    ('operational-scope', 'Operational scope'),
+]
+
+
+def reading_links(text, output):
+    if output == 'start-here.md' and text.rstrip().endswith('## Choose your next reading'):
+        text += """
+- [Read the Lab product thesis](../../product/lab/THESIS.md) for the problem the team is trying to solve.
+- [Follow the Northstar investigation](tutorials/incident-walkthrough.md) from the first report to review.
+- [Open the complete guide](guide/README.md) to explore the model chapter by chapter.
+"""
+    if output == 'tutorials/incident-walkthrough.md' and '[Prepare your own assessment]' not in text:
+        text += '\n[Prepare your own assessment](../how-to/prepare-incident-assessment.md) · [Browse practical guides](../how-to/README.md)\n'
+    for i, (name, _) in enumerate(GUIDE):
+        if output != f'guide/{name}.md' or '[Guide contents](README.md)' in text:
+            continue
+        links = ['[Guide contents](README.md)']
+        if i:
+            prev, label = GUIDE[i - 1]
+            links.insert(0, f'[← {label}]({prev}.md)')
+        if i + 1 < len(GUIDE):
+            nxt, label = GUIDE[i + 1]
+            links.append(f'[{label} →]({nxt}.md)')
+        else:
+            links.append('[Runtime handbook →](../runtime/README.md)')
+        text += '\n---\n\n' + ' · '.join(links) + '\n'
+    return text
+
+
+def catalog_navigation(text):
+    """Use existing record IDs so jumps also work for punctuation-heavy names."""
+    if '**Jump to**' in text:
+        return text
+    letters = {}
+    for anchor, initial in re.findall(r'<a id="([^"]+)"></a>\n\n## ([a-zA-Z])', text):
+        letters.setdefault(initial.upper(), anchor)
+    if letters:
+        links = ' · '.join(f'[{letter}](#{letters[letter]})' for letter in sorted(letters))
+        text = re.sub(r'^(\d+ records)$', r'\1' + '\n\n**Jump to** ' + links, text, count=1, flags=re.M)
+    return text
+
+
+def github_markdown(text, output):
+    """Adapt website navigation and layout without editing fenced source examples."""
+    sections = re.split(r'(^````[^\n]*\n.*?^````[ \t]*$|^```[^`\n]*\n.*?^```[ \t]*$)', text, flags=re.M | re.S)
+    first = sections[0]
+    if output.startswith('reference/records/'):
+        # Keep the heading following the breadcrumb and all of the original HTML IDs.
+        titles = re.findall(r'^# (.+)$', first, flags=re.M)
+        if len(titles) == 2 and titles[0] == titles[1]:
+            first = first.replace('# ' + titles[0] + '\n\n', '', 1)
+        if output.endswith('/def-cal-definition-product-thesis.md') and 'product/lab/THESIS.md' not in first:
+            first = first.replace('# Product Thesis\n', '# Product Thesis\n\n'
+                                  'For the Lab’s own proposal, read the [Lab product thesis](../../../../product/lab/THESIS.md).\n')
+    elif output == 'guide/introduction.md' and '\n# ' not in first:
+        first = first.replace('<a id="foundations"></a>', '<a id="foundations"></a>\n\n# How the Lab organizes knowledge and work')
+    elif output.startswith(('guide/', 'essays/')) or output in ('sources.md', 'reference/reading-the-library.md'):
+        if not re.search(r'^# ', first, re.M):
+            first = re.sub(r'^#{2,3} ', '# ', first, count=1, flags=re.M)
+        first = re.sub(r'\n0[1-8]\n\n(?=<a id=)', '\n', first)
+    if output == 'runtime/README.md':
+        header = """## Choose a starting point
+
+- [Verify a workspace](../quickstart.md) in this checkout using Python 3.
+- [Run the disposable Docker fixture](tutorials/local-docker-product.md) to try a local example.
+- [Look up an API operation](reference/api/README.md) to see its declared inputs and effects.
+- [Review the earlier API40 run](tutorials/current-local-composite.md) for historical results. Its temporary installation is no longer available.
+
+## October 2026 evidence guide
+
+The following pages describe specific versions, installations and observations. Check each example’s prerequisites. For newer code, start from the [shared runtime](../../../implementation/lab-runtime/).
+
+"""
+        if '## Choose a starting point' not in first:
+            first = first.replace('# Operate the Lab\n\n', '# Operate the Lab\n\n' + header, 1)
+    if output in ('reference/definitions.md', 'reference/artifact-types.md',
+                  'reference/endpoint-kinds.md', 'reference/relation-kinds.md'):
+        first = catalog_navigation(first)
+        first = re.sub(r'^Acceptance: ([^·\n]+?) Version: (.+)$', r'Acceptance: \1 · Version: `\2`', first, flags=re.M)
+    if output == 'guide/system-map.md':
+        first = first.replace('Start with the whole system, then choose a view and select a concept to follow its connections.',
+                              'Start with the overview or jump to [governance](#map-panel-governance), '
+                              '[work](#map-panel-purpose), [agents](#map-panel-agent), '
+                              '[learning](#map-panel-learning) or [records](#map-panel-ontology).')
+        first = first.replace('Pan with the arrow keys or scroll sideways. Select a concept to read its explanation.\n\n', '')
+        first = first.replace('Solid outlines: saved records or concepts Dashed outlines: temporary session information Arrows explain how concepts relate',
+                              '- Solid outlines show saved records or concepts.\n- Dashed outlines show temporary session information.\n- Arrows explain how concepts relate.')
+        first = first.replace('open the catalog.', 'open the [reference catalog](../reference/README.md).')
+        first = first.replace('### How does the system fit together?', '## How does the system fit together?')
+        if '## Whole Lab\n' not in first:
+            first = re.sub(r'^(!\[([^]\n]+) · CyberAlchemy Lab concept map\]\([^)]+\))$',
+                           r'## \2\n\n\1', first, flags=re.M)
+    sections[0] = first
+    for i in range(0, len(sections), 2):
+        part = sections[i]
+        # The site flattens two short diagrams into inline fence markers.
+        part = re.sub(r'^```text ([^`\n]+) ```$',
+                      lambda m: '```text\n' + m[1].replace(' -> ', '\n  -> ') + '\n```',
+                      part, flags=re.M)
+        # The original cross-reference belongs to the upstream repository.
+        part = part.replace('[AUTHORITY-MODEL catch-all row](Authority model#authority-kinds)',
+                            '`AUTHORITY-MODEL` catch-all row')
+        if output in ('reference/definitions.md', 'reference/endpoint-kinds.md'):
+            part = re.sub(r'^### (?:Definitions|Endpoint kinds)\n\n', '', part, count=1, flags=re.M)
+        if not output.startswith('reference/records/'):
+            part = re.sub(r'^\*\*Diagram labels:\*\* (.+)$',
+                          r'<details>\n<summary>Read the diagram labels</summary>\n\n\1\n\n</details>',
+                          part, flags=re.M)
+            part = re.sub(r'^[ \t]+$|[ \t]+$', '', part, flags=re.M)
+            part = re.sub(r'^(\d+\. )#{3,4} (.+?)\n+   ', r'\1**\2** — ', part, flags=re.M)
+            part = re.sub(r'\n{3,}', '\n\n', part)
+            part = re.sub(r'^ (\[Explore this in the system map .+)$', r'\1', part, flags=re.M)
+            if output in ('company-brain.md', 'research-and-culture.md', 'why-a-company-brain.md'):
+                part = re.sub(r'^(\[.+\)\[.+\))$', lambda m: '- ' + m[1].replace(')[', ')\n- ['), part, flags=re.M)
+                part = re.sub(r'(?<=\w)\*\*(?=[A-Z])', ' · **', part)
+            if output == 'start-here.md':
+                part = re.sub(r'^(\d+\. \*\*.+?) The (.+?\*\*)', r'\1 · the \2', part, flags=re.M)
+            if output == 'guide/introduction.md':
+                part = part.replace('**record**s', '**records**')
+            if output == 'tutorials/incident-walkthrough.md':
+                part = re.sub(r'^(\d+\. )0\d (\*\*.+?\*\*)(?=[A-Z])', r'\1\2 — ', part, flags=re.M)
+            if output.startswith('runtime/'):
+                part = re.sub(r'[ \t]+([,.])(?= |$)', r'\1', part, flags=re.M)
+                part = part.replace('## Selected public evidence\n\n- ', '## Selected public evidence\n\n'
+                                    'These are frozen copies. For working links, see the [source index]('
+                                    + '../' * output.count('/') + 'assets/README.md).\n\n- ')
+        sections[i] = part
+    return reading_links(''.join(sections), output)
+
+
 class Importer:
     def __init__(self, site, repo, imported_on=None):
         self.site, self.repo = site.resolve(), repo.resolve()
@@ -310,7 +449,7 @@ The connections above explain responsibilities. They do not declare new ontology
             text = f'[Documentation home]({navigation})\n\n{raw}\n'
             path = self.dest / output
             path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text(text)
+            path.write_text(github_markdown(text, output))
         catalog = json.loads((self.site / 'research/catalog.json').read_text())
         records = []
         for group in ['definitions', 'artifact_types', 'relations', 'endpoints']:
@@ -326,6 +465,7 @@ The connections above explain responsibilities. They do not declare new ontology
         shutil.copy2(self.site / 'research/catalog.json', reference / 'catalog-snapshot.json')
         manifest = {
             'schema_version': 'lab-documentation-import/v1', 'authority_effect': 'none',
+            'markdown_format': 'github-v2',
             'imported_on': self.imported_on, 'catalog_captured_at': catalog['captured_at'],
             'catalog_counts': catalog['counts'],
             'pages': [{'source': source, 'output': output, 'source_sha256': self.source_hashes[source], 'output_sha256': hashlib.sha256((self.dest/output).read_bytes()).hexdigest()} for source, _, output, _ in self.jobs],

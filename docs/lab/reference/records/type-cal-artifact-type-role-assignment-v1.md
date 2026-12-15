@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Role assignment · v1
-
 <a id="type-cal-artifact-type-role-assignment-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Role assignment · v1

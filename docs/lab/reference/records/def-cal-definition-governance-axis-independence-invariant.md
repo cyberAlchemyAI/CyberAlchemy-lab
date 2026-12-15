@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Governance-Axis Independence Invariant
-
 <a id="def-cal-definition-governance-axis-independence-invariant"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Governance-Axis Independence Invariant

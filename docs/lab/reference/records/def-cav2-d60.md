@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Project
-
 <a id="def-cav2-d60"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Project

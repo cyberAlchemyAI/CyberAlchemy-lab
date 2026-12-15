@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Admission transaction · v1
-
 <a id="type-cal-artifact-type-admission-transaction-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Admission transaction · v1

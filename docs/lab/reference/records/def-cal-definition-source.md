@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Source
-
 <a id="def-cal-definition-source"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Source

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Typed Connection Extension Rule
-
 <a id="def-cal-definition-typed-connection-extension-rule"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Typed Connection Extension Rule

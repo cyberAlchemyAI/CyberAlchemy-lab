@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Review
-
 <a id="endpoint-review"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Review

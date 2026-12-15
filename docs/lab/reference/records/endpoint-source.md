@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Source
-
 <a id="endpoint-source"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Source

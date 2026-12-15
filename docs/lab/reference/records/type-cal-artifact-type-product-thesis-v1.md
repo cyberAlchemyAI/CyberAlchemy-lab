@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Product thesis · v1
-
 <a id="type-cal-artifact-type-product-thesis-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Product thesis · v1

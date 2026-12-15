@@ -6,7 +6,7 @@ Part II · The Lab model Essay 07 · 4 minute read
 
 <a id="essay-7-title"></a>
 
-## How experience becomes useful
+# How experience becomes useful
 
 In a separate hypothetical episode, an export fix works for the original customer and later fails for a larger account. The agent suggests comparing adjacent batches before reporting success. Retrieving those batches is pagination. Advice for future work needs evidence, conditions, predicted benefit and a result contradicting the prediction. Saving it preserves the advice. Later use tells us whether it helps.
 

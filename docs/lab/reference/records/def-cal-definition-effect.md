@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Effect
-
 <a id="def-cal-definition-effect"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Effect

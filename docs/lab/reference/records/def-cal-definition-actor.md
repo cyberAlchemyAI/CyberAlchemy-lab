@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Actor
-
 <a id="def-cal-definition-actor"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Actor

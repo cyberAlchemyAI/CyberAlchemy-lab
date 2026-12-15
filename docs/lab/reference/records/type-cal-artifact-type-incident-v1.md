@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Incident · v1
-
 <a id="type-cal-artifact-type-incident-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Incident · v1

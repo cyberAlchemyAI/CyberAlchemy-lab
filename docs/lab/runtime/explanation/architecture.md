@@ -90,11 +90,13 @@ The selected interpreter/native/library closure is independent of code/source/pr
 
 The eight API17 overlay leaves are reviewed code, not current all34 qualification. The old execution capture is ineligible. Family4's Source table bound future-changing API preparation files, so final publication would invalidate the family. The capture guard rejects that cycle.
 
-A successor needs exact historical snapshot technical bindings and complete preserved native history/role/code proof. The driver4 private loader and margin component have scoped peer checks; no successful complete learning/empirical margin follows. See [the capture flag](../../assets/e9ce84547f5d-independent-review-0001.json) and [dated status](../status.md) .
+A successor needs exact historical snapshot technical bindings and complete preserved native history/role/code proof. The driver4 private loader and margin component have scoped peer checks; no successful complete learning/empirical margin follows. See [the capture flag](../../assets/e9ce84547f5d-independent-review-0001.json) and [dated status](../status.md).
 
 <a id="runtime-architecture-sources"></a>
 
 ## Selected public evidence
+
+These are frozen copies. For working links, see the [source index](../../assets/README.md).
 
 - [product/lab/release-candidates/v1/interface/api-integration-v16/integration_dispatch.py](../../assets/240dbfa9faa7-integration_dispatch.py). SHA-256 240dbfa9faa79b33e59d423343f23e4b86aaa8c962579c730ec7785275cfe0ea; 4440 bytes. Public technical snapshot; no authority transfer.
 - [product/lab/release-candidates/v1/interface/api-integration-v16/service.py](../../assets/34e0a3b88ffc-service.py). SHA-256 34e0a3b88ffc7c348830fcf5ccd422610741a70adaeda3c13f6a3a1bfb6bebcd; 45673 bytes. Public technical snapshot; no authority transfer.

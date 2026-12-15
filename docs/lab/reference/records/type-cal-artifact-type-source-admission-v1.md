@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Source admission · v1
-
 <a id="type-cal-artifact-type-source-admission-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Source admission · v1

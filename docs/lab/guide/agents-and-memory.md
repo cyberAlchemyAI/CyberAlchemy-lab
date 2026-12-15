@@ -4,13 +4,11 @@
 
 <a id="agent"></a>
 
-06
-
 <a id="agent-title"></a>
 
 ## Give the agent a task, limits and a temporary session
 
- [Explore this in the system map ↑](system-map.md#system-map) 
+[Explore this in the system map ↑](system-map.md#system-map)
 
 <a id="docs-agent-heading-2"></a>
 
@@ -36,7 +34,12 @@ The Coordination Context gives that selection a purpose: one product, the repair
 
 ![The Northstar agent session and its durable project records](../assets/diagram-37f7c62c3136.svg)
 
-**Diagram labels:** PROJECT STATE · saved outside the agent · Northstar observation · candidate revision 8 · decisions · evidence · Separate histories of changes and their acceptance · Context View 3 · Snapshot S1 · output E12 · rules Usable at start; later expired · Ontology View · Investigation records and source trail from a consistent ontology cut · MACHINE AGENT SESSION 12 · temporary · Agent instance · Investigation assignment Separate delegation · Actions and tools · Compare identifiers Record result and limits · Session Memory · Working notes only Cleared on termination · Useful output → authorized recording → project records with their own standing
+<details>
+<summary>Read the diagram labels</summary>
+
+PROJECT STATE · saved outside the agent · Northstar observation · candidate revision 8 · decisions · evidence · Separate histories of changes and their acceptance · Context View 3 · Snapshot S1 · output E12 · rules Usable at start; later expired · Ontology View · Investigation records and source trail from a consistent ontology cut · MACHINE AGENT SESSION 12 · temporary · Agent instance · Investigation assignment Separate delegation · Actions and tools · Compare identifiers Record result and limits · Session Memory · Working notes only Cleared on termination · Useful output → authorized recording → project records with their own standing
+
+</details>
 
 ### Read this diagram as text
 
@@ -128,3 +131,7 @@ At the latest checkpoint, view 3 has expired. Continuing needs a newly checked s
 
 - [Local runtime implementation overview](../../../implementation/lab-runtime/v1/README.md)
 - [Local runtime: temporary agent sessions](../../../implementation/lab-runtime/v1/lab_runtime/session.py)
+
+---
+
+[← Records and connections](records-and-connections.md) · [Guide contents](README.md) · [Operational learning →](operational-learning.md)

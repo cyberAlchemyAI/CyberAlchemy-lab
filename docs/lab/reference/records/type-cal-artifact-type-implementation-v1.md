@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Implementation · v1
-
 <a id="type-cal-artifact-type-implementation-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Implementation · v1

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Operational Lesson
-
 <a id="def-cal-definition-operational-lesson"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Operational Lesson

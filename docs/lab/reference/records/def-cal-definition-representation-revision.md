@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Representation Revision
-
 <a id="def-cal-definition-representation-revision"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Representation Revision

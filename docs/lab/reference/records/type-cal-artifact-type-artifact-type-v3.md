@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Artifact type · v3
-
 <a id="type-cal-artifact-type-artifact-type-v3"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Artifact type · v3

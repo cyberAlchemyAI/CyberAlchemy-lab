@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Definition · v2
-
 <a id="type-cal-artifact-type-definition-v2"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Definition · v2

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Evidence Set
-
 <a id="def-cal-definition-evidence-set"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Evidence Set

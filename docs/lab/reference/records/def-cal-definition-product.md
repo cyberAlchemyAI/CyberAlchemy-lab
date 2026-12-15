@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Product
-
 <a id="def-cal-definition-product"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Product

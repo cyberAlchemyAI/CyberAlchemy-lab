@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Ontology manifest · v1
-
 <a id="type-cal-artifact-type-ontology-manifest-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Ontology manifest · v1

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Evidence set
-
 <a id="endpoint-evidence-set"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Evidence set

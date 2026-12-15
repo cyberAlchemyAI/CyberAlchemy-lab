@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Project State
-
 <a id="def-cal-definition-project-state"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Project State

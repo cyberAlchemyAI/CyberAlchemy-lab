@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Goal
-
 <a id="def-cav2-d59"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Goal

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Tool
-
 <a id="endpoint-tool"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Tool

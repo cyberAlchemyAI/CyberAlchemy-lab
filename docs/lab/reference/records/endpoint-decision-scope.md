@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Decision scope
-
 <a id="endpoint-decision-scope"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Decision scope

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Constitution
-
 <a id="def-cal-definition-constitution"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Constitution

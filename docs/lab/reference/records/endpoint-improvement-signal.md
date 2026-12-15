@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Improvement signal
-
 <a id="endpoint-improvement-signal"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Improvement signal

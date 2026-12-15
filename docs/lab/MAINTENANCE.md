@@ -4,7 +4,15 @@
 
 ## Edit the appropriate surface
 
-The root documentation index and the guide, essay and reference indexes are maintained directly as Markdown. The remaining pages are imported from the reviewed documentation edition by [the importer](../../tooling/docs/import_site_docs.py).
+Check the `pages` list in the [import manifest](IMPORT-MANIFEST.json) before editing a file.
+
+- **Listed pages** come from [the importer](../../tooling/docs/import_site_docs.py). Adjust the website source for content changes and `github_markdown` for GitHub formatting.
+- **Reader navigation** such as the [documentation home](README.md), [walkthrough](quickstart.md), [product thesis](../../product/lab/THESIS.md) and section indexes outside the manifest is maintained as Markdown.
+- **Captured assets** retain their exact bytes. Their internal relative links use the original source layout. Keep the [source index](assets/README.md) up to date so readers can find navigable versions.
+
+Run `python3 tooling/docs/check_lab_docs.py` from the repository root after changing documentation. This checks local links, headings, anchors, images and manifest hashes. It skips external URLs and the contents of frozen evidence files.
+
+The `github-v2` formatting pass updated the checked-in Markdown and its output hashes using the existing edition. The source hashes and capture dates still describe the original website import. A fresh import requires a reviewed website build.
 
 For a change to an imported explanation, update its maintained source and rerun the import. Keep exact governing statements, the examples’ candidate standing, model boundaries and source capture dates intact. A prose edit supplies no reason to change an authority record.
 

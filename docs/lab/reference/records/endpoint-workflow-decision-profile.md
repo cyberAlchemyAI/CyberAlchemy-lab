@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Workflow decision profile
-
 <a id="endpoint-workflow-decision-profile"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Workflow decision profile

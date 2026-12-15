@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Axiom
-
 <a id="def-cal-definition-axiom"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Axiom

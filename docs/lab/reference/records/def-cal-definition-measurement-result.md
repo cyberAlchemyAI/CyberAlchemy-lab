@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Measurement Result
-
 <a id="def-cal-definition-measurement-result"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Measurement Result

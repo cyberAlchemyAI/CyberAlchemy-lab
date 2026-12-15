@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Team
-
 <a id="endpoint-team"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Team

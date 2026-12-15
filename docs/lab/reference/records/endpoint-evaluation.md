@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Evaluation
-
 <a id="endpoint-evaluation"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Evaluation

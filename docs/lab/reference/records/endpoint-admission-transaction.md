@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Admission transaction
-
 <a id="endpoint-admission-transaction"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Admission transaction

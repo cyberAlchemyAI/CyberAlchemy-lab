@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Schema
-
 <a id="endpoint-schema"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Schema

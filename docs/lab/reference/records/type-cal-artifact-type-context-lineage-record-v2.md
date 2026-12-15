@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Context lineage record · v2
-
 <a id="type-cal-artifact-type-context-lineage-record-v2"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Context lineage record · v2

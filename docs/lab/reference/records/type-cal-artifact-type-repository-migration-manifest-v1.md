@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Artifact type · v1
-
 <a id="type-cal-artifact-type-repository-migration-manifest-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Artifact type · v1

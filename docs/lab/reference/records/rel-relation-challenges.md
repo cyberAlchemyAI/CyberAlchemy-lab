@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# challenges
-
 <a id="rel-relation-challenges"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / challenges

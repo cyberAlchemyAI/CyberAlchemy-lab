@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Provenance
-
 <a id="def-cal-definition-provenance"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Provenance

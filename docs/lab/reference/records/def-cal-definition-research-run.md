@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Research Run
-
 <a id="def-cal-definition-research-run"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Research Run

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Principal
-
 <a id="def-cal-definition-principal"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Principal

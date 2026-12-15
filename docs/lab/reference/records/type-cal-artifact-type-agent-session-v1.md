@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Agent session · v1
-
 <a id="type-cal-artifact-type-agent-session-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Agent session · v1

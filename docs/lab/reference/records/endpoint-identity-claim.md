@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Identity claim
-
 <a id="endpoint-identity-claim"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Identity claim

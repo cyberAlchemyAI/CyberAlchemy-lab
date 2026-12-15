@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# scopes-authority-over
-
 <a id="rel-relation-scopes-authority-over"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / scopes-authority-over

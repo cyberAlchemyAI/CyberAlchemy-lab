@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Improvement Target
-
 <a id="def-cal-definition-improvement-target"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Improvement Target

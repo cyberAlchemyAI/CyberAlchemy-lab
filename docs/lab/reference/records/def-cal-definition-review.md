@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Review
-
 <a id="def-cal-definition-review"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Review

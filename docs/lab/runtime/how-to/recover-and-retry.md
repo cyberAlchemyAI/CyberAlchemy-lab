@@ -84,6 +84,8 @@ The integrated full positive/security/recovery/native qualification is still pen
 
 ## Selected public evidence
 
+These are frozen copies. For working links, see the [source index](../../assets/README.md).
+
 - [product/lab/release-candidates/v1/interface/api-integration-v16/integration_dispatch.py](../../assets/240dbfa9faa7-integration_dispatch.py). SHA-256 240dbfa9faa79b33e59d423343f23e4b86aaa8c962579c730ec7785275cfe0ea; 4440 bytes. Public technical snapshot; no authority transfer.
 - [product/lab/release-candidates/v1/interface/api-integration-v16/workspace.py](../../assets/84623256b4ef-workspace.py). SHA-256 84623256b4efd3eff8e3ec44cac14d76cbe2264514f1a1609f492e9b68ead433; 15533 bytes. Public technical snapshot; no authority transfer.
 - [docs/plans/0011-lab-runtime-completion/runs/0001-execution/T02/family4-dependency-cycle-review-0001.json](../../assets/b9b282170bb0-family4-dependency-cycle-review-0001.json). SHA-256 b9b282170bb00e2c0a105c16add8596444e69b9a84a51fefb80b36144269df14; 6329 bytes. Public technical snapshot; no authority transfer.

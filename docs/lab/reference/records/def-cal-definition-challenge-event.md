@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Challenge Event
-
 <a id="def-cal-definition-challenge-event"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Challenge Event

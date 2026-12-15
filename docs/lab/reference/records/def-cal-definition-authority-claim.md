@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Authority Claim
-
 <a id="def-cal-definition-authority-claim"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Authority Claim

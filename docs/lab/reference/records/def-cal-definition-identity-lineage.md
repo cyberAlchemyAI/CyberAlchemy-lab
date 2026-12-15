@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Identity Lineage
-
 <a id="def-cal-definition-identity-lineage"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Identity Lineage

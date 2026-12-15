@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# performs
-
 <a id="rel-relation-performs"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / performs

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Governed model
-
 <a id="endpoint-governed-model"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Governed model

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Classification value
-
 <a id="endpoint-classification-value"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Classification value

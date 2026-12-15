@@ -6,11 +6,11 @@
 
 <a id="catalog-endpoints-title"></a>
 
-### Endpoint kinds
-
 Endpoints are the subjects at either end of a connection. These entries identify permitted kinds, their formats and connection rules.
 
 109 records
+
+**Jump to** [A](#endpoint-admission-transaction) · [B](#endpoint-bounded-context) · [C](#endpoint-canonical-package-manifest) · [D](#endpoint-decision) · [E](#endpoint-effect) · [F](#endpoint-failure-assessment) · [G](#endpoint-generated-output) · [H](#endpoint-hypothesis) · [I](#endpoint-identity-claim) · [L](#endpoint-lesson-application) · [M](#endpoint-measurement-method) · [O](#endpoint-observation) · [P](#endpoint-person) · [R](#endpoint-relation-kind) · [S](#endpoint-schema) · [T](#endpoint-team) · [U](#endpoint-ubiquitous-language) · [W](#endpoint-work)
 
 <a id="endpoint-admission-transaction"></a>
 

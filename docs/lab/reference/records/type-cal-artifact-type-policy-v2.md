@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Policy · v2
-
 <a id="type-cal-artifact-type-policy-v2"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Policy · v2

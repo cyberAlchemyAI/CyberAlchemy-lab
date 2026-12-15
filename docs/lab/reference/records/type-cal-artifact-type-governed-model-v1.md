@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Governed model · v1
-
 <a id="type-cal-artifact-type-governed-model-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Governed model · v1

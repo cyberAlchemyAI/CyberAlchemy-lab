@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Model Instance Binding
-
 <a id="def-cal-definition-model-instance-binding"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Model Instance Binding

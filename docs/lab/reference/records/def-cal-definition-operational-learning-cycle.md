@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Operational Learning Cycle
-
 <a id="def-cal-definition-operational-learning-cycle"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Operational Learning Cycle

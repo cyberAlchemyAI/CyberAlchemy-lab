@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Person
-
 <a id="endpoint-person"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Person

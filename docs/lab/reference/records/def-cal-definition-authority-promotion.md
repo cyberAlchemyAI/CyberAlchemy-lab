@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Authority Promotion
-
 <a id="def-cal-definition-authority-promotion"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Authority Promotion
@@ -44,7 +42,17 @@ Authority promotion lifecycle is the single staged path by which any authority-b
 
 When an authority-bearing candidate originates in a domain and is proposed as reusable CAV2 authority, the minimum generalization path is:
 
-```text domain-owned source or candidate -> originating-domain exercise and evidence -> CAV2 import candidate -> generalized proposal with changes and residue stated -> exercise in another independently owned domain or materially distinct context -> challenge and contrary-evidence review -> CAV2 owner decision -> promoted, versioned CAV2 authority -> separate adoption by each domain that chooses to use that version ```
+```text
+domain-owned source or candidate
+  -> originating-domain exercise and evidence
+  -> CAV2 import candidate
+  -> generalized proposal with changes and residue stated
+  -> exercise in another independently owned domain or materially distinct context
+  -> challenge and contrary-evidence review
+  -> CAV2 owner decision
+  -> promoted, versioned CAV2 authority
+  -> separate adoption by each domain that chooses to use that version
+```
 
 This branch applies to domain-originated definitions, rules, methods, specifications, knowledge structures, validators, and patterns proposed for CAV2-wide reuse only through an existing authority kind and its owner route. Proof objects, Lean results, Cedar or Datalog results, tests, observations, and receipts may support such a candidate as evidence; they do not self-promote.
 
@@ -71,7 +79,7 @@ stop/demotion rule; `CAV2-D38` bounds any claim of completed promotion to the
 evidence.
 ````
 
-- Not "everything has a lifecycle" — scoped to **authority-bearing kinds**. Evidence (`CAV2-D34` / non-collapse rule 1), residue (`CAV2-D18`), ledger events, one-off logs, and generated projections are inputs or terminal artifacts, not lifecycle-bearing. The originating domain retains authority over its local object. CAV2 promotion creates CAV2 authority for one named version; it neither rewrites the originating domain nor activates that version in another domain. Each domain owner makes a separate, version-exact adoption decision. The exact upstream provenance record and any later adoption record are separate events with separate owners. They do not create a permanent semantic adapter, synchronized crosswalk, mapping owner, or live coupling between CAV2 and a domain. Naming this lifecycle does **not** enact deterministic enforcement. Closure is enacted in review mode by `CAV2-D49` plus the [AUTHORITY-MODEL catch-all row](Authority model#authority-kinds); its deterministic kind-enumeration scan remains pending.
+- Not "everything has a lifecycle" — scoped to **authority-bearing kinds**. Evidence (`CAV2-D34` / non-collapse rule 1), residue (`CAV2-D18`), ledger events, one-off logs, and generated projections are inputs or terminal artifacts, not lifecycle-bearing. The originating domain retains authority over its local object. CAV2 promotion creates CAV2 authority for one named version; it neither rewrites the originating domain nor activates that version in another domain. Each domain owner makes a separate, version-exact adoption decision. The exact upstream provenance record and any later adoption record are separate events with separate owners. They do not create a permanent semantic adapter, synchronized crosswalk, mapping owner, or live coupling between CAV2 and a domain. Naming this lifecycle does **not** enact deterministic enforcement. Closure is enacted in review mode by `CAV2-D49` plus the `AUTHORITY-MODEL` catch-all row; its deterministic kind-enumeration scan remains pending.
 
 **Acceptance status**
 

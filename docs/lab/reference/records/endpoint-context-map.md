@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Context map
-
 <a id="endpoint-context-map"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Context map

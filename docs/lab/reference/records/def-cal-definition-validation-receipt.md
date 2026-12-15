@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Validation Receipt
-
 <a id="def-cal-definition-validation-receipt"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Validation Receipt

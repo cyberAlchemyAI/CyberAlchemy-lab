@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Feedback Record
-
 <a id="def-cal-definition-feedback-record"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Feedback Record

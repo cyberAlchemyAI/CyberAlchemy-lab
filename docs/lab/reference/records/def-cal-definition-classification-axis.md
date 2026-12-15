@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Classification Axis
-
 <a id="def-cal-definition-classification-axis"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Classification Axis

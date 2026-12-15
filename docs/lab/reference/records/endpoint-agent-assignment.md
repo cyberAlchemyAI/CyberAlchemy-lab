@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Agent assignment
-
 <a id="endpoint-agent-assignment"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Agent assignment

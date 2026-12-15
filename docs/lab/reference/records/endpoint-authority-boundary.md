@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Authority boundary
-
 <a id="endpoint-authority-boundary"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Authority boundary

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Principal · v1
-
 <a id="type-cal-artifact-type-principal-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Principal · v1

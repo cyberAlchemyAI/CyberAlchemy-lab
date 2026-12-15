@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# has-capability
-
 <a id="rel-relation-has-capability"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / has-capability

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Finding
-
 <a id="endpoint-finding"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Finding

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Policy
-
 <a id="endpoint-policy"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Policy

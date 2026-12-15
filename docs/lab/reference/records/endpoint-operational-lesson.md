@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Operational lesson
-
 <a id="endpoint-operational-lesson"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Operational lesson

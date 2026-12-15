@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# binds-implementation
-
 <a id="rel-relation-binds-implementation"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / binds-implementation

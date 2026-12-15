@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Evaluation
-
 <a id="def-cal-definition-evaluation"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Evaluation

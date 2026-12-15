@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Contestability Policy
-
 <a id="def-cal-definition-contestability-policy"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Contestability Policy

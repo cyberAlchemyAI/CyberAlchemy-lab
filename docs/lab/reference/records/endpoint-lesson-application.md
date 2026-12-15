@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Lesson application
-
 <a id="endpoint-lesson-application"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Lesson application

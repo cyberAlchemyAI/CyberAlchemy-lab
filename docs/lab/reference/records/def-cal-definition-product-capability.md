@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Product Capability
-
 <a id="def-cal-definition-product-capability"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Product Capability

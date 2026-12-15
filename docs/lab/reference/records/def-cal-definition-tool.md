@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Tool
-
 <a id="def-cal-definition-tool"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Tool

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Bounded Context
-
 <a id="def-cal-definition-bounded-context"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Bounded Context

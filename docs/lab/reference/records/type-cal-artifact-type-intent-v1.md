@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Intent · v1
-
 <a id="type-cal-artifact-type-intent-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Intent · v1

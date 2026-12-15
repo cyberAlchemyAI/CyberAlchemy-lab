@@ -12,6 +12,8 @@ A relation kind defines one meaning of a connection and the permitted source–t
 
 41 records
 
+**Jump to** [A](#rel-relation-acts-for) · [B](#rel-relation-binds-implementation) · [C](#rel-relation-carries-definition) · [D](#rel-relation-declares-effect-on) · [E](#rel-relation-engages-inquiry) · [F](#rel-relation-frames) · [G](#rel-relation-governed-by) · [H](#rel-relation-has-capability) · [I](#rel-relation-inherits-contract) · [M](#rel-relation-materializes-consequence) · [O](#rel-relation-occurs-during) · [P](#rel-relation-performs) · [R](#rel-relation-realizes) · [S](#rel-relation-scopes-authority-over) · [T](#rel-relation-tests-hypothesis) · [U](#rel-relation-uses-method) · [V](#rel-relation-violates)
+
 <a id="rel-relation-acts-for"></a>
 
 ## acts-for

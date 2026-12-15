@@ -1,5 +1,7 @@
 # Use Define to prepare a meaning for review
 
+[Practical guides](README.md) · [Documentation home](../README.md)
+
 Define helps a Work describe a term, its boundaries, and the evidence behind it. It produces a candidate package. The Lab's owner review decides whether that meaning becomes authoritative.
 
 ## 1. Open the current CLI

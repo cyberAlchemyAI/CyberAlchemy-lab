@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Project identity · v1
-
 <a id="type-cal-artifact-type-project-identity-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Project identity · v1

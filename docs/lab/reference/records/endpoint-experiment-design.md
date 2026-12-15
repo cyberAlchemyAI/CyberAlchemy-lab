@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Experiment design
-
 <a id="endpoint-experiment-design"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Experiment design

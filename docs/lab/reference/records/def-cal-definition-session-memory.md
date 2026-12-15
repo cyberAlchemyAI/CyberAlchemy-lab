@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Session Memory
-
 <a id="def-cal-definition-session-memory"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Session Memory

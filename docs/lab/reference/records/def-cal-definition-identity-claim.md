@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Identity Claim
-
 <a id="def-cal-definition-identity-claim"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Identity Claim

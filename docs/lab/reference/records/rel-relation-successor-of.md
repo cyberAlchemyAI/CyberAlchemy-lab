@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# successor-of
-
 <a id="rel-relation-successor-of"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / successor-of

@@ -2,6 +2,8 @@
 
 <a id="foundations"></a>
 
+# How the Lab organizes knowledge and work
+
 **CyberAlchemy is a system for organizing knowledge and work.** Definitions are where it starts.
 
 Before we explain a concept or assess a result, we need to be clear about the words we’re using. A definition gives a term its meaning, along with the context and boundaries of that meaning.
@@ -18,6 +20,10 @@ Each has a different job. Definitions give their terms the meanings and boundari
 
 In the Lab, someone accountable has to accept an exact definition version for a stated purpose and scope. That acceptance gives the version **authority over meaning**. Now an assessment or decision has a criterion to work with. This is why the Lab treats an accepted definition as a basic unit of that authority.
 
-The practical part is connecting these meanings to **record**s, rules, evidence and decisions. A record keeps an identifiable account of something the project needs to retain. A **contract** sets out requirements for a record or operation.
+The practical part is connecting these meanings to **records**, rules, evidence and decisions. A record keeps an identifiable account of something the project needs to retain. A **contract** sets out requirements for a record or operation.
 
 Those connections give people and AI agents something to return to: the meanings and conditions they need for the work.
+
+---
+
+[Guide contents](README.md) · [Authority and meaning →](authority.md)

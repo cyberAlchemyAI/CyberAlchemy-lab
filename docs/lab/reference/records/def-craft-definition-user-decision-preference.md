@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# User Decision Preference · Craft workflow
-
 <a id="def-craft-definition-user-decision-preference"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / User Decision Preference · Craft workflow

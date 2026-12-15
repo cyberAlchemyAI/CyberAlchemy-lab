@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Semantic Primitive
-
 <a id="def-cal-definition-semantic-primitive"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Semantic Primitive

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Context Map
-
 <a id="def-cal-definition-context-map"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Context Map

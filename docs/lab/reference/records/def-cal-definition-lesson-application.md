@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Lesson Application
-
 <a id="def-cal-definition-lesson-application"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Lesson Application

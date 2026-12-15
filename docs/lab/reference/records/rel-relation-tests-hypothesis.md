@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# tests-hypothesis
-
 <a id="rel-relation-tests-hypothesis"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / tests-hypothesis

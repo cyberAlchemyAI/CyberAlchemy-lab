@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Agent Session
-
 <a id="def-cal-definition-agent-session"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Agent Session

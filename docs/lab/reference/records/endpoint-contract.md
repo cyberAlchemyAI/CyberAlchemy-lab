@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Contract
-
 <a id="endpoint-contract"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Contract

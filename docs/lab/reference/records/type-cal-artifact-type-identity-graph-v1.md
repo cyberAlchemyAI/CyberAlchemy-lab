@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Identity graph · v1
-
 <a id="type-cal-artifact-type-identity-graph-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Identity graph · v1

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# uses-tool
-
 <a id="rel-relation-uses-tool"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / uses-tool

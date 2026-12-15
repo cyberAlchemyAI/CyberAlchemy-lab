@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Ledger
-
 <a id="def-cal-definition-ledger"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Ledger

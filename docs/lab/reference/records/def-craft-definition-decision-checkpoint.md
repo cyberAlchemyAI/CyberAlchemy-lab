@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Decision Checkpoint · Craft workflow
-
 <a id="def-craft-definition-decision-checkpoint"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Decision Checkpoint · Craft workflow

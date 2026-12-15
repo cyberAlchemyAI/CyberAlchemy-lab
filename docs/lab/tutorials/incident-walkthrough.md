@@ -14,18 +14,18 @@ A customer reports missing export records. Follow the information and permission
 
 ## 1. Start with the customer’s report
 
-> INC-0241 · Northstar · Customer support 
-> 
+> INC-0241 · Northstar · Customer support
+>
 > “Our customer-data export is missing records. Please investigate the file we received.”
-> 
+>
 > Customer-data service owner · Incident open
 
 The report starts a response. The investigation still has to distinguish missing identifiers from an incorrect filter, source change or mistaken expectation. The service owner needs evidence for that distinction.
 
-1. 01 **Define the question**Meaning and permission
-2. 02 **Compare saved inputs**Method and observation
-3. 03 **Assess the omission**Evidence and limits
-4. 04 **Prepare the decision**Proposal and owner review
+1. **Define the question** — Meaning and permission
+2. **Compare saved inputs** — Method and observation
+3. **Assess the omission** — Evidence and limits
+4. **Prepare the decision** — Proposal and owner review
 
 Read left to right, or top to bottom on a phone. The numbers order this explanation. Actual Lab connections use their declared contracts.
 
@@ -90,11 +90,11 @@ Use S1’s values to select Northstar’s active records, then compare stable id
 
 Identifier coverage in the selected export
 
-Required from S1 
+Required from S1
 
 **10,000**
 
-Present in E12 
+Present in E12
 
 **9,800**
 
@@ -193,3 +193,5 @@ Continuity across temporary agent sessions
 Permitted writes save knowledge; newly checked views select it for later work. The diagram transfers neither session memory nor authority.
 
 The next agent can recover the 200-identifier omission and proposal. Cause, wider impact and recovery still need examination. Continuity preserves those limits alongside the result.
+
+[Prepare your own assessment](../how-to/prepare-incident-assessment.md) · [Browse practical guides](../how-to/README.md)

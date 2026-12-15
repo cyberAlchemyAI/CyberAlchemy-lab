@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Lesson Outcome Assessment
-
 <a id="def-cal-definition-lesson-outcome-assessment"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Lesson Outcome Assessment

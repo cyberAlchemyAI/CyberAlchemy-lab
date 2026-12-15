@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# evaluates
-
 <a id="rel-relation-evaluates"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / evaluates

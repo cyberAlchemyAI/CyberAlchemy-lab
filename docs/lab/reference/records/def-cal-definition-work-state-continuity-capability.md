@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Work-State Continuity Capability
-
 <a id="def-cal-definition-work-state-continuity-capability"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Work-State Continuity Capability

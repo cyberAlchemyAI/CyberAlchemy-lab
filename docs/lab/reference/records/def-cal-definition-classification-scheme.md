@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Classification Scheme
-
 <a id="def-cal-definition-classification-scheme"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Classification Scheme

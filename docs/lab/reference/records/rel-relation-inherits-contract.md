@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# inherits-contract
-
 <a id="rel-relation-inherits-contract"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / inherits-contract

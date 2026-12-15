@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Governance event history
-
 <a id="endpoint-governance-event-history"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Governance event history

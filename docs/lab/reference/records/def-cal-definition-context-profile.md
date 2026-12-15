@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Context Profile
-
 <a id="def-cal-definition-context-profile"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Context Profile

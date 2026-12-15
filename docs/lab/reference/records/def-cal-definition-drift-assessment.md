@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Drift Assessment
-
 <a id="def-cal-definition-drift-assessment"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Drift Assessment

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Measurement result
-
 <a id="endpoint-measurement-result"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Measurement result

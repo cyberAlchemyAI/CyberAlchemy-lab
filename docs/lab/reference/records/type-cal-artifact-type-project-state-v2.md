@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Project state · v2
-
 <a id="type-cal-artifact-type-project-state-v2"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Project state · v2

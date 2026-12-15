@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Artifact Type Resolution
-
 <a id="def-cal-definition-artifact-type-resolution"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Artifact Type Resolution

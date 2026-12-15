@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Authority claim · v1
-
 <a id="type-cal-artifact-type-authority-claim-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Authority claim · v1

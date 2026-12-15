@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# instance-of
-
 <a id="rel-relation-instance-of"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / instance-of

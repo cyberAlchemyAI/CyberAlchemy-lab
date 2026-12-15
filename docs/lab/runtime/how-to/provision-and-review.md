@@ -71,6 +71,8 @@ Fresh setup and full three-branch operation remain pending for the changed API17
 
 ## Selected public evidence
 
+These are frozen copies. For working links, see the [source index](../../assets/README.md).
+
 - [implementation/lab-runtime/ADMISSION.md](../../assets/79c23e82b5de-ADMISSION.md). SHA-256 79c23e82b5dedb74b19580f845c333554e8cd5d73a5bd4e617d6879ebc341283; 1632 bytes. Public technical snapshot; no authority transfer.
 - [implementation/lab-bootstrap/candidates/v1/bootstrap.py](../../assets/22103d4007e1-bootstrap.py). SHA-256 22103d4007e15c9156a4641f64b61404d680475ed8c99e60c4ab4474bb5d4b1b; 41190 bytes. Public technical snapshot; no authority transfer.
 - [docs/plans/0011-lab-runtime-completion/runs/0001-execution/T07/revision-0002/dependency-selection-0002.json](../../assets/2345d4d3a59c-dependency-selection-0002.json). SHA-256 2345d4d3a59c6ff87aa8e42f5c84b6fd92a188797d64ba38298710cc64113835; 317618 bytes. Public technical snapshot; no authority transfer.

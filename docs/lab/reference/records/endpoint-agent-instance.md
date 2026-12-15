@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Agent instance
-
 <a id="endpoint-agent-instance"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Agent instance

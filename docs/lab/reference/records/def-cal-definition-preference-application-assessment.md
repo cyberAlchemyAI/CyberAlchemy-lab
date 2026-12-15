@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Preference Application Assessment
-
 <a id="def-cal-definition-preference-application-assessment"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Preference Application Assessment

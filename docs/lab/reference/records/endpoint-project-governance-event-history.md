@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Project governance event history
-
 <a id="endpoint-project-governance-event-history"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Project governance event history

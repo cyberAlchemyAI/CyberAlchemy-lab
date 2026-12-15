@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Work
-
 <a id="def-cal-definition-work"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Work

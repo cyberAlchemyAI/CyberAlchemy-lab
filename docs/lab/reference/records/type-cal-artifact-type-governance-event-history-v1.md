@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Governance event history · v1
-
 <a id="type-cal-artifact-type-governance-event-history-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Governance event history · v1

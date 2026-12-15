@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Bounded context · v3
-
 <a id="type-cal-artifact-type-bounded-context-v3"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Bounded context · v3

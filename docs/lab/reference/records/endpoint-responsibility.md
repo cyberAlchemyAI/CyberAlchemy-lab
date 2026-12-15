@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Responsibility
-
 <a id="endpoint-responsibility"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Responsibility

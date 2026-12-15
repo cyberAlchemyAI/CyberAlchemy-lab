@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Intent
-
 <a id="endpoint-intent"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Intent

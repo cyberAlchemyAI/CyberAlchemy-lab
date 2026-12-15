@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Agent capability
-
 <a id="endpoint-agent-capability"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Agent capability

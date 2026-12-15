@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Append-Only Event Ledger
-
 <a id="def-cal-definition-append-only-event-ledger-pattern"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Append-Only Event Ledger

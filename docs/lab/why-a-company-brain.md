@@ -68,17 +68,17 @@ Intent gives the work a purpose. Product identifies a continuing offering, Proje
 
 In the fictional Northstar case, a customer reports missing export records. The agent’s bounded investigation covers saved sources, output and logs, identifier comparison, candidate assessment material and a proposal.
 
-Declared input**10,000** required identifiers 
+Declared input**10,000** required identifiers
 
 Account Northstar,
 status = active, fixed snapshot S1.
 
-Saved output**9,800** identifiers present 
+Saved output**9,800** identifiers present
 
 Inspect the saved export
 E12, from run 12.
 
-Observed difference**200** required identifiers missing 
+Observed difference**200** required identifiers missing
 
 Enough to establish an omission
 in this output.
@@ -99,11 +99,11 @@ A reviewer can follow the criterion, inputs, comparison and proposal. Each part 
 
 A machine agent is temporary, with working memory belonging to its session. Project State retains the meanings, work, evidence and decisions another session needs.
 
-Session A**Investigate & record** Short-term session memory
+Session A · **Investigate & record** Short-term session memory
 
-Project state**Continuing knowledge** Recorded work, evidence & decisions
+Project state · **Continuing knowledge** Recorded work, evidence & decisions
 
-Session B**Recover & continue** Fresh context, checked permissions
+Session B · **Recover & continue** Fresh context, checked permissions
 
 A session handoff. Records persist; a new session obtains the relevant context rather than inheriting an agent’s private memory.
 
@@ -135,4 +135,5 @@ Choose a project where people keep rebuilding context. Ask what its important wo
 
 The incident, system map and reference library provide routes into the model. For software behavior, the Craft article follows explicit design within the wider Lab.
 
-[Start with the Lab](start-here.md)[Explore the system map](guide/system-map.md#system-map)
+- [Start with the Lab](start-here.md)
+- [Explore the system map](guide/system-map.md#system-map)

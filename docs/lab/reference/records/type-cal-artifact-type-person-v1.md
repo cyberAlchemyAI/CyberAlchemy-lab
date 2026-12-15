@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Person · v1
-
 <a id="type-cal-artifact-type-person-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Person · v1

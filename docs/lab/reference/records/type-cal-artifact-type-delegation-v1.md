@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Delegation · v1
-
 <a id="type-cal-artifact-type-delegation-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Delegation · v1

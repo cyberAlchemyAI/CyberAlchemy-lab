@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Canonical Package Manifest
-
 <a id="def-cal-definition-canonical-package-manifest"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Canonical Package Manifest

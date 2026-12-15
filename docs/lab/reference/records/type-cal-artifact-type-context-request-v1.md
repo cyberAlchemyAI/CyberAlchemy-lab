@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Context request · v1
-
 <a id="type-cal-artifact-type-context-request-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Context request · v1

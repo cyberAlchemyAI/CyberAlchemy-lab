@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Preference application assessment · v1
-
 <a id="type-cal-artifact-type-preference-application-assessment-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Preference application assessment · v1

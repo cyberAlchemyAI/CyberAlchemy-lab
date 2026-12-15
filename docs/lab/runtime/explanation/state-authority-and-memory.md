@@ -16,7 +16,7 @@ Draft prepared on 2026-10-14. Integration and final T21 qualification remain pen
 
 ## Use the canonical meanings
 
-This chapter applies existing [Project State](../../reference/records/def-cal-definition-project-state.md#def-cal-definition-project-state) , [Session Memory](../../reference/records/def-cal-definition-session-memory.md#def-cal-definition-session-memory) , [authority](../../guide/authority.md#governance) and [provenance](../../guide/provenance.md#evidence) definitions. It does not introduce another semantic model.
+This chapter applies existing [Project State](../../reference/records/def-cal-definition-project-state.md#def-cal-definition-project-state), [Session Memory](../../reference/records/def-cal-definition-session-memory.md#def-cal-definition-session-memory), [authority](../../guide/authority.md#governance) and [provenance](../../guide/provenance.md#evidence) definitions. It does not introduce another semantic model.
 
 Runtime admission, a record's lifecycle, committed history, accepted meaning, action permission and an observed outcome remain independent. A message Actor may claim an identity; only the actual selected channel/grant/source checks can support that requested operation.
 
@@ -69,6 +69,8 @@ A public Session export is historical metadata. Source period, old signed grant 
 <a id="runtime-state-memory-sources"></a>
 
 ## Selected public evidence
+
+These are frozen copies. For working links, see the [source index](../../assets/README.md).
 
 - [product/lab/release-candidates/v1/interface/api-integration-v16/projection.py](../../assets/9b3d300682c5-projection.py). SHA-256 9b3d300682c587745a0c057409a18c814cf8a76e7a7a8d08dc7c5de4d344ca4f; 13317 bytes. Public technical snapshot; no authority transfer.
 - [product/lab/release-candidates/v1/interface/composite-operator-v1-completion-0001/revision-0003/README.md](../../assets/c034636b312a-README.md). SHA-256 c034636b312ac42c3ecd25b6c8e5ec0586cbf606459a9ab1cd37343a3b541a1e; 11032 bytes. Public technical snapshot; no authority transfer.

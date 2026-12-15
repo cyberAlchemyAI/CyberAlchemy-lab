@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Definition
-
 <a id="endpoint-definition"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Definition

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# fulfills-request
-
 <a id="rel-relation-fulfills-request"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / fulfills-request

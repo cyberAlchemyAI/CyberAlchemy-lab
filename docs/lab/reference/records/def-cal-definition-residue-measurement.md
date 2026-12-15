@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Residue Measurement
-
 <a id="def-cal-definition-residue-measurement"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Residue Measurement

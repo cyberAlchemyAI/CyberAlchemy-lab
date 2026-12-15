@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Typed Relation
-
 <a id="def-cal-definition-typed-relation"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Typed Relation

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Exact Publication Authorization Invariant
-
 <a id="def-cal-definition-exact-publication-authorization-invariant"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Exact Publication Authorization Invariant

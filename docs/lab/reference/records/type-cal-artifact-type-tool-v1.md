@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Tool · v1
-
 <a id="type-cal-artifact-type-tool-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Tool · v1

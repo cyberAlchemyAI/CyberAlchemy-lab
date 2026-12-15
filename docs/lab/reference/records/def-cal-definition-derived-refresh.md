@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Derived Refresh
-
 <a id="def-cal-definition-derived-refresh"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Derived Refresh

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Schema Evolution Invariant
-
 <a id="def-cal-definition-schema-evolution-invariant"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Schema Evolution Invariant

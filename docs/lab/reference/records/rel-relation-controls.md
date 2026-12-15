@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# controls
-
 <a id="rel-relation-controls"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / controls

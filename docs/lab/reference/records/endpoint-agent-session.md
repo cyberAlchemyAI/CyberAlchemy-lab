@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Agent session
-
 <a id="endpoint-agent-session"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Agent session

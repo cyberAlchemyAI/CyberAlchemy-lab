@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Observation
-
 <a id="endpoint-observation"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Observation

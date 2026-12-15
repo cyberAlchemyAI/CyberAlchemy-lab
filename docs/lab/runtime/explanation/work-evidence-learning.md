@@ -16,7 +16,7 @@ Draft prepared on 2026-10-14. Integration and final T21 qualification remain pen
 
 ## Begin with the actual Work scope
 
-Use the existing [Work definition](../../reference/records/def-cal-definition-work.md#def-cal-definition-work) and [learning explanation](../../guide/operational-learning.md#learning) . Operationally, select exact assignment, sources, expected outputs, permitted action kinds, budgets, tool/workflow contract and assessment criteria. Work is not satisfied merely because an agent ran or an artifact exists.
+Use the existing [Work definition](../../reference/records/def-cal-definition-work.md#def-cal-definition-work) and [learning explanation](../../guide/operational-learning.md#learning). Operationally, select exact assignment, sources, expected outputs, permitted action kinds, budgets, tool/workflow contract and assessment criteria. Work is not satisfied merely because an agent ran or an artifact exists.
 
 Engineering and research share source/current authority boundaries but produce different evidence. The [engineering workflow](../../assets/91eb2420596c-engineering.py) binds implementation/output/action/Work postimages. The [research workflow](../../assets/20f1749ef038-research.py) binds its predeclared method, inputs, observations and evaluation. A negative result or an open cause remains a valid bounded observation.
 
@@ -72,6 +72,8 @@ For the Paperclip pilot, the successful bounded read episode is evidence of read
 <a id="runtime-work-learning-sources"></a>
 
 ## Selected public evidence
+
+These are frozen copies. For working links, see the [source index](../../assets/README.md).
 
 - [docs/plans/0011-lab-runtime-completion/runs/0001-execution/T21/api-reference-preparation-0003/reference-0001/README.md](../../assets/b989623e62b1-README.md). SHA-256 b989623e62b14b4d791d12347483f9107a28cf86adffdb01ce4c2c2fa78eb753; 10119 bytes. Public technical snapshot; no authority transfer.
 - [implementation/lab-continuity/candidates/v2/custody.py](../../assets/762da7574611-custody.py). SHA-256 762da75746114573b8a42fd23a850204c5a74c7f40dd541c1a5af1ba15ef9f3f; 15471 bytes. Public technical snapshot; no authority transfer.

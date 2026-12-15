@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Delegation
-
 <a id="def-cal-definition-delegation"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Delegation

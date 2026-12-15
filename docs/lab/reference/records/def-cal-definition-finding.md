@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Finding
-
 <a id="def-cal-definition-finding"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Finding

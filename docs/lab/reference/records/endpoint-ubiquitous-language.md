@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Ubiquitous language
-
 <a id="endpoint-ubiquitous-language"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Ubiquitous language

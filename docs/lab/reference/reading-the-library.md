@@ -6,7 +6,7 @@ Start here
 
 <a id="library-reading-guide-title"></a>
 
-### How to use this library
+# How to use this library
 
 The Lab organizes work through meanings, record requirements, evidence and decisions. The essays explain the connections. This catalog gives you the exact records behind that explanation.
 

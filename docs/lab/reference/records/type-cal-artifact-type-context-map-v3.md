@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Context map · v3
-
 <a id="type-cal-artifact-type-context-map-v3"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Context map · v3

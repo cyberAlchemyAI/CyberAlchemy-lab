@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Authority Boundary
-
 <a id="def-cal-definition-authority-boundary"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Authority Boundary

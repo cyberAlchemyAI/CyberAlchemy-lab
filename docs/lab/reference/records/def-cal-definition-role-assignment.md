@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Role Assignment
-
 <a id="def-cal-definition-role-assignment"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Role Assignment

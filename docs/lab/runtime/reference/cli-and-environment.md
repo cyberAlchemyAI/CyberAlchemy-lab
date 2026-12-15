@@ -32,7 +32,7 @@ The entrypoint is implementation/lab-runtime/v1/lab.py; it imports that package'
 | recover | Required --expected-head |
 | session | SUBJECT, optional --ttl and --context-only |
 
-This table comes from [the selected parser](../../assets/43799f3efb2c-cli.py) . Command existence is not permission to perform its effects.
+This table comes from [the selected parser](../../assets/43799f3efb2c-cli.py). Command existence is not permission to perform its effects.
 
 <a id="runtime-cli-environment-and-source-selection"></a>
 
@@ -89,6 +89,8 @@ Distinguish malformed contract, unauthorized context, source integrity/stale cut
 <a id="runtime-cli-sources"></a>
 
 ## Selected public evidence
+
+These are frozen copies. For working links, see the [source index](../../assets/README.md).
 
 - [product/lab/release-candidates/v1/interface/api-integration-v16/auth.py](../../assets/e9f3524267ee-auth.py). SHA-256 e9f3524267ee82b841c128b85f67714f3de7c9bb963c614c7bf06ca3fe697394; 32487 bytes. Public technical snapshot; no authority transfer.
 - [product/lab/release-candidates/v1/interface/api-integration-v16/integration_dispatch.py](../../assets/240dbfa9faa7-integration_dispatch.py). SHA-256 240dbfa9faa79b33e59d423343f23e4b86aaa8c962579c730ec7785275cfe0ea; 4440 bytes. Public technical snapshot; no authority transfer.

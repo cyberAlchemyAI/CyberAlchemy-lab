@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Withdrawal Record
-
 <a id="def-cal-definition-withdrawal-record"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Withdrawal Record

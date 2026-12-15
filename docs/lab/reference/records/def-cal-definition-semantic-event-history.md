@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Semantic Event History
-
 <a id="def-cal-definition-semantic-event-history"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Semantic Event History

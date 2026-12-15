@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Decision
-
 <a id="endpoint-decision"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Decision

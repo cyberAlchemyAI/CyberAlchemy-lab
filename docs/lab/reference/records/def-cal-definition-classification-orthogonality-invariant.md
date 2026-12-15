@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Classification Orthogonality Invariant
-
 <a id="def-cal-definition-classification-orthogonality-invariant"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Classification Orthogonality Invariant

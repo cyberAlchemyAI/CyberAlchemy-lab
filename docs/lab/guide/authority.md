@@ -4,13 +4,11 @@
 
 <a id="governance"></a>
 
-01
-
 <a id="governance-title"></a>
 
 ## Three questions to keep in mind
 
- [Explore this in the system map ↑](system-map.md#system-map) 
+[Explore this in the system map ↑](system-map.md#system-map)
 
 Once we’ve stated a meaning, there is more to understand. Someone has to be responsible for establishing it, and the claims built on it need support. We also need to know how the meaning is allowed to change.
 
@@ -60,7 +58,7 @@ Agent session 12 · investigation Work item
 
 > “Our customer-data export is missing records. Please investigate the file we received.”
 
-200 
+200
 
 **Required identifiers missing from output E12**
 
@@ -266,24 +264,16 @@ Authority in the incident
 
 For INC-0241, the agent needs three things before comparing the data: the governing meaning, its assigned job and current permission. The comparison then has a stated scope.
 
-1. #### Find the accepted meaning of “complete”
-
-    Definition 1.0.0 · accepted (admitted) 
+1. **Find the accepted meaning of “complete”** —  Definition 1.0.0 · accepted (admitted)
 
    The service owner has accepted version 1.0.0 for these customer-data export assessments. So the agent has a specific criterion to work from: every required identifier selected by the account, filters and fixed snapshot must appear in the output.
-2. #### Identify the investigation job
-
-    Agent Assignment · Work item 
+2. **Identify the investigation job** —  Agent Assignment · Work item
 
    The owner gives session 12 the incident-investigation Work item. That establishes the job and expected participation. The permission to perform particular actions comes from a separate record.
-3. #### Check permission for the next action
-
-    Delegation · 30-minute window 
+3. **Check permission for the next action** —  Delegation · 30-minute window
 
    The authorized owner permits inspection of saved input, output and run logs, comparison of identifiers, saving candidate assessment material and preparing a change proposal. To continue, the delegation must still be current and the task view usable.
-4. #### Apply the criterion to this exact export
-
-    Output E12 · snapshot S1 
+4. **Apply the criterion to this exact export** —  Output E12 · snapshot S1
 
    Compare E12 with the identifiers required for **Northstar** and `status = active` in S1. Use the account membership and filter values recorded in that snapshot. Otherwise, you’d be comparing different sets.
 
@@ -378,3 +368,7 @@ The comparison confirms 200 missing required identifiers. That gives the agent a
 - [Local runtime: governed consequences](../../../implementation/lab-runtime/v1/lab_runtime/governance.py)
 - [Local runtime implementation overview](../../../implementation/lab-runtime/v1/README.md)
 - [Local runtime: temporary agent sessions](../../../implementation/lab-runtime/v1/lab_runtime/session.py)
+
+---
+
+[← Introduction](introduction.md) · [Guide contents](README.md) · [Provenance and evidence →](provenance.md)

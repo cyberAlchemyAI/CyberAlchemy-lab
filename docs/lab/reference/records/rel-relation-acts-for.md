@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# acts-for
-
 <a id="rel-relation-acts-for"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / acts-for

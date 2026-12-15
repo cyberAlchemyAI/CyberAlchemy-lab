@@ -4,13 +4,11 @@
 
 <a id="records"></a>
 
-05
-
 <a id="records-title"></a>
 
 ## Separate meaning, shape and connections
 
- [Explore this in the system map ↑](system-map.md#system-map) 
+[Explore this in the system map ↑](system-map.md#system-map)
 
 <a id="docs-records-heading-2"></a>
 
@@ -24,7 +22,12 @@ The brief illustrates the content. An actual Lab record must resolve to the appl
 
 ![Meaning, required format and the investigation record](../assets/diagram-15ef5a579afd.svg)
 
-**Diagram labels:** Three records, three questions · Definition · What does Work mean? A bounded unit of effort. · Artifact type · What must a Work record contain? Declared fields and constraints. · One Work record · Which investigation is this? Investigate Northstar’s omission. · Meaning · Required format · This investigation
+<details>
+<summary>Read the diagram labels</summary>
+
+Three records, three questions · Definition · What does Work mean? A bounded unit of effort. · Artifact type · What must a Work record contain? Declared fields and constraints. · One Work record · Which investigation is this? Investigate Northstar’s omission. · Meaning · Required format · This investigation
+
+</details>
 
 ### Read this diagram as text
 
@@ -63,7 +66,12 @@ An **ontology** organizes concepts, things and relationships. An **Ontology View
 
 ![The incident source trail and its ontology view](../assets/diagram-18abb5859965.svg)
 
-**Diagram labels:** SOURCE RECORDS · particular records and permitted connections · Source · S1 · Required identifiers · Observation v1 · Operational Observation · Source · E12 · Saved export output · originates-from · represent these records and connections · ONTOLOGY VIEW · a graph of these selected records · Node · Represents Source S1 · Represents the observation · Represents Source E12
+<details>
+<summary>Read the diagram labels</summary>
+
+SOURCE RECORDS · particular records and permitted connections · Source · S1 · Required identifiers · Observation v1 · Operational Observation · Source · E12 · Saved export output · originates-from · represent these records and connections · ONTOLOGY VIEW · a graph of these selected records · Node · Represents Source S1 · Represents the observation · Represents Source E12
+
+</details>
 
 ### Read this diagram as text
 
@@ -129,3 +137,7 @@ A Craft feature organizes software responsibilities. Establishing a Bounded Cont
 - [Integrated Lab model record](../../../authority/ontology-integration/candidates/0003-definition-complete-runtime-integration/integrated-model.json)
 - [Definition realization contracts](../../../authority/artifact-types/candidates/0012-definition-complete-carrier-materialization/noncarrier-realizations.json)
 - [Source and formalization coverage](../../../work/plans/definition-formal-assurance/candidate/assurance-snapshots-v1/source-and-formalization-coverage.json)
+
+---
+
+[← Intent, product and project](intent-product-project.md) · [Guide contents](README.md) · [Agents and memory →](agents-and-memory.md)

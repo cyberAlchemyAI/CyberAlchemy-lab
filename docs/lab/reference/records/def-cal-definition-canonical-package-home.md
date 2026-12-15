@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Canonical Package Home
-
 <a id="def-cal-definition-canonical-package-home"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Canonical Package Home

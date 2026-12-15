@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Generated output · v2
-
 <a id="type-cal-artifact-type-generated-output-v2"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Generated output · v2

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Validation
-
 <a id="def-cal-definition-validation"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Validation

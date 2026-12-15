@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Improvement target
-
 <a id="endpoint-improvement-target"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Improvement target

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Ontology
-
 <a id="def-cal-definition-ontology"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Ontology

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Schema
-
 <a id="def-cal-definition-schema"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Schema

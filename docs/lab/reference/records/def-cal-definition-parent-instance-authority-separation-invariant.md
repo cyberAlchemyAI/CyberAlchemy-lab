@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Parent-Instance Authority Separation Invariant
-
 <a id="def-cal-definition-parent-instance-authority-separation-invariant"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Parent-Instance Authority Separation Invariant

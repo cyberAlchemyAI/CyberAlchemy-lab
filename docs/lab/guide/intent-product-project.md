@@ -4,13 +4,11 @@
 
 <a id="purpose"></a>
 
-04
-
 <a id="purpose-title"></a>
 
 ## Connect the customer need to the work
 
- [Explore this in the system map ↑](system-map.md#system-map) 
+[Explore this in the system map ↑](system-map.md#system-map)
 
 <a id="docs-purpose-heading-2"></a>
 
@@ -50,63 +48,31 @@ The owner’s chosen response and satisfaction test.
 
 Value offered over time
 
-1. #### Product
-
-   
-
-   The durable identity that owns a promise of value.
+1. **Product** — The durable identity that owns a promise of value.
 
    **The customer platform**
-2. #### Product Capability
-
-   
-
-   The outcome that one product must make possible.
+2. **Product Capability** — The outcome that one product must make possible.
 
    **Customers can obtain all required export identifiers**
-3. #### Capability Realization Binding
-
-   
-
-   A governed association between exact capability and implementation versions.
+3. **Capability Realization Binding** — A governed association between exact capability and implementation versions.
 
    **The selected export-capability revision linked to service revision 7**
-4. #### Implementation
-
-   
-
-   The technical realization to build, assess and operate.
+4. **Implementation** — The technical realization to build, assess and operate.
 
    **Service 7 produced E12; revision 8 is a candidate change**
 
 Work organized around the problem
 
-1. #### Project
-
-   
-
-   The durable coordination identity for goals, work, decisions and evidence.
+1. **Project** — The durable coordination identity for goals, work, decisions and evidence.
 
    **The Northstar export-repair effort**
-2. #### Goal
-
-   
-
-   A desired outcome with success conditions and rules for recording achievement.
+2. **Goal** — A desired outcome with success conditions and rules for recording achievement.
 
    **Required identifiers present in an assessed replacement export**
-3. #### Work
-
-   
-
-   A bounded activity with inputs, constraints and an expected result.
+3. **Work** — A bounded activity with inputs, constraints and an expected result.
 
    **Investigate the reported omission in E12**
-4. #### Agent Assignment
-
-   
-
-   The binding that identifies the agent’s participation in this work.
+4. **Agent Assignment** — The binding that identifies the agent’s participation in this work.
 
    **Session 12 takes the investigation job, with separate delegation**
 
@@ -206,3 +172,7 @@ A **Ledger** keeps an ordered collection under declared rules. An event history 
 
 - [Complete CyberAlchemy Lab model](../../../authority/ontology-integration/candidates/0003-definition-complete-runtime-integration/MODEL.md)
 - [Coordination Context v2 schema](../../../authority/artifact-types/coordination-context/v2/schema.json)
+
+---
+
+[← Lifecycle and admission](lifecycle.md) · [Guide contents](README.md) · [Records and connections →](records-and-connections.md)

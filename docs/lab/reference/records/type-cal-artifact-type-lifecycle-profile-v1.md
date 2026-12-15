@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Lifecycle profile · v1
-
 <a id="type-cal-artifact-type-lifecycle-profile-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Lifecycle profile · v1

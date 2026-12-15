@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Agent Action
-
 <a id="def-cal-definition-agent-action"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Agent Action

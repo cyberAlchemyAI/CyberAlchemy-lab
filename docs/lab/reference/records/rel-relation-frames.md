@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# frames
-
 <a id="rel-relation-frames"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / frames

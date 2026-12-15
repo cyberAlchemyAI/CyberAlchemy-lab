@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Preference application assessment
-
 <a id="endpoint-preference-application-assessment"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Preference application assessment

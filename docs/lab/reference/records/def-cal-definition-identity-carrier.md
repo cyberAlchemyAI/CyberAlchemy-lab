@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Identity Carrier
-
 <a id="def-cal-definition-identity-carrier"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Identity Carrier

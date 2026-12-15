@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Team membership · v1
-
 <a id="type-cal-artifact-type-team-membership-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Team membership · v1

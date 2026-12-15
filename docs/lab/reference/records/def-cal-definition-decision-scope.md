@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Decision Scope
-
 <a id="def-cal-definition-decision-scope"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Decision Scope

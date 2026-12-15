@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Root-Axis Independence Invariant
-
 <a id="def-cal-definition-root-axis-independence-invariant"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Root-Axis Independence Invariant

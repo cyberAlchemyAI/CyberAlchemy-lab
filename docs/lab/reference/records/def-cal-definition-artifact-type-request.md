@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Artifact Type Request
-
 <a id="def-cal-definition-artifact-type-request"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Artifact Type Request

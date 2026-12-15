@@ -3,6 +3,8 @@
 Date: 2026-10-27 UTC. This is a local feature and autonomy experiment, not a
 Lab release or canonical Project admission.
 
+> The commands below refer to local experiment directories. Those fixtures are absent from the published checkout. For a reproducible repository example, [trace the Lab product thesis](../quickstart.md).
+
 ## Feature selected
 
 [Strattum Chat](https://www.strattum.ai/en/plataforma/chat) describes retrieval
@@ -13,7 +15,7 @@ timelines. The current Lab `artifact.query` can read exact verified historical
 source cuts, but it does not accept an effective date or apply per-record ACLs,
 and its query result is not a cited readable answer with a durable read audit.
 
-The initial [fixture candidate](../../../product/lab/release-candidates/v1/interface/project-state-timeline-v1/README.md)
+The initial fixture candidate
 tests four related capabilities together: synthetic effective-time selection,
 per-record fixture filtering, byte/field/version citations, and a private read
 receipt. It copies two real `project-state/v2` records byte for byte; the
@@ -84,7 +86,7 @@ the concrete next implementation task for those capabilities.
 
 ## Authenticated signed-cut feature slice
 
-The [signed-cut answer candidate](../../../product/lab/release-candidates/v1/interface/signed-cut-project-state-v1/README.md)
+The signed-cut answer candidate
 now uses the selected installed API75 Reader for exact historical
 `artifact.query` followed by `artifact.inspect`. The read-only bridge is
 `implementation/lab-runtime/local-host/strattum-api-bridge-0001/`. It selected

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Team Membership
-
 <a id="def-cal-definition-team-membership"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Team Membership

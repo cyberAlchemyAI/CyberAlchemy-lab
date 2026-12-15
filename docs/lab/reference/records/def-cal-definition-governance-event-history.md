@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Governance Event History
-
 <a id="def-cal-definition-governance-event-history"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Governance Event History

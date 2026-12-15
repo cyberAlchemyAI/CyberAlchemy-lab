@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Measurement result · v1
-
 <a id="type-cal-artifact-type-measurement-result-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Measurement result · v1

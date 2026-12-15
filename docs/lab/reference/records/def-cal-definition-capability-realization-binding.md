@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Capability Realization Binding
-
 <a id="def-cal-definition-capability-realization-binding"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Capability Realization Binding

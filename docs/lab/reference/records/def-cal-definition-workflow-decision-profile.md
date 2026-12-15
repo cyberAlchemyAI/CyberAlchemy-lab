@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Workflow Decision Profile · Lab workflow
-
 <a id="def-cal-definition-workflow-decision-profile"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Workflow Decision Profile · Lab workflow

@@ -6,7 +6,7 @@ Part I · Governance Essay 02 · 4 minute read
 
 <a id="essay-2-title"></a>
 
-## Following the evidence
+# Following the evidence
 
 A customer reports missing export rows. The agent finds a completion log and a screenshot with fewer rows than expected. Those records support different claims: what the job reported, and what someone saw under particular conditions. The Lab keeps the records, origins and supporting conditions so the assessment can distinguish them.
 

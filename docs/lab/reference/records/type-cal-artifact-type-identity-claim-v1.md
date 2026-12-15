@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Identity claim · v1
-
 <a id="type-cal-artifact-type-identity-claim-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Identity claim · v1

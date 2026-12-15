@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Work · v1
-
 <a id="type-cal-artifact-type-work-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Work · v1

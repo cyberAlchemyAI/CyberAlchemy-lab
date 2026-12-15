@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Work outcome assessment
-
 <a id="endpoint-work-outcome-assessment"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Work outcome assessment

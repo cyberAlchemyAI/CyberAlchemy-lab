@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Feedback record
-
 <a id="endpoint-feedback-record"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Feedback record

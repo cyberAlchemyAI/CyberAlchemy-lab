@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Failure control binding
-
 <a id="endpoint-failure-control-binding"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Failure control binding

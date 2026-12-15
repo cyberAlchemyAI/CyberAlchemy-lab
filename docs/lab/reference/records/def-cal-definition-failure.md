@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Failure
-
 <a id="def-cal-definition-failure"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Failure

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# realizes
-
 <a id="rel-relation-realizes"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / realizes

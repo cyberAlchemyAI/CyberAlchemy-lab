@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# User decision preference
-
 <a id="endpoint-user-decision-preference"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / User decision preference

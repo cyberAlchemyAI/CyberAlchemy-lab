@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Identity lineage · v1
-
 <a id="type-cal-artifact-type-identity-lineage-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Identity lineage · v1

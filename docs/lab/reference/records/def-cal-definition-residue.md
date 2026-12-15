@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Residue
-
 <a id="def-cal-definition-residue"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Residue

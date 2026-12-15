@@ -6,7 +6,7 @@ Part II · The Lab model Essay 05 · 4 minute read
 
 <a id="essay-5-title"></a>
 
-## How the records fit together
+# How the records fit together
 
 “The experiment evaluates the export capability” works in conversation. For a record, we need to identify the design or run and capability version. We also need to distinguish evaluation from evidence support or software adoption. Each connection should answer its own question.
 

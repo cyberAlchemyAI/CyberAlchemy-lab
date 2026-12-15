@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Lesson application · v1
-
 <a id="type-cal-artifact-type-lesson-application-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Lesson application · v1

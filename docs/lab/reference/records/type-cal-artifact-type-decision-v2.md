@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Decision · v2
-
 <a id="type-cal-artifact-type-decision-v2"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Decision · v2

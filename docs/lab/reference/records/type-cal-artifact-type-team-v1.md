@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Team · v1
-
 <a id="type-cal-artifact-type-team-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Team · v1

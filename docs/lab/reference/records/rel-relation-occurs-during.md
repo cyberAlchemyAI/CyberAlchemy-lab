@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# occurs-during
-
 <a id="rel-relation-occurs-during"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / occurs-during

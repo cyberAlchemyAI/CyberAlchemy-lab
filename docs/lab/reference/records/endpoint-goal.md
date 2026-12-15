@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Goal
-
 <a id="endpoint-goal"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Goal

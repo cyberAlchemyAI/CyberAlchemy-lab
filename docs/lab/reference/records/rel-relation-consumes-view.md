@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# consumes-view
-
 <a id="rel-relation-consumes-view"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / consumes-view

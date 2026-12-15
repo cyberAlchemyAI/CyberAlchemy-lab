@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Experiment design · v1
-
 <a id="type-cal-artifact-type-experiment-design-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Experiment design · v1

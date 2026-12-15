@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Artifact Type Registry
-
 <a id="def-cal-definition-artifact-type-registry"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Artifact Type Registry

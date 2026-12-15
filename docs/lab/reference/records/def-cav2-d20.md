@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Craft Method
-
 <a id="def-cav2-d20"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Craft Method

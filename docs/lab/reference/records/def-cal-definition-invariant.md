@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Invariant
-
 <a id="def-cal-definition-invariant"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Invariant

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Four-Facet Artifact Invariant
-
 <a id="def-cal-definition-four-facet-artifact-invariant"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Four-Facet Artifact Invariant

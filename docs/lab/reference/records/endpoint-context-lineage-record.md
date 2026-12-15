@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Context lineage record
-
 <a id="endpoint-context-lineage-record"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Context lineage record

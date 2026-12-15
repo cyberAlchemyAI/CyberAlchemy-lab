@@ -6,7 +6,7 @@ Part II · The Lab model Essay 04 · 4 minute read
 
 <a id="essay-4-title"></a>
 
-## What the Lab organizes
+# What the Lab organizes
 
 A software company wants customers to export data reliably. Intent records the outcome and constraints before a solution is chosen. Intent Resolution records the owner’s response and success assessment. That response might be product work, a project or a research question. Choosing it gives direction, with delivery still to establish.
 

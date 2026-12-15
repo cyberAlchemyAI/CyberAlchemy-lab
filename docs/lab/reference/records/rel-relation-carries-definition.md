@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# carries-definition
-
 <a id="rel-relation-carries-definition"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / carries-definition

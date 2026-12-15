@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Capability realization binding · v2
-
 <a id="type-cal-artifact-type-capability-realization-binding-v2"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Capability realization binding · v2

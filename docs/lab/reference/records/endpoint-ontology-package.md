@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Ontology package
-
 <a id="endpoint-ontology-package"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Ontology package

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# requests-resolution-of
-
 <a id="rel-relation-requests-resolution-of"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / requests-resolution-of

@@ -18,7 +18,7 @@ Draft prepared on 2026-10-14. Integration and final T21 qualification remain pen
 
 Admitted v1 has a local source/HEAD-bound Session. Candidate Context consumers additionally bind native event/projection and generator inputs. The composite API selects distinct original/custody/Source8/legacy Session hosts and a Machine transport. A v1 local session is not an all34 Action grant.
 
-Use the [local Session](../../assets/9e96494cfe22-session.py) , [ContextSession](../../assets/03f81c418f33-context.py) and [captured API session source](../../assets/bc9aa26df08b-source8_context_sessions.py) as version-specific responsibilities. The integrated current learning journey is unqualified; this page explains its prerequisites rather than advertising a successful end-to-end example.
+Use the [local Session](../../assets/9e96494cfe22-session.py), [ContextSession](../../assets/03f81c418f33-context.py) and [captured API session source](../../assets/bc9aa26df08b-source8_context_sessions.py) as version-specific responsibilities. The integrated current learning journey is unqualified; this page explains its prerequisites rather than advertising a successful end-to-end example.
 
 <a id="runtime-sessions-obtain-a-usable-context"></a>
 
@@ -81,6 +81,8 @@ The new margin adapter can refuse a tail before claim when empirical bounds are 
 <a id="runtime-sessions-sources"></a>
 
 ## Selected public evidence
+
+These are frozen copies. For working links, see the [source index](../../assets/README.md).
 
 - [product/lab/release-candidates/v1/interface/api-integration-v16/session_attachment.py](../../assets/fede0559d020-session_attachment.py). SHA-256 fede0559d0207356bde4c1d1f8c0f7a9b662caedbbb4f18581049337477cab16; 7351 bytes. Public technical snapshot; no authority transfer.
 - [product/lab/release-candidates/v1/interface/api-integration-v16/machine_transport.py](../../assets/6f526a737545-machine_transport.py). SHA-256 6f526a737545e4a5e3e6f721d24f68e1192a4176d347498c10dc3c2b090408f7; 11431 bytes. Public technical snapshot; no authority transfer.

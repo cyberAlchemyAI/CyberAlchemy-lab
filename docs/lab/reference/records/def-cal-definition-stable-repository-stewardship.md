@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Stable Repository Stewardship
-
 <a id="def-cal-definition-stable-repository-stewardship"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Stable Repository Stewardship

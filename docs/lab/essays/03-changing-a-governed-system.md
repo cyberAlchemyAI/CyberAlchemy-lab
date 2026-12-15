@@ -6,7 +6,7 @@ Part I · Governance Essay 03 · 4 minute read
 
 <a id="essay-3-title"></a>
 
-## Changing a governed system
+# Changing a governed system
 
 The investigation suggests revised code, a different record format and new success criteria. Reviewing them together is convenient, provided the owner can distinguish their effects. Code changes behavior. A format changes stored representation. Criteria might change completion’s meaning. The Lab records the intended effects before acceptance.
 

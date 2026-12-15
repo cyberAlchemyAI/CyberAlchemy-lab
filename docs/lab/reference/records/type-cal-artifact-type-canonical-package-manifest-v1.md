@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Canonical package manifest · v1
-
 <a id="type-cal-artifact-type-canonical-package-manifest-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Canonical package manifest · v1

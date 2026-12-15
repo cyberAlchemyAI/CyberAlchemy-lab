@@ -66,6 +66,8 @@ Permanent installation, release readiness, service activation, repository admiss
 
 ## Selected public evidence
 
+These are frozen copies. For working links, see the [source index](../assets/README.md).
+
 - [implementation/lab-runtime/ADMISSION.md](../assets/79c23e82b5de-ADMISSION.md). SHA-256 79c23e82b5dedb74b19580f845c333554e8cd5d73a5bd4e617d6879ebc341283; 1632 bytes. Public technical snapshot; no authority transfer.
 - [docs/plans/0011-lab-runtime-completion/runs/0001-execution/T21/api-reference-preparation-0003/reference-0001/README.md](../assets/b989623e62b1-README.md). SHA-256 b989623e62b14b4d791d12347483f9107a28cf86adffdb01ce4c2c2fa78eb753; 10119 bytes. Public technical snapshot; no authority transfer.
 - [docs/plans/0011-lab-runtime-completion/runs/0001-execution/T07/api17-task-local-capture-0004/independent-review-0001.json](../assets/e9ce84547f5d-independent-review-0001.json). SHA-256 e9ce84547f5d6f9fd6571afc4a56146e76b2baac0a005ad836c5b02a756ac53f; 12336 bytes. Public technical snapshot; no authority transfer.

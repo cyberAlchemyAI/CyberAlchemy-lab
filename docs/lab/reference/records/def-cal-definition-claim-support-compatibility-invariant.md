@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Claim-Support Compatibility Invariant
-
 <a id="def-cal-definition-claim-support-compatibility-invariant"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Claim-Support Compatibility Invariant

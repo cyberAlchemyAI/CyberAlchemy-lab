@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Decision Checkpoint · Lab workflow
-
 <a id="def-cal-definition-decision-checkpoint"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Decision Checkpoint · Lab workflow

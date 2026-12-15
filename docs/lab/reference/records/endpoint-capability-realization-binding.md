@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Capability realization binding
-
 <a id="endpoint-capability-realization-binding"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Capability realization binding

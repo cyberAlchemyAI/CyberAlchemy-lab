@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# materializes-consequence
-
 <a id="rel-relation-materializes-consequence"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / materializes-consequence

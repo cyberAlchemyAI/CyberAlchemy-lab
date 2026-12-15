@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Agent action · v1
-
 <a id="type-cal-artifact-type-agent-action-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Agent action · v1

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# profiled-by
-
 <a id="rel-relation-profiled-by"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / profiled-by

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Model instance binding
-
 <a id="endpoint-model-instance-binding"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Model instance binding

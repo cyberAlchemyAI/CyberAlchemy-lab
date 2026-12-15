@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# addresses-intent
-
 <a id="rel-relation-addresses-intent"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / addresses-intent

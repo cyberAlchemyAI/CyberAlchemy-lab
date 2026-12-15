@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Failure Control Binding
-
 <a id="def-cal-definition-failure-control-binding"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Failure Control Binding

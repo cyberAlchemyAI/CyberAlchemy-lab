@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Governed Model
-
 <a id="def-cal-definition-governed-model"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Governed Model

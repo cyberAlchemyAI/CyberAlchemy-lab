@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Workflow
-
 <a id="def-ds-d1-9"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Workflow

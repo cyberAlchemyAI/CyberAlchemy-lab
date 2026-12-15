@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Lesson outcome assessment
-
 <a id="endpoint-lesson-outcome-assessment"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Lesson outcome assessment

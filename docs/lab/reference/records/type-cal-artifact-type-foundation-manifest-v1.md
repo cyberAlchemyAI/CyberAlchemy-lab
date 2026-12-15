@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Foundation manifest · v1
-
 <a id="type-cal-artifact-type-foundation-manifest-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Foundation manifest · v1

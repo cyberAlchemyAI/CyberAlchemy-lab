@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Measurement Method
-
 <a id="def-cal-definition-measurement-method"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Measurement Method

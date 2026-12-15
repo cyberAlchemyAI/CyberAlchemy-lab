@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Hypothesis
-
 <a id="def-cal-definition-hypothesis"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Hypothesis

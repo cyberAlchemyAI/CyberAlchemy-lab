@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Contract · v1
-
 <a id="type-cal-artifact-type-contract-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Contract · v1

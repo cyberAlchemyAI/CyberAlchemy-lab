@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Bounded context
-
 <a id="endpoint-bounded-context"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Bounded context

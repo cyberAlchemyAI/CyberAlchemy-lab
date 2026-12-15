@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Capability instance
-
 <a id="endpoint-capability-instance"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Capability instance

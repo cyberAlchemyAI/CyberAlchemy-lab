@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# applies-lesson
-
 <a id="rel-relation-applies-lesson"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / applies-lesson

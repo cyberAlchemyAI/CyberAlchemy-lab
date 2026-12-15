@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Ubiquitous language · v2
-
 <a id="type-cal-artifact-type-ubiquitous-language-v2"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Ubiquitous language · v2

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Failure Assessment
-
 <a id="def-cal-definition-failure-assessment"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Failure Assessment

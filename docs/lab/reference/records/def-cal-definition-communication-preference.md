@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Communication Preference
-
 <a id="def-cal-definition-communication-preference"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Communication Preference

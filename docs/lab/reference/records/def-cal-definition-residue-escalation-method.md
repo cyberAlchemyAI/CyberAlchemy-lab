@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Residue Escalation Method
-
 <a id="def-cal-definition-residue-escalation-method"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Residue Escalation Method

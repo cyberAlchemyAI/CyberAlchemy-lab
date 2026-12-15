@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Experiment Run
-
 <a id="def-cal-definition-experiment-run"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Experiment Run

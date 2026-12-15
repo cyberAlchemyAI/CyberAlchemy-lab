@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Prototype-First DomainSpec Construction Invariant
-
 <a id="def-cal-definition-prototype-first-domainspec-construction-invariant"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Prototype-First DomainSpec Construction Invariant

@@ -12,7 +12,8 @@ Organize your company’s knowledge and work, so people and AI agents share the 
 
 For software work, [Craft](company-brain.md#craft) makes concepts, rules and behavior explicit, giving implementation a model to work from.
 
-[Explore the Lab](start-here.md)[Meet Craft](company-brain.md#craft)
+- [Explore the Lab](start-here.md)
+- [Meet Craft](company-brain.md#craft)
 
 A local operational foundation exists. Product and release work continues. [Current status & source](source-and-status.md)
 
@@ -68,14 +69,14 @@ The connections above explain responsibilities. They do not declare new ontology
 Definitions, sources
 and lessons
 
- informs  
+ informs
 
 **Work**
 
 Plans, attempts
 and evidence
 
- supports review  
+ supports review
 
 **Decisions**
 
@@ -94,32 +95,16 @@ Each attempt leaves evidence to examine. An accepted change follows its own auth
 
 ## From an intention to an accountable next step.
 
-1. ### State what the work means.
-
-   
-
-   Start with the intention and the meaning of success. If the task says “complete,” give people a criterion they can examine.
+1. **State what the work means.** — Start with the intention and the meaning of success. If the task says “complete,” give people a criterion they can examine.
 
    [Definitions and authority](guide/authority.md#governance)
-2. ### Connect the work to its evidence.
-
-   
-
-   Follow an assessment back to its sources, methods and observations. The finding should stay connected to its actual support.
+2. **Connect the work to its evidence.** — Follow an assessment back to its sources, methods and observations. The finding should stay connected to its actual support.
 
    [Provenance and evidence](guide/provenance.md#evidence)
-3. ### Make change explicit.
-
-   
-
-   Proposing a change, accepting it and deploying it have different consequences. Each needs its declared rules and authority.
+3. **Make change explicit.** — Proposing a change, accepting it and deploying it have different consequences. Each needs its declared rules and authority.
 
    [Lifecycle and change](guide/lifecycle.md#change)
-4. ### Continue from usable context.
-
-   
-
-   The next session needs relevant project knowledge, usable context and current permission. Check those before continuing.
+4. **Continue from usable context.** — The next session needs relevant project knowledge, usable context and current permission. Check those before continuing.
 
    [Agent work and context](guide/agents-and-memory.md#agent)
 
@@ -137,11 +122,11 @@ Project State keeps that knowledge. Context Views select information for a task,
 
 Working memory belongs to the session. Expired views or changed permissions require refresh or a pause. A saved lesson also needs examination: later work should record its use and assess its benefit.
 
-Session A**Investigate & record** Temporary session memory
+Session A · **Investigate & record** Temporary session memory
 
-Project state**Continuing knowledge** Work, evidence & decisions
+Project state · **Continuing knowledge** Work, evidence & decisions
 
-Session B**Recover & continue** Fresh views & applicable permission
+Session B · **Recover & continue** Fresh views & applicable permission
 
 A handoff between sessions. The recorded project knowledge provides continuity.
 
@@ -167,6 +152,9 @@ The Lab keeps the project context, evidence and decisions around that work. A mo
 
 ## See the system from the inside.
 
-[Begin here**Get to know CyberAlchemy Lab** A short introduction to the complete model.](start-here.md)[A concrete example**Follow an incident** See definitions, evidence, permissions and changes fit together.](tutorials/incident-walkthrough.md)[A visual explanation**Explore the system map** Inspect the model through different lenses.](guide/system-map.md#system-map)[The product story**Why we are building a company brain** The problem, the approach and its connection to alignment.](why-a-company-brain.md)
+- [Begin here · **Get to know CyberAlchemy Lab** A short introduction to the complete model.](start-here.md)
+- [A concrete example · **Follow an incident** See definitions, evidence, permissions and changes fit together.](tutorials/incident-walkthrough.md)
+- [A visual explanation · **Explore the system map** Inspect the model through different lenses.](guide/system-map.md#system-map)
+- [The product story · **Why we are building a company brain** The problem, the approach and its connection to alignment.](why-a-company-brain.md)
 
 CyberAlchemy is a research lab studying intelligence and how people and machines work together. [Our research, culture and ambition →](research-and-culture.md)

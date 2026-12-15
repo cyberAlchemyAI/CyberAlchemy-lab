@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# declares-effect-on
-
 <a id="rel-relation-declares-effect-on"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / declares-effect-on

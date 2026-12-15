@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Agent assignment · v1
-
 <a id="type-cal-artifact-type-agent-assignment-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Agent assignment · v1

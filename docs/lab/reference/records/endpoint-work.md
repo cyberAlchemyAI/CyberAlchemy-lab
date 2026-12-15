@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Work
-
 <a id="endpoint-work"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Work

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Project Governance Event History
-
 <a id="def-cal-definition-project-governance-event-history"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Project Governance Event History

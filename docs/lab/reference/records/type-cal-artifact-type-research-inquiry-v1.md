@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Research inquiry · v1
-
 <a id="type-cal-artifact-type-research-inquiry-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Research inquiry · v1

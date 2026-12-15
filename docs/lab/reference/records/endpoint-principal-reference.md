@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Principal reference
-
 <a id="endpoint-principal-reference"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Principal reference

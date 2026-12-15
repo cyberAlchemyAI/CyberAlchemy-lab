@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Owner registry · v1
-
 <a id="type-cal-artifact-type-owner-registry-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Owner registry · v1

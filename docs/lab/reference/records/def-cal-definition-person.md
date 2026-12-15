@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Person
-
 <a id="def-cal-definition-person"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Person

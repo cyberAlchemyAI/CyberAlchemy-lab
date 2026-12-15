@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Goal · v1
-
 <a id="type-cal-artifact-type-goal-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Goal · v1

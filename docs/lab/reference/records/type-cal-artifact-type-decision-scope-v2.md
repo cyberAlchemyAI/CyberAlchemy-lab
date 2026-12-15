@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Decision scope · v2
-
 <a id="type-cal-artifact-type-decision-scope-v2"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Decision scope · v2

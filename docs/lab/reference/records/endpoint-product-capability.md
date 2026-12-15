@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Product capability
-
 <a id="endpoint-product-capability"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Product capability

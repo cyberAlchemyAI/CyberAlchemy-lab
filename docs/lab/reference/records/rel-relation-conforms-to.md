@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# conforms-to
-
 <a id="rel-relation-conforms-to"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / conforms-to

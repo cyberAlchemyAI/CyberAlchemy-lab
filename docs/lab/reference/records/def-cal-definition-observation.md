@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Observation
-
 <a id="def-cal-definition-observation"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Observation

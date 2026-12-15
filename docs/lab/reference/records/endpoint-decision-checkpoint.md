@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Decision checkpoint
-
 <a id="endpoint-decision-checkpoint"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Decision checkpoint

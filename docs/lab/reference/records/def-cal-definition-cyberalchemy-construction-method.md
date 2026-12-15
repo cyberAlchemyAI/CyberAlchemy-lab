@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# CyberAlchemy Construction Method
-
 <a id="def-cal-definition-cyberalchemy-construction-method"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / CyberAlchemy Construction Method

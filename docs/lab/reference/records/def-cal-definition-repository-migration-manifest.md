@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Repository Migration Manifest
-
 <a id="def-cal-definition-repository-migration-manifest"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Repository Migration Manifest

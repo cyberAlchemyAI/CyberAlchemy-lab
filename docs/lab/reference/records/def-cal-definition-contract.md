@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Contract
-
 <a id="def-cal-definition-contract"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Contract

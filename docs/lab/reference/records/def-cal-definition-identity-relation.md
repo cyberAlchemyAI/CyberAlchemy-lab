@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Identity Relation
-
 <a id="def-cal-definition-identity-relation"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Identity Relation

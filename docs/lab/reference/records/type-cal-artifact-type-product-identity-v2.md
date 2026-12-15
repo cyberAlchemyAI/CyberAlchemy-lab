@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Product identity · v2
-
 <a id="type-cal-artifact-type-product-identity-v2"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Product identity · v2

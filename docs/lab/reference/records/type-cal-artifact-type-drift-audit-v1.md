@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Drift audit · v1
-
 <a id="type-cal-artifact-type-drift-audit-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Drift audit · v1

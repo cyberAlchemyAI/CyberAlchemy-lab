@@ -77,6 +77,8 @@ Read-only process execution does not establish autonomous engineering/research W
 
 ## Selected public evidence
 
+These are frozen copies. For working links, see the [source index](../../assets/README.md).
+
 - [docs/plans/0011-lab-runtime-completion/runs/0001-execution/T21/paperclip-operator-guide-preparation-0001/FACTS.json](../../assets/36432c538356-FACTS.json). SHA-256 36432c538356db0c625387eb2c4b95184cadae70b3f376277f560ffc50b17053; 9181 bytes. Public technical snapshot; no authority transfer.
 - [docs/plans/0010-lab-one-shot-execution/runs/0001-candidate-construction/Paperclip-process-adapter-probe-0140.json](../../assets/2dd8089d5421-Paperclip-process-adapter-probe-0140.json). SHA-256 2dd8089d5421613b24aa5ad6394f3bc267799fa59f655ed87d15fe5022f28bad; 2040 bytes. Public technical snapshot; no authority transfer.
 - [product/lab/release-candidates/v1/interface/paperclip-runner-v3/README.md](../../assets/c3d6821bfb42-README.md). SHA-256 c3d6821bfb42142c3d8cd9b53233c16092c9c0e79cada0387b68257fe3d25c18; 3602 bytes. Public technical snapshot; no authority transfer.

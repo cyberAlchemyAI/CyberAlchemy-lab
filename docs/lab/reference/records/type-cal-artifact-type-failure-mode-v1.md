@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Failure mode · v1
-
 <a id="type-cal-artifact-type-failure-mode-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Failure mode · v1

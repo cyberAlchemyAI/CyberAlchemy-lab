@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Context Migration Manifest
-
 <a id="def-cal-definition-context-migration-manifest"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Context Migration Manifest

@@ -8,7 +8,7 @@ Use [Start here](../start-here.md) and the rest of the site to answer the tasks.
 
 <a id="reader-form"></a>
 
-Anonymous participant codeRole or perspective (optional)Prior Lab familiarityBrowser, device and any assistive technology I agree to share these answers for this documentation review. 
+Anonymous participant codeRole or perspective (optional)Prior Lab familiarityBrowser, device and any assistive technology I agree to share these answers for this documentation review.
 
 <a id="tasks"></a>
 

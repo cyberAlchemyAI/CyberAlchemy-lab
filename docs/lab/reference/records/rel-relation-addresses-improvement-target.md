@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# addresses-improvement-target
-
 <a id="rel-relation-addresses-improvement-target"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / addresses-improvement-target

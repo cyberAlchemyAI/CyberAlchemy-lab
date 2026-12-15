@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# derives-from
-
 <a id="rel-relation-derives-from"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / derives-from

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# evidence-bears-on
-
 <a id="rel-relation-evidence-bears-on"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / evidence-bears-on

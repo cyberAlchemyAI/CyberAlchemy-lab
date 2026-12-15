@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Classification scheme
-
 <a id="endpoint-classification-scheme"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Classification scheme

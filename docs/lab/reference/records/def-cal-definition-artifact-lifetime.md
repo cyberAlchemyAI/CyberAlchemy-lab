@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Artifact Lifetime
-
 <a id="def-cal-definition-artifact-lifetime"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Artifact Lifetime

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Operational observation
-
 <a id="endpoint-operational-observation"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Operational observation

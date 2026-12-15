@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Responsibility · v1
-
 <a id="type-cal-artifact-type-responsibility-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Responsibility · v1

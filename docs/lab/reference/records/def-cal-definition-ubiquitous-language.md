@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Ubiquitous Language
-
 <a id="def-cal-definition-ubiquitous-language"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Ubiquitous Language

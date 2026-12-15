@@ -6,7 +6,16 @@ Lab runtime · proposed documentation
 
 # Operate the Lab
 
-Start with the [Docker fixture walkthrough](tutorials/local-docker-product.md), whose Source/Reader/Mapper/Context and Work journeys also passed from a clean checkout. The [API40 composite walkthrough](tutorials/current-local-composite.md) preserves an earlier host-specific run; its old temporary native installation is no longer available. The portable integrated API is being qualified in the [single implementation stream](../../plans/0011-lab-runtime-completion/runs/0001-execution/IMPLEMENTATION-STREAM-20261022.md). The material below is the earlier 14 October evidence guide and retains its dated scope.
+## Choose a starting point
+
+- [Verify a workspace](../quickstart.md) in this checkout using Python 3.
+- [Run the disposable Docker fixture](tutorials/local-docker-product.md) to try a local example.
+- [Look up an API operation](reference/api/README.md) to see its declared inputs and effects.
+- [Review the earlier API40 run](tutorials/current-local-composite.md) for historical results. Its temporary installation is no longer available.
+
+## October 2026 evidence guide
+
+The following pages describe specific versions, installations and observations. Check each example’s prerequisites. For newer code, start from the [shared runtime](../../../implementation/lab-runtime/).
 
 Choose the implementation and the next task before relying on a runtime result.
 
@@ -18,7 +27,7 @@ Draft prepared on 2026-10-14. Integration and final T21 qualification remain pen
 
 ## Start with the admitted inspection path
 
-For a [first inspection](tutorials/first-inspection.md), use the admitted local v1 executable and its frozen Decision 0074 source profile. Decision 0075 admits that exact executable for local inspection, authorized local transactions, replay/recovery and ephemeral context. The admission is an external overlay: its original README can still say candidate without undoing the later decision. Read the [admission scope](../assets/79c23e82b5de-ADMISSION.md) , then follow first inspection .
+For a [first inspection](tutorials/first-inspection.md), use the admitted local v1 executable and its frozen Decision 0074 source profile. Decision 0075 admits that exact executable for local inspection, authorized local transactions, replay/recovery and ephemeral context. The admission is an external overlay: its original README can still say candidate without undoing the later decision. Read the [admission scope](../assets/79c23e82b5de-ADMISSION.md), then follow first inspection.
 
 The three-command walkthrough checks public source files and selects a deliberately nonexistent store. It creates no store, key or transaction. Its observed output is D74 with 698 verified sources and 468 subjects. This is a useful working entrypoint; it is separate from a permanent service, a new installation and the expanded API.
 
@@ -64,10 +73,12 @@ For meanings, use the existing [record and definition library](../guide/records-
 
 Record the selected executable/profile, source cut, current permission, exact input and observed output. Then read the result posture. A prepared candidate, an admitted record, an actual action and an assessed benefit are distinct facts.
 
-The full integrated learning path is not yet a supported successful tutorial. The measured episode expired, and the later family4 build exposed a dependency cycle before final runtime qualification. Those failures remain in [status](status.md) and [maintenance](development-and-maintenance.md) . This handbook preparation does not close T21 or publish a release.
+The full integrated learning path is not yet a supported successful tutorial. The measured episode expired, and the later family4 build exposed a dependency cycle before final runtime qualification. Those failures remain in [status](status.md) and [maintenance](development-and-maintenance.md). This handbook preparation does not close T21 or publish a release.
 
 <a id="runtime-overview-sources"></a>
 
 ## Selected public evidence
+
+These are frozen copies. For working links, see the [source index](../assets/README.md).
 
 - [implementation/lab-runtime/ADMISSION.md](../assets/79c23e82b5de-ADMISSION.md). SHA-256 79c23e82b5dedb74b19580f845c333554e8cd5d73a5bd4e617d6879ebc341283; 1632 bytes. Public technical snapshot; no authority transfer.

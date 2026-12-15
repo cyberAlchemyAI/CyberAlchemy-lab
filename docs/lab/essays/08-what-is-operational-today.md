@@ -6,7 +6,7 @@ Part II · The Lab model Essay 08 · 4 minute read
 
 <a id="essay-8-title"></a>
 
-## What is operational today
+# What is operational today
 
 To understand the Lab’s current state, we need to distinguish the model, accepted contracts, implementation and observed executions. This essay retains the snapshot inspected on 8 October 2026. It includes accepted Project State and acceptance of a local runtime. Product and release work is still ahead.
 

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Generated Output
-
 <a id="def-cal-definition-generated-output"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Generated Output

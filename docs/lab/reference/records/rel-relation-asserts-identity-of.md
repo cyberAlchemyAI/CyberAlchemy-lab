@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# asserts-identity-of
-
 <a id="rel-relation-asserts-identity-of"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / asserts-identity-of

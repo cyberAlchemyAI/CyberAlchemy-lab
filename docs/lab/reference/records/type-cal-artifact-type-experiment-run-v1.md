@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Experiment run · v1
-
 <a id="type-cal-artifact-type-experiment-run-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Experiment run · v1

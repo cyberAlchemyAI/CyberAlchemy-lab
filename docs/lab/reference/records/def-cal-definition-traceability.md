@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Traceability
-
 <a id="def-cal-definition-traceability"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Traceability

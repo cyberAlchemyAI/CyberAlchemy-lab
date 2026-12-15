@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Ontology cut
-
 <a id="endpoint-ontology-cut"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Ontology cut

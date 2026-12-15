@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Effect
-
 <a id="endpoint-effect"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Effect

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Artifact type request
-
 <a id="endpoint-artifact-type-request"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Artifact type request

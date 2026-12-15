@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# member-of
-
 <a id="rel-relation-member-of"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / member-of

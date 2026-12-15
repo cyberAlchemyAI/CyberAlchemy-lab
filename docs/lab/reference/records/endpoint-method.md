@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Method
-
 <a id="endpoint-method"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Method

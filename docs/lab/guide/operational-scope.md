@@ -4,8 +4,6 @@
 
 <a id="today"></a>
 
-08
-
 <a id="today-title"></a>
 
 ## What the source snapshot establishes
@@ -102,3 +100,7 @@ The investigation belongs to work whose knowledge, ownership and history continu
 - [Ontology lifecycle runtime implementation](../../../workspaces/products/ontology/implementation/ontology-lifecycle/runtime/src/lib.rs)
 - [Product event runtime binding](../../../workspaces/products/ontology/implementation/bindings/event-runtime/v2/README.md)
 - [Ontology migration and update prototype](../../../workspaces/products/ontology/implementation/bindings/event-runtime/v4/README.md)
+
+---
+
+[← Operational learning](operational-learning.md) · [Guide contents](README.md) · [Runtime handbook →](../runtime/README.md)

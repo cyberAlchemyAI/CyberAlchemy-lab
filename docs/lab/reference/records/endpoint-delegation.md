@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Delegation
-
 <a id="endpoint-delegation"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Delegation

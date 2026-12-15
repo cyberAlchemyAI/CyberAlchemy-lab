@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Challenge Contract
-
 <a id="def-cal-definition-challenge-contract"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Challenge Contract

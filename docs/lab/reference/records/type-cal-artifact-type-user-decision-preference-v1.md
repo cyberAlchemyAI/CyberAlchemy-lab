@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# User decision preference · v1
-
 <a id="type-cal-artifact-type-user-decision-preference-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / User decision preference · v1

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Projection Specification
-
 <a id="def-cal-definition-projection-specification"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Projection Specification

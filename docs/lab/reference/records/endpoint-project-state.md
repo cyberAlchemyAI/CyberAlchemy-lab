@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Project state
-
 <a id="endpoint-project-state"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Project state

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Bounded Self-Application Invariant
-
 <a id="def-cal-definition-bounded-self-application-invariant"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Bounded Self-Application Invariant

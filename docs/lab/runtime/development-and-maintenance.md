@@ -76,6 +76,8 @@ T21 completion still depends on T15/current qualification, final setup/recovery 
 
 ## Selected public evidence
 
+These are frozen copies. For working links, see the [source index](../assets/README.md).
+
 - [docs/plans/0011-lab-runtime-completion/runs/0001-execution/T07/api17-task-local-capture-0004/independent-review-0001.json](../assets/e9ce84547f5d-independent-review-0001.json). SHA-256 e9ce84547f5d6f9fd6571afc4a56146e76b2baac0a005ad836c5b02a756ac53f; 12336 bytes. Public technical snapshot; no authority transfer.
 - [docs/plans/0011-lab-runtime-completion/runs/0001-execution/T02/family4-dependency-cycle-review-0001.json](../assets/b9b282170bb0-family4-dependency-cycle-review-0001.json). SHA-256 b9b282170bb00e2c0a105c16add8596444e69b9a84a51fefb80b36144269df14; 6329 bytes. Public technical snapshot; no authority transfer.
 - [docs/lab/MAINTENANCE.md](../assets/b12db07d6353-MAINTENANCE.md). SHA-256 b12db07d6353842ea6e9c998154aa180fd9823432d7b401c1bd3d085ef996819; 3359 bytes. Public technical snapshot; no authority transfer.

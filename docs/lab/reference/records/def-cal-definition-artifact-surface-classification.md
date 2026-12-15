@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Artifact Surface Classification
-
 <a id="def-cal-definition-artifact-surface-classification"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Artifact Surface Classification

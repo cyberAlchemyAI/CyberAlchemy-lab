@@ -6,6 +6,8 @@
 
 Use this library to move from an explanation to an exact meaning, record format or permitted connection. Start with [how to read the library](reading-the-library.md) and [complete record examples](record-examples.md).
 
+**Looking for the Lab’s own thesis?** Read the [product thesis](../../../product/lab/THESIS.md). The [definition](records/def-cal-definition-product-thesis.md) explains the term, and the [record format](records/type-cal-artifact-type-product-thesis-v1.md) explains which fields a thesis contains.
+
 | Catalog | What you can inspect |
 | --- | --- |
 | [Definitions](definitions.md) | Plain explanations, exact governing statements, formal expressions, applicability, exclusions, versions and captured acceptance. |

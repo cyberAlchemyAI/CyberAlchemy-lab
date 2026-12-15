@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Failure occurrence
-
 <a id="endpoint-failure-occurrence"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Failure occurrence

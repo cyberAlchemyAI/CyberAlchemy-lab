@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# violates
-
 <a id="rel-relation-violates"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / violates

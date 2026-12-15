@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Work Outcome Assessment
-
 <a id="def-cal-definition-work-outcome-assessment"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Work Outcome Assessment

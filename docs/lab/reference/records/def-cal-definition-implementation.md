@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Implementation
-
 <a id="def-cal-definition-implementation"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Implementation

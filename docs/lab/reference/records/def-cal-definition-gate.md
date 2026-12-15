@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Gate
-
 <a id="def-cal-definition-gate"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Gate

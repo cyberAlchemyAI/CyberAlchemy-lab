@@ -70,6 +70,8 @@ A later installation tutorial must select that final version, execute setup/reco
 
 ## Selected public evidence
 
+These are frozen copies. For working links, see the [source index](../../assets/README.md).
+
 - [product/lab/release-candidates/v1/interface/api-integration-v16/r02_installer.py](../../assets/69ee671ae731-r02_installer.py). SHA-256 69ee671ae731a9f0e1433027610369fadd2a3984d1f89ae9b85d40464b914a2b; 10775 bytes. Public technical snapshot; no authority transfer.
 - [product/lab/release-candidates/v1/interface/api-integration-v16/package_export.py](../../assets/3e5c898b15c9-package_export.py). SHA-256 3e5c898b15c94674b1d30f3f12ff21f803ea569b329e19046142004f2366b8e0; 16105 bytes. Public technical snapshot; no authority transfer.
 - [product/lab/release-candidates/v1/interface/api-integration-v16/package_import.py](../../assets/b3f42ae57073-package_import.py). SHA-256 b3f42ae5707317d4aff6786e41b6734561330be3c82dc41c31ba03e30cb25969; 17434 bytes. Public technical snapshot; no authority transfer.

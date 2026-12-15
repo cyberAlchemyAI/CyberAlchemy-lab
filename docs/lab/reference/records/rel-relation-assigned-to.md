@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# assigned-to
-
 <a id="rel-relation-assigned-to"></a>
 
 [Reference](../README.md#reference) / [Connection rules](../relation-kinds.md#catalog-relations) / assigned-to

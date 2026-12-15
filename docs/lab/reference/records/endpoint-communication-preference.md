@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Communication preference
-
 <a id="endpoint-communication-preference"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Communication preference

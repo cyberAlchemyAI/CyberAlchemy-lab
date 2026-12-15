@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Failure assessment
-
 <a id="endpoint-failure-assessment"></a>
 
 [Reference](../README.md#reference) / [Endpoint kinds](../endpoint-kinds.md#catalog-endpoints) / Failure assessment

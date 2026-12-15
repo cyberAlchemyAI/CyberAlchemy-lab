@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Conformance
-
 <a id="def-cal-definition-conformance"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Conformance

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Agent Reflection
-
 <a id="def-cal-definition-agent-reflection"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Agent Reflection

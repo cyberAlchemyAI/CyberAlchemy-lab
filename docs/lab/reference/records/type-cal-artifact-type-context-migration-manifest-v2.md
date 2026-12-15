@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Context migration manifest · v2
-
 <a id="type-cal-artifact-type-context-migration-manifest-v2"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Context migration manifest · v2

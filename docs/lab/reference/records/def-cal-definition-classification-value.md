@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Classification Value
-
 <a id="def-cal-definition-classification-value"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Classification Value

@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Artifact Type
-
 <a id="def-cal-definition-artifact-type"></a>
 
 [Reference](../README.md#reference) / [Definitions](../definitions.md#catalog-definitions) / Artifact Type

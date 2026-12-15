@@ -1,7 +1,5 @@
 [Documentation home](../../README.md)
 
-# Schema · v1
-
 <a id="type-cal-artifact-type-schema-v1"></a>
 
 [Reference](../README.md#reference) / [Record formats](../artifact-types.md#catalog-types) / Schema · v1
